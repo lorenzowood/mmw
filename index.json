@@ -1,0 +1,1315 @@
+{
+"titles": {
+"Alena_Wagnerová": "Alena_Wagnerova",
+"Alice_Major": "Alice_Major",
+"Alice_Schroeder": "Alice_Schroeder",
+"Amina_Benkhadra": "Amina_Benkhadra",
+"Andrea_Elliott": "Andrea_Elliott",
+"Andrea_McLean": "Andrea_McLean",
+"Angela_Alorwu-Tay": "Angela_Alorwu_Tay",
+"Anna_Sissak-Bardizbanian": "Anna_Sissak_Bardizbanian",
+"Annelies_Verbeke": "Annelies_Verbeke",
+"Annemarie_Huber-Hotz": "Annemarie_Huber_Hotz",
+"Bar_Refaeli": "Bar_Refaeli",
+"Barbara_Matera_(politician)": "Barbara_Matera_politician",
+"Bernaldina_José_Pedro": "Bernaldina_Jose_Pedro",
+"Beth_Kerttula": "Beth_Kerttula",
+"Birgitta_Hambraeus": "Birgitta_Hambraeus",
+"Bisoye_Coker_Odusote": "Bisoye_Coker_Odusote",
+"Christiane_Longère": "Christiane_Longere",
+"Christine_Arnothy": "Christine_Arnothy",
+"Claudia_Paz_y_Paz": "Claudia_Paz_y_Paz",
+"Clemencia_Coetzee": "Clemencia_Coetzee",
+"Crystalyne_Curley": "Crystalyne_Curley",
+"Cynthia_Ball": "Cynthia_Ball",
+"Denise_Phua": "Denise_Phua",
+"Diablo_Cody": "Diablo_Cody",
+"Diana_Nabatanzi": "Diana_Nabatanzi",
+"Edith_Searle_Grossmann": "Edith_Searle_Grossmann",
+"Ekaterina_Varnava": "Ekaterina_Varnava",
+"Elena_Corregido": "Elena_Corregido",
+"Elena_Hrenova": "Elena_Hrenova",
+"Elizabeth_Boynton_Harbert": "Elizabeth_Boynton_Harbert",
+"Eugenia_Żmijewska": "Eugenia_Zmijewska",
+"Evelyn_Macleod,_Baroness_Macleod_of_Borve": "Evelyn_Macleod_Baroness_Macleod_of_Borve",
+"Farah_Omar_(journalist)": "Farah_Omar_journalist",
+"Gabriela_Canavilhas": "Gabriela_Canavilhas",
+"Gabriela_Pazmiño": "Gabriela_Pazmino",
+"Ghada_Jamshir": "Ghada_Jamshir",
+"Gisella_Floreanini": "Gisella_Floreanini",
+"Gitta_Jønsson": "Gitta_J_nsson",
+"Gloria_Borger": "Gloria_Borger",
+"Grace_Diaz": "Grace_Diaz",
+"Graciela_Ocaña": "Graciela_Ocana",
+"Han_Seong-sook": "Han_Seong_sook",
+"Hilaria_Supa": "Hilaria_Supa",
+"Inês_de_Castro": "Ines_de_Castro",
+"Iris_Nazmy": "Iris_Nazmy",
+"Irma_Avegno": "Irma_Avegno",
+"Jacinta_Ngobese-Zuma": "Jacinta_Ngobese_Zuma",
+"Jen_Miller": "Jen_Miller",
+"Jo_Ann_Zimmerman": "Jo_Ann_Zimmerman",
+"Joanna_Bator": "Joanna_Bator",
+"Josefina_Valencia": "Josefina_Valencia",
+"Judi_Dutcher": "Judi_Dutcher",
+"Judith_Adem_Owigar": "Judith_Adem_Owigar",
+"Judith_Heumann": "Judith_Heumann",
+"Julia_Morley": "Julia_Morley",
+"Kathrin_Schmidt": "Kathrin_Schmidt",
+"Klara_Amalie_Skoglund": "Klara_Amalie_Skoglund",
+"Leida_Kibuvits": "Leida_Kibuvits",
+"Leopoldine,_Princess_of_Liechtenstein": "Leopoldine_Princess_of_Liechtenstein",
+"Lieve_Maes": "Lieve_Maes",
+"Liliana_Carbajal_Méndez": "Liliana_Carbajal_Mendez",
+"Lillian_Harman": "Lillian_Harman",
+"Lindiwe_Mazibuko": "Lindiwe_Mazibuko",
+"Madhu_Azad": "Madhu_Azad",
+"Maggie_Alphonsi": "Maggie_Alphonsi",
+"Manzila_Uddin,_Baroness_Uddin": "Manzila_Uddin_Baroness_Uddin",
+"Margaret_Kobia": "Margaret_Kobia",
+"Margareta_of_Opole": "Margareta_of_Opole",
+"Margarita_Tsomou": "Margarita_Tsomou",
+"Marguerite_Poullain": "Marguerite_Poullain",
+"Mariana_Carvalho_(politician,_born_1994)": "Mariana_Carvalho_politician_born_1994",
+"Marie_Hjelmer": "Marie_Hjelmer",
+"Marie_Wahlgren": "Marie_Wahlgren",
+"Maris_Lauri": "Maris_Lauri",
+"Marufatu_Abiola_Bawuah": "Marufatu_Abiola_Bawuah",
+"Mary_McAleese": "Mary_McAleese",
+"Mathapelo_Siwisa": "Mathapelo_Siwisa",
+"Mileva_Marić": "Mileva_Maric",
+"Miriyala_Sirisha_Devi": "Miriyala_Sirisha_Devi",
+"Mónica_Carrillo": "Monica_Carrillo",
+"Monica_Iozzi": "Monica_Iozzi",
+"Olubanke_King_Akerele": "Olubanke_King_Akerele",
+"Padma_Devender_Reddy": "Padma_Devender_Reddy",
+"Paquita_Tomàs": "Paquita_Tomas",
+"Pauline_Kael": "Pauline_Kael",
+"Pepe_Trevor": "Pepe_Trevor",
+"Rachael_Ray": "Rachael_Ray",
+"Rashmi_Arya": "Rashmi_Arya",
+"Reshmin_Chowdhury": "Reshmin_Chowdhury",
+"Rita_Cosby": "Rita_Cosby",
+"Roseanne_Barr": "Roseanne_Barr",
+"Sabine_Poleyn": "Sabine_Poleyn",
+"Samira_bint_Mohamed_Al-Moosa": "Samira_bint_Mohamed_Al_Moosa",
+"Selma_Rıza": "Selma_R_za",
+"Sihem_Bensedrine": "Sihem_Bensedrine",
+"Silvia_Fregolent": "Silvia_Fregolent",
+"Siti_Nurhaliza": "Siti_Nurhaliza",
+"Sultana_Douha": "Sultana_Douha",
+"Susan_T._Sommer": "Susan_T_Sommer",
+"Victorious_Zawedde": "Victorious_Zawedde",
+"Zainunnisa_Gool": "Zainunnisa_Gool"
+},
+"names": {
+"agueda reynes calvache": "Agueda_Reynes_Calvache",
+"alena wagnerova": "Alena_Wagnerova",
+"alexandra henrion caude": "Alexandra_Henrion_Caude",
+"alice major": "Alice_Major",
+"alice schroeder": "Alice_Schroeder",
+"amina benkhadra": "Amina_Benkhadra",
+"ana bernal trivino": "Ana_Bernal_Trivino",
+"ana maria urchueguia asensio": "Ana_Maria_Urchueguia_Asensio",
+"anabel santiago": "Anabel_Santiago",
+"andrea elliott": "Andrea_Elliott",
+"andrea mclean": "Andrea_McLean",
+"angela oforiwa alorwu tay": "Angela_Alorwu_Tay",
+"angela ballester munoz": "Angela_Ballester_Munoz",
+"angela sierra": "Angela_Sierra",
+"anja golob": "Anja_Golob",
+"anna matison": "Anna_Matison",
+"anna siemsen": "Anna_Siemsen",
+"anna sissak bardizbanian": "Anna_Sissak_Bardizbanian",
+"anna terron i cusi": "Anna_Terron_i_Cusi",
+"annelies verbeke": "Annelies_Verbeke",
+"annemarie griesinger": "Annemarie_Griesinger",
+"annemarie huber hotz": "Annemarie_Huber_Hotz",
+"anny ratnawati": "Anny_Ratnawati",
+"asaari bibang": "Asaari_Bibang",
+"aysegul acevit": "Aysegul_Acevit",
+"bar refaeli": "Bar_Refaeli",
+"barbara matera": "Barbara_Matera_politician",
+"bella disu": "Bella_Disu",
+"berglind stefansdottir": "Berglind_Stefansdottir",
+"bernaldina jose pedro": "Bernaldina_Jose_Pedro",
+"beth kerttula": "Beth_Kerttula",
+"birgitta hambraeus": "Birgitta_Hambraeus",
+"bisoye coker odusote": "Bisoye_Coker_Odusote",
+"carme miralles guasch": "Carme_Miralles_Guasch",
+"cecile bahler": "Cecile_Bahler",
+"celia de la serna": "Celia_de_la_Serna",
+"celima torrico": "Celima_Torrico",
+"christiane longere": "Christiane_Longere",
+"christine arnothy": "Christine_Arnothy",
+"christine goll": "Christine_Goll",
+"chus lago": "Chus_Lago",
+"clara isabel francia": "Clara_Isabel_Francia",
+"claudia niessen": "Claudia_Niessen",
+"claudia paz y paz": "Claudia_Paz_y_Paz",
+"clemencia coetzee": "Clemencia_Coetzee",
+"clotilde leal lopez": "Clotilde_Leal_Lopez",
+"consuelo garcia del cid guerra": "Consuelo_Garcia_del_Cid_Guerra",
+"cristina piris": "Cristina_Piris",
+"crystalyne curley": "Crystalyne_Curley",
+"cynthia ball": "Cynthia_Ball",
+"denise phua": "Denise_Phua",
+"diablo cody": "Diablo_Cody",
+"diana nabatanzi": "Diana_Nabatanzi",
+"dorothea steiner": "Dorothea_Steiner",
+"dorthe andersen": "Dorthe_Andersen",
+"edith searle grossmann": "Edith_Searle_Grossmann",
+"yekaterina varnava": "Ekaterina_Varnava",
+"elena corregido": "Elena_Corregido",
+"elena hrenova": "Elena_Hrenova",
+"elena maria bastidas bono": "Elena_Maria_Bastidas_Bono",
+"elizabeth boynton harbert": "Elizabeth_Boynton_Harbert",
+"elzara batalova": "Elzara_Batalova",
+"emma calderon y de galvez": "Emma_Calderon_y_de_Galvez",
+"eugenia zmijewska": "Eugenia_Zmijewska",
+"eva demski": "Eva_Demski",
+"evelyn macleod baroness macleod of borve": "Evelyn_Macleod_Baroness_Macleod_of_Borve",
+"faiza khan": "Faiza_Khan",
+"farah omar": "Farah_Omar_journalist",
+"gabriela canavilhas": "Gabriela_Canavilhas",
+"gabriela pazmino": "Gabriela_Pazmino",
+"georgina orellano": "Georgina_Orellano",
+"gerlind ahnert": "Gerlind_Ahnert",
+"ghada jamshir": "Ghada_Jamshir",
+"gisella floreanini": "Gisella_Floreanini",
+"gitta j nsson": "Gitta_J_nsson",
+"gloria borger": "Gloria_Borger",
+"grace diaz": "Grace_Diaz",
+"graciela ocana": "Graciela_Ocana",
+"halina lahunova": "Halina_Lahunova",
+"han seong sook": "Han_Seong_sook",
+"helen leumann": "Helen_Leumann",
+"hilaria supa": "Hilaria_Supa",
+"ines de castro": "Ines_de_Castro",
+"ingrid schmidt": "Ingrid_Schmidt",
+"irina yasina": "Irina_Yasina",
+"iris nazmy": "Iris_Nazmy",
+"irma avegno": "Irma_Avegno",
+"ivelina vassileva": "Ivelina_Vassileva",
+"iwona guzowska": "Iwona_Guzowska",
+"jacinta ngobese zuma": "Jacinta_Ngobese_Zuma",
+"jana pinka": "Jana_Pinka",
+"jayariyu farias montiel": "Jayariyu_Farias_Montiel",
+"jen miller": "Jen_Miller",
+"jo ann zimmerman": "Jo_Ann_Zimmerman",
+"joanna bator": "Joanna_Bator",
+"josefina valencia munoz": "Josefina_Valencia",
+"judi dutcher": "Judi_Dutcher",
+"judith adem owigar": "Judith_Adem_Owigar",
+"judith heumann": "Judith_Heumann",
+"julia morley": "Julia_Morley",
+"kamila mouckova": "Kamila_Mouckova",
+"katerina daskalaki": "Katerina_Daskalaki",
+"kathrin schmidt": "Kathrin_Schmidt",
+"kelly madison": "Kelly_Madison",
+"klara amalie skoglund": "Klara_Amalie_Skoglund",
+"kristiana libane skele": "Kristiana_Libane_Skele",
+"kristina alekseevna lal ko": "Kristina_Alekseevna_Lal_ko",
+"larisa dmitrieva": "Larisa_Dmitrieva",
+"larysa ivshyna": "Larysa_Ivshyna",
+"leida kibuvits": "Leida_Kibuvits",
+"lena qad yrova": "Lena_Qad_yrova",
+"leopoldine von sternberg": "Leopoldine_Princess_of_Liechtenstein",
+"leyla aralbaeva": "Leyla_Aralbaeva",
+"lieve maes": "Lieve_Maes",
+"liliana carbajal mendez": "Liliana_Carbajal_Mendez",
+"lillian harman": "Lillian_Harman",
+"lindiwe mazibuko": "Lindiwe_Mazibuko",
+"lotte feder": "Lotte_Feder",
+"madhu azad": "Madhu_Azad",
+"maggie alphonsi": "Maggie_Alphonsi",
+"malak ismael": "Malak_Ismael",
+"manzila uddin baroness uddin": "Manzila_Uddin_Baroness_Uddin",
+"margaret kobia": "Margaret_Kobia",
+"margareta of opole": "Margareta_of_Opole",
+"margarita tsomou": "Margarita_Tsomou",
+"margarita uria": "Margarita_Uria",
+"marguerite poullain": "Marguerite_Poullain",
+"maria auxiliadora correa zamora": "Maria_Auxiliadora_Correa_Zamora",
+"maria dolors laffitte i masjoan": "Maria_Dolors_Laffitte_i_Masjoan",
+"maria eleni koppa": "Maria_Eleni_Koppa",
+"maria victoria rosell aguilar": "Maria_Victoria_Rosell_Aguilar",
+"maria zofia onufrowicz p oska": "Maria_Zofia_Onufrowicz_P_oska",
+"maria del mar garcia puig": "Maria_del_Mar_Garcia_Puig",
+"mariana carvalho silva": "Mariana_Carvalho_politician_born_1994",
+"marie hjelmer": "Marie_Hjelmer",
+"marie wahlgren": "Marie_Wahlgren",
+"maris lauri": "Maris_Lauri",
+"marivi monteserin": "Marivi_Monteserin",
+"mariya berseneva": "Mariya_Berseneva",
+"mariya bryntseva": "Mariya_Bryntseva",
+"marufatu abiola bawuah": "Marufatu_Abiola_Bawuah",
+"mary mcaleese": "Mary_McAleese",
+"annacleta mathapelo siwisa": "Mathapelo_Siwisa",
+"mechthild von alemann": "Mechthild_von_Alemann",
+"mileva maric": "Mileva_Maric",
+"mimi kestelijn sierens": "Mimi_Kestelijn_Sierens",
+"mine g k r kkanat": "Mine_G_K_r_kkanat",
+"miriyala sirisha devi": "Miriyala_Sirisha_Devi",
+"mirjam vire tuominen": "Mirjam_Vire_Tuominen",
+"moa herngren": "Moa_Herngren",
+"monica carrillo martinez": "Monica_Carrillo",
+"monica iozzi": "Monica_Iozzi",
+"monika feth": "Monika_Feth",
+"montserrat galceran huguet": "Montserrat_Galceran_Huguet",
+"natalya yeprikyan": "Natalya_Yeprikyan",
+"nona ines vilarino": "Nona_Ines_Vilarino",
+"nourida ateshi": "Nourida_Ateshi",
+"ogive of luxembourg": "Ogive_of_Luxembourg",
+"olga varencova": "Olga_Varencova",
+"olubanke king akerele": "Olubanke_King_Akerele",
+"padma devender reddy": "Padma_Devender_Reddy",
+"palmira san juan barbero": "Palmira_San_Juan_Barbero",
+"paola gaiotti de biase": "Paola_Gaiotti_De_Biase",
+"francisca tomas suau": "Paquita_Tomas",
+"pauline kael": "Pauline_Kael",
+"pepe trevor": "Pepe_Trevor",
+"rachael ray": "Rachael_Ray",
+"rashmi arya": "Rashmi_Arya",
+"razan moughrabi": "Razan_Moughrabi",
+"reshmin chowdhury": "Reshmin_Chowdhury",
+"rita cosby": "Rita_Cosby",
+"rosangela reis": "Rosangela_Reis",
+"roseanne barr": "Roseanne_Barr",
+"roya piraei": "Roya_Piraei",
+"sabine poleyn": "Sabine_Poleyn",
+"samira bint mohamed al moosa": "Samira_bint_Mohamed_Al_Moosa",
+"sara lovestam": "Sara_Lovestam",
+"selma r za": "Selma_R_za",
+"shradha sharma": "Shradha_Sharma",
+"sihem bensedrine": "Sihem_Bensedrine",
+"silvia fregolent": "Silvia_Fregolent",
+"silvira tomasini": "Silvira_Tomasini",
+"siti nurhaliza": "Siti_Nurhaliza",
+"sofia lundberg": "Sofia_Lundberg",
+"sorina pintea": "Sorina_Pintea",
+"stefanie sargnagel": "Stefanie_Sargnagel",
+"sultana doha": "Sultana_Douha",
+"susan t sommer": "Susan_T_Sommer",
+"susanne paivarinta": "Susanne_Paivarinta",
+"tamara baroni": "Tamara_Baroni",
+"tatyana ustinova": "Tatyana_Ustinova",
+"tebogo mashego": "Tebogo_Mashego",
+"titi oyinsan": "Titi_Oyinsan",
+"zawedde victorious": "Victorious_Zawedde",
+"vivian urdaneta": "Vivian_Urdaneta",
+"viviane moore": "Viviane_Moore",
+"winni grosb ll": "Winni_Grosb_ll",
+"yelena saparina": "Yelena_Saparina",
+"yvette fuillet": "Yvette_Fuillet",
+"zainunnisa gool": "Zainunnisa_Gool",
+"zanna kulakova": "Zanna_Kulakova"
+},
+"entries": {
+"Agueda_Reynes_Calvache": {
+"name": "Águeda Reynés Calvache",
+"kind": "new",
+"qid": "Q14035918"
+},
+"Alena_Wagnerova": {
+"name": "Alena Wagnerová",
+"kind": "rewrite",
+"qid": "Q99491"
+},
+"Alexandra_Henrion_Caude": {
+"name": "Alexandra Henrion Caude",
+"kind": "new",
+"qid": "Q29982243"
+},
+"Alice_Major": {
+"name": "Alice Major",
+"kind": "rewrite",
+"qid": "Q4725982"
+},
+"Alice_Schroeder": {
+"name": "Alice Schroeder",
+"kind": "rewrite",
+"qid": "Q4726085"
+},
+"Amina_Benkhadra": {
+"name": "Amina Benkhadra",
+"kind": "rewrite",
+"qid": "Q2843371"
+},
+"Ana_Bernal_Trivino": {
+"name": "Ana Bernal Triviño",
+"kind": "new",
+"qid": "Q57500195"
+},
+"Ana_Maria_Urchueguia_Asensio": {
+"name": "Ana María Urchueguía Asensio",
+"kind": "new",
+"qid": "Q5674100"
+},
+"Anabel_Santiago": {
+"name": "Anabel Santiago",
+"kind": "new",
+"qid": "Q13146712"
+},
+"Andrea_Elliott": {
+"name": "Andrea Elliott",
+"kind": "rewrite",
+"qid": "Q4755067"
+},
+"Andrea_McLean": {
+"name": "Andrea McLean",
+"kind": "rewrite",
+"qid": "Q4755182"
+},
+"Angela_Alorwu_Tay": {
+"name": "Angela Oforiwa Alorwu-Tay",
+"kind": "rewrite",
+"qid": "Q61694547"
+},
+"Angela_Ballester_Munoz": {
+"name": "Ángela Ballester Muñoz",
+"kind": "new",
+"qid": "Q22809692"
+},
+"Angela_Sierra": {
+"name": "Ángela Sierra",
+"kind": "new",
+"qid": "Q9098415"
+},
+"Anja_Golob": {
+"name": "Anja Golob",
+"kind": "new",
+"qid": "Q15783502"
+},
+"Anna_Matison": {
+"name": "Anna Matison",
+"kind": "new",
+"qid": "Q7510890"
+},
+"Anna_Siemsen": {
+"name": "Anna Siemsen",
+"kind": "new",
+"qid": "Q108398"
+},
+"Anna_Sissak_Bardizbanian": {
+"name": "Anna Sissak-Bardizbanian",
+"kind": "rewrite",
+"qid": "Q21484046"
+},
+"Anna_Terron_i_Cusi": {
+"name": "Anna Terrón i Cusí",
+"kind": "new",
+"qid": "Q3817021"
+},
+"Annelies_Verbeke": {
+"name": "Annelies Verbeke",
+"kind": "rewrite",
+"qid": "Q2165340"
+},
+"Annemarie_Griesinger": {
+"name": "Annemarie Griesinger",
+"kind": "new",
+"qid": "Q566280"
+},
+"Annemarie_Huber_Hotz": {
+"name": "Annemarie Huber-Hotz",
+"kind": "rewrite",
+"qid": "Q122094"
+},
+"Anny_Ratnawati": {
+"name": "Anny Ratnawati",
+"kind": "new",
+"qid": "Q14917292"
+},
+"Asaari_Bibang": {
+"name": "Asaari Bibang",
+"kind": "new",
+"qid": "Q106943990"
+},
+"Aysegul_Acevit": {
+"name": "Ayşegül Acevit",
+"kind": "new",
+"qid": "Q276390"
+},
+"Bar_Refaeli": {
+"name": "Bar Refaeli",
+"kind": "rewrite",
+"qid": "Q298197"
+},
+"Barbara_Matera_politician": {
+"name": "Barbara Matera",
+"kind": "rewrite",
+"qid": "Q453848"
+},
+"Bella_Disu": {
+"name": "Bella Disu",
+"kind": "new",
+"qid": "Q66325767"
+},
+"Berglind_Stefansdottir": {
+"name": "Berglind Stefánsdóttir",
+"kind": "new",
+"qid": "Q18327437"
+},
+"Bernaldina_Jose_Pedro": {
+"name": "Bernaldina José Pedro",
+"kind": "rewrite",
+"qid": "Q98449532"
+},
+"Beth_Kerttula": {
+"name": "Beth Kerttula",
+"kind": "rewrite",
+"qid": "Q4897558"
+},
+"Birgitta_Hambraeus": {
+"name": "Birgitta Hambraeus",
+"kind": "rewrite",
+"qid": "Q4952297"
+},
+"Bisoye_Coker_Odusote": {
+"name": "Bisoye Coker Odusote",
+"kind": "rewrite",
+"qid": "Q121863388"
+},
+"Carme_Miralles_Guasch": {
+"name": "Carme Miralles-Guasch",
+"kind": "new",
+"qid": "Q17195279"
+},
+"Cecile_Bahler": {
+"name": "Cécile Bähler",
+"kind": "new",
+"qid": "Q125583"
+},
+"Celia_de_la_Serna": {
+"name": "Celia de la Serna",
+"kind": "new",
+"qid": "Q10861998"
+},
+"Celima_Torrico": {
+"name": "Celima Torrico",
+"kind": "new",
+"qid": "Q5760206"
+},
+"Christiane_Longere": {
+"name": "Christiane Longère",
+"kind": "rewrite",
+"qid": "Q2965783"
+},
+"Christine_Arnothy": {
+"name": "Christine Arnothy",
+"kind": "rewrite",
+"qid": "Q2263442"
+},
+"Christine_Goll": {
+"name": "Christine Goll",
+"kind": "new",
+"qid": "Q117095"
+},
+"Chus_Lago": {
+"name": "Chus Lago",
+"kind": "new",
+"qid": "Q8345930"
+},
+"Clara_Isabel_Francia": {
+"name": "Clara Isabel Francia",
+"kind": "new",
+"qid": "Q5771117"
+},
+"Claudia_Niessen": {
+"name": "Claudia Niessen",
+"kind": "new",
+"qid": "Q2978419"
+},
+"Claudia_Paz_y_Paz": {
+"name": "Claudia Paz y Paz",
+"kind": "rewrite",
+"qid": "Q16734324"
+},
+"Clemencia_Coetzee": {
+"name": "Clemencia Coetzee",
+"kind": "rewrite",
+"qid": "Q138844043"
+},
+"Clotilde_Leal_Lopez": {
+"name": "Clotilde Leal-Lopez",
+"kind": "new",
+"qid": "Q17486065"
+},
+"Consuelo_Garcia_del_Cid_Guerra": {
+"name": "Consuelo García del Cid Guerra",
+"kind": "new",
+"qid": "Q49159993"
+},
+"Cristina_Piris": {
+"name": "Cristina Piris",
+"kind": "new",
+"qid": "Q11916121"
+},
+"Crystalyne_Curley": {
+"name": "Crystalyne Curley",
+"kind": "rewrite",
+"qid": "Q116369867"
+},
+"Cynthia_Ball": {
+"name": "Cynthia Ball",
+"kind": "rewrite",
+"qid": "Q65658955"
+},
+"Denise_Phua": {
+"name": "Denise Phua",
+"kind": "rewrite",
+"qid": "Q5257739"
+},
+"Diablo_Cody": {
+"name": "Diablo Cody",
+"kind": "rewrite",
+"qid": "Q230795"
+},
+"Diana_Nabatanzi": {
+"name": "Diana Nabatanzi",
+"kind": "rewrite",
+"qid": "Q76778764"
+},
+"Dorothea_Steiner": {
+"name": "Dorothea Steiner",
+"kind": "new",
+"qid": "Q104338"
+},
+"Dorthe_Andersen": {
+"name": "Dorthe Andersen",
+"kind": "new",
+"qid": "Q513440"
+},
+"Edith_Searle_Grossmann": {
+"name": "Edith Searle Grossmann",
+"kind": "rewrite",
+"qid": "Q5338672"
+},
+"Ekaterina_Varnava": {
+"name": "Yekaterina Varnava",
+"kind": "rewrite",
+"qid": "Q4103922"
+},
+"Elena_Corregido": {
+"name": "Elena Corregido",
+"kind": "rewrite",
+"qid": "Q5358985"
+},
+"Elena_Hrenova": {
+"name": "Elena Hrenova",
+"kind": "rewrite",
+"qid": "Q20891855"
+},
+"Elena_Maria_Bastidas_Bono": {
+"name": "Elena María Bastidas Bono",
+"kind": "new",
+"qid": "Q14134827"
+},
+"Elizabeth_Boynton_Harbert": {
+"name": "Elizabeth Boynton Harbert",
+"kind": "rewrite",
+"qid": "Q29578423"
+},
+"Elzara_Batalova": {
+"name": "Elzara Batalova",
+"kind": "new",
+"qid": "Q12081170"
+},
+"Emma_Calderon_y_de_Galvez": {
+"name": "Emma Calderón y de Gálvez",
+"kind": "new",
+"qid": "Q58931907"
+},
+"Eugenia_Zmijewska": {
+"name": "Eugenia Żmijewska",
+"kind": "rewrite",
+"qid": "Q11697269"
+},
+"Eva_Demski": {
+"name": "Eva Demski",
+"kind": "new",
+"qid": "Q88795"
+},
+"Evelyn_Macleod_Baroness_Macleod_of_Borve": {
+"name": "Evelyn Macleod, Baroness Macleod of Borve",
+"kind": "rewrite",
+"qid": "Q5416371"
+},
+"Faiza_Khan": {
+"name": "Faiza Khan",
+"kind": "new",
+"qid": "Q5431345"
+},
+"Farah_Omar_journalist": {
+"name": "Farah Omar",
+"kind": "rewrite",
+"qid": "Q123511171"
+},
+"Gabriela_Canavilhas": {
+"name": "Gabriela Canavilhas",
+"kind": "rewrite",
+"qid": "Q10287923"
+},
+"Gabriela_Pazmino": {
+"name": "Gabriela Pazmiño",
+"kind": "rewrite",
+"qid": "Q15696623"
+},
+"Georgina_Orellano": {
+"name": "Georgina Orellano",
+"kind": "new",
+"qid": "Q109380715"
+},
+"Gerlind_Ahnert": {
+"name": "Gerlind Ahnert",
+"kind": "new",
+"qid": "Q1513730"
+},
+"Ghada_Jamshir": {
+"name": "Ghada Jamshir",
+"kind": "rewrite",
+"qid": "Q10843439"
+},
+"Gisella_Floreanini": {
+"name": "Gisella Floreanini",
+"kind": "rewrite",
+"qid": "Q3769062"
+},
+"Gitta_J_nsson": {
+"name": "Gitta Jønsson",
+"kind": "rewrite",
+"qid": "Q16739676"
+},
+"Gloria_Borger": {
+"name": "Gloria Borger",
+"kind": "rewrite",
+"qid": "Q5571332"
+},
+"Grace_Diaz": {
+"name": "Grace Diaz",
+"kind": "rewrite",
+"qid": "Q5591084"
+},
+"Graciela_Ocana": {
+"name": "Graciela Ocaña",
+"kind": "rewrite",
+"qid": "Q5591576"
+},
+"Halina_Lahunova": {
+"name": "Halina Lahunova",
+"kind": "new",
+"qid": "Q84314130"
+},
+"Han_Seong_sook": {
+"name": "Han Seong-sook",
+"kind": "rewrite",
+"qid": "Q55082182"
+},
+"Helen_Leumann": {
+"name": "Helen Leumann",
+"kind": "new",
+"qid": "Q125406"
+},
+"Hilaria_Supa": {
+"name": "Hilaria Supa",
+"kind": "rewrite",
+"qid": "Q463554"
+},
+"Ines_de_Castro": {
+"name": "Inês de Castro",
+"kind": "rewrite",
+"qid": "Q234022"
+},
+"Ingrid_Schmidt": {
+"name": "Ingrid Schmidt",
+"kind": "new",
+"qid": "Q97680"
+},
+"Irina_Yasina": {
+"name": "Irina Yasina",
+"kind": "new",
+"qid": "Q4230839"
+},
+"Iris_Nazmy": {
+"name": "Iris Nazmy",
+"kind": "rewrite",
+"qid": "Q6328346"
+},
+"Irma_Avegno": {
+"name": "Irma Avegno",
+"kind": "rewrite",
+"qid": "Q29056805"
+},
+"Ivelina_Vassileva": {
+"name": "Ivelina Vassileva",
+"kind": "new",
+"qid": "Q18745530"
+},
+"Iwona_Guzowska": {
+"name": "Iwona Guzowska",
+"kind": "new",
+"qid": "Q1676075"
+},
+"Jacinta_Ngobese_Zuma": {
+"name": "Jacinta Ngobese-Zuma",
+"kind": "rewrite",
+"qid": "Q140377018"
+},
+"Jana_Pinka": {
+"name": "Jana Pinka",
+"kind": "new",
+"qid": "Q1386806"
+},
+"Jayariyu_Farias_Montiel": {
+"name": "Jayariyú Farías Montiel",
+"kind": "new",
+"qid": "Q109200738"
+},
+"Jen_Miller": {
+"name": "Jen Miller",
+"kind": "rewrite",
+"qid": "Q15487709"
+},
+"Jo_Ann_Zimmerman": {
+"name": "Jo Ann Zimmerman",
+"kind": "rewrite",
+"qid": "Q6204133"
+},
+"Joanna_Bator": {
+"name": "Joanna Bator",
+"kind": "rewrite",
+"qid": "Q1255976"
+},
+"Josefina_Valencia": {
+"name": "Josefina Valencia Muñoz",
+"kind": "rewrite",
+"qid": "Q384822"
+},
+"Judi_Dutcher": {
+"name": "Judi Dutcher",
+"kind": "rewrite",
+"qid": "Q6302807"
+},
+"Judith_Adem_Owigar": {
+"name": "Judith Adem Owigar",
+"kind": "rewrite",
+"qid": "Q104439025"
+},
+"Judith_Heumann": {
+"name": "Judith Heumann",
+"kind": "rewrite",
+"qid": "Q6303462"
+},
+"Julia_Morley": {
+"name": "Julia Morley",
+"kind": "rewrite",
+"qid": "Q10541213"
+},
+"Kamila_Mouckova": {
+"name": "Kamila Moučková",
+"kind": "new",
+"qid": "Q1723071"
+},
+"Katerina_Daskalaki": {
+"name": "Katerina Daskalaki",
+"kind": "new",
+"qid": "Q17420714"
+},
+"Kathrin_Schmidt": {
+"name": "Kathrin Schmidt",
+"kind": "rewrite",
+"qid": "Q76429"
+},
+"Kelly_Madison": {
+"name": "Kelly Madison",
+"kind": "new",
+"qid": "Q242271"
+},
+"Klara_Amalie_Skoglund": {
+"name": "Klara Amalie Skoglund",
+"kind": "rewrite",
+"qid": "Q6419712"
+},
+"Kristiana_Libane_Skele": {
+"name": "Kristiāna Lībane-Šķēle",
+"kind": "new",
+"qid": "Q11748225"
+},
+"Kristina_Alekseevna_Lal_ko": {
+"name": "Kristina Alekseevna Lâlʹko",
+"kind": "new",
+"qid": "Q13033319"
+},
+"Larisa_Dmitrieva": {
+"name": "Larisa Dmitrieva",
+"kind": "new",
+"qid": "Q12662500"
+},
+"Larysa_Ivshyna": {
+"name": "Larysa Ivshyna",
+"kind": "new",
+"qid": "Q12073877"
+},
+"Leida_Kibuvits": {
+"name": "Leida Kibuvits",
+"kind": "rewrite",
+"qid": "Q1814763"
+},
+"Lena_Qad_yrova": {
+"name": "Lena Qadıyrova",
+"kind": "new",
+"qid": "Q106328124"
+},
+"Leopoldine_Princess_of_Liechtenstein": {
+"name": "Leopoldine von Sternberg",
+"kind": "rewrite",
+"qid": "Q274521"
+},
+"Leyla_Aralbaeva": {
+"name": "Leyla Aralbaeva",
+"kind": "new",
+"qid": "Q24351498"
+},
+"Lieve_Maes": {
+"name": "Lieve Maes",
+"kind": "rewrite",
+"qid": "Q781578"
+},
+"Liliana_Carbajal_Mendez": {
+"name": "Liliana Carbajal Méndez",
+"kind": "rewrite",
+"qid": "Q18638214"
+},
+"Lillian_Harman": {
+"name": "Lillian Harman",
+"kind": "rewrite",
+"qid": "Q17166615"
+},
+"Lindiwe_Mazibuko": {
+"name": "Lindiwe Mazibuko",
+"kind": "rewrite",
+"qid": "Q937119"
+},
+"Lotte_Feder": {
+"name": "Lotte Feder",
+"kind": "new",
+"qid": "Q377604"
+},
+"Madhu_Azad": {
+"name": "Madhu Azad",
+"kind": "rewrite",
+"qid": "Q131439542"
+},
+"Maggie_Alphonsi": {
+"name": "Maggie Alphonsi",
+"kind": "rewrite",
+"qid": "Q3290460"
+},
+"Malak_Ismael": {
+"name": "Malak Ismael",
+"kind": "new",
+"qid": "Q105969816"
+},
+"Manzila_Uddin_Baroness_Uddin": {
+"name": "Manzila Uddin, Baroness Uddin",
+"kind": "rewrite",
+"qid": "Q2100977"
+},
+"Margaret_Kobia": {
+"name": "Margaret Kobia",
+"kind": "rewrite",
+"qid": "Q47539824"
+},
+"Margareta_of_Opole": {
+"name": "Margareta of Opole",
+"kind": "rewrite",
+"qid": "Q2154569"
+},
+"Margarita_Tsomou": {
+"name": "Margarita Tsomou",
+"kind": "rewrite",
+"qid": "Q66125826"
+},
+"Margarita_Uria": {
+"name": "Margarita Uria",
+"kind": "new",
+"qid": "Q5997120"
+},
+"Marguerite_Poullain": {
+"name": "Marguerite Poullain",
+"kind": "rewrite",
+"qid": "Q77250221"
+},
+"Maria_Auxiliadora_Correa_Zamora": {
+"name": "María Auxiliadora Correa Zamora",
+"kind": "new",
+"qid": "Q11771005"
+},
+"Maria_Dolors_Laffitte_i_Masjoan": {
+"name": "Maria Dolors Laffitte i Masjoan",
+"kind": "new",
+"qid": "Q9028860"
+},
+"Maria_Eleni_Koppa": {
+"name": "Maria-Eleni Koppa",
+"kind": "new",
+"qid": "Q3296417"
+},
+"Maria_Victoria_Rosell_Aguilar": {
+"name": "María Victoria Rosell Aguilar",
+"kind": "new",
+"qid": "Q43990346"
+},
+"Maria_Zofia_Onufrowicz_P_oska": {
+"name": "Maria Zofia Onufrowicz-Płoska",
+"kind": "new",
+"qid": "Q4335032"
+},
+"Maria_del_Mar_Garcia_Puig": {
+"name": "María del Mar García Puig",
+"kind": "new",
+"qid": "Q22227974"
+},
+"Mariana_Carvalho_politician_born_1994": {
+"name": "Mariana Carvalho Silva",
+"kind": "rewrite",
+"qid": "Q125572801"
+},
+"Marie_Hjelmer": {
+"name": "Marie Hjelmer",
+"kind": "rewrite",
+"qid": "Q12326070"
+},
+"Marie_Wahlgren": {
+"name": "Marie Wahlgren",
+"kind": "rewrite",
+"qid": "Q4990089"
+},
+"Maris_Lauri": {
+"name": "Maris Lauri",
+"kind": "rewrite",
+"qid": "Q16405768"
+},
+"Marivi_Monteserin": {
+"name": "Mariví Monteserín",
+"kind": "new",
+"qid": "Q19647658"
+},
+"Mariya_Berseneva": {
+"name": "Mariya Berseneva",
+"kind": "new",
+"qid": "Q4085178"
+},
+"Mariya_Bryntseva": {
+"name": "Mariya Bryntseva",
+"kind": "new",
+"qid": "Q4097381"
+},
+"Marufatu_Abiola_Bawuah": {
+"name": "Marufatu Abiola Bawuah",
+"kind": "rewrite",
+"qid": "Q69625990"
+},
+"Mary_McAleese": {
+"name": "Mary McAleese",
+"kind": "rewrite",
+"qid": "Q174662"
+},
+"Mathapelo_Siwisa": {
+"name": "Annacleta Mathapelo Siwisa",
+"kind": "rewrite",
+"qid": "Q64399430"
+},
+"Mechthild_von_Alemann": {
+"name": "Mechthild von Alemann",
+"kind": "new",
+"qid": "Q1915625"
+},
+"Mileva_Maric": {
+"name": "Mileva Marić",
+"kind": "rewrite",
+"qid": "Q76346"
+},
+"Mimi_Kestelijn_Sierens": {
+"name": "Mimi Kestelijn-Sierens",
+"kind": "new",
+"qid": "Q3314603"
+},
+"Mine_G_K_r_kkanat": {
+"name": "Mine G. Kırıkkanat",
+"kind": "new",
+"qid": "Q3314805"
+},
+"Miriyala_Sirisha_Devi": {
+"name": "Miriyala Sirisha Devi",
+"kind": "rewrite",
+"qid": "Q126363911"
+},
+"Mirjam_Vire_Tuominen": {
+"name": "Mirjam Vire-Tuominen",
+"kind": "new",
+"qid": "Q4984709"
+},
+"Moa_Herngren": {
+"name": "Moa Herngren",
+"kind": "new",
+"qid": "Q4953771"
+},
+"Monica_Carrillo": {
+"name": "Mónica Carrillo Martínez",
+"kind": "rewrite",
+"qid": "Q9048207"
+},
+"Monica_Iozzi": {
+"name": "Monica Iozzi",
+"kind": "rewrite",
+"qid": "Q149063"
+},
+"Monika_Feth": {
+"name": "Monika Feth",
+"kind": "new",
+"qid": "Q102880"
+},
+"Montserrat_Galceran_Huguet": {
+"name": "Montserrat Galcerán Huguet",
+"kind": "new",
+"qid": "Q21426789"
+},
+"Natalya_Yeprikyan": {
+"name": "Natalya Yeprikyan",
+"kind": "new",
+"qid": "Q4176104"
+},
+"Nona_Ines_Vilarino": {
+"name": "Nona Inés Vilariño",
+"kind": "new",
+"qid": "Q12393985"
+},
+"Nourida_Ateshi": {
+"name": "Nourida Ateshi",
+"kind": "new",
+"qid": "Q2005336"
+},
+"Ogive_of_Luxembourg": {
+"name": "Ogive of Luxembourg",
+"kind": "new",
+"qid": "Q5260727"
+},
+"Olga_Varencova": {
+"name": "Olga Varencova",
+"kind": "new",
+"qid": "Q4103775"
+},
+"Olubanke_King_Akerele": {
+"name": "Olubanke King Akerele",
+"kind": "rewrite",
+"qid": "Q436587"
+},
+"Padma_Devender_Reddy": {
+"name": "Padma Devender Reddy",
+"kind": "rewrite",
+"qid": "Q7123828"
+},
+"Palmira_San_Juan_Barbero": {
+"name": "Palmira San Juan Barbero",
+"kind": "new",
+"qid": "Q130530278"
+},
+"Paola_Gaiotti_De_Biase": {
+"name": "Paola Gaiotti De Biase",
+"kind": "new",
+"qid": "Q3893565"
+},
+"Paquita_Tomas": {
+"name": "Francisca Tomàs Suau",
+"kind": "rewrite",
+"qid": "Q9055269"
+},
+"Pauline_Kael": {
+"name": "Pauline Kael",
+"kind": "rewrite",
+"qid": "Q436910"
+},
+"Pepe_Trevor": {
+"name": "Pepe Trevor",
+"kind": "rewrite",
+"qid": "Q7166242"
+},
+"Rachael_Ray": {
+"name": "Rachael Ray",
+"kind": "rewrite",
+"qid": "Q257943"
+},
+"Rashmi_Arya": {
+"name": "Rashmi Arya",
+"kind": "rewrite",
+"qid": "Q111221741"
+},
+"Razan_Moughrabi": {
+"name": "Razan Moughrabi",
+"kind": "new",
+"qid": "Q7299485"
+},
+"Reshmin_Chowdhury": {
+"name": "Reshmin Chowdhury",
+"kind": "rewrite",
+"qid": "Q16206397"
+},
+"Rita_Cosby": {
+"name": "Rita Cosby",
+"kind": "rewrite",
+"qid": "Q9310601"
+},
+"Rosangela_Reis": {
+"name": "Rosângela Reis",
+"kind": "new",
+"qid": "Q10364579"
+},
+"Roseanne_Barr": {
+"name": "Roseanne Barr",
+"kind": "rewrite",
+"qid": "Q232301"
+},
+"Roya_Piraei": {
+"name": "Roya Piraei",
+"kind": "new",
+"qid": "Q115650116"
+},
+"Sabine_Poleyn": {
+"name": "Sabine Poleyn",
+"kind": "rewrite",
+"qid": "Q2281952"
+},
+"Samira_bint_Mohamed_Al_Moosa": {
+"name": "Samira bint Mohamed Al-Moosa",
+"kind": "rewrite",
+"qid": "Q17011081"
+},
+"Sara_Lovestam": {
+"name": "Sara Lövestam",
+"kind": "new",
+"qid": "Q4989140"
+},
+"Selma_R_za": {
+"name": "Selma Rıza",
+"kind": "rewrite",
+"qid": "Q6059113"
+},
+"Shradha_Sharma": {
+"name": "Shradha Sharma",
+"kind": "new",
+"qid": "Q27990568"
+},
+"Sihem_Bensedrine": {
+"name": "Sihem Bensedrine",
+"kind": "rewrite",
+"qid": "Q541780"
+},
+"Silvia_Fregolent": {
+"name": "Silvia Fregolent",
+"kind": "rewrite",
+"qid": "Q16606250"
+},
+"Silvira_Tomasini": {
+"name": "Silvira Tomasini",
+"kind": "new",
+"qid": "Q12758824"
+},
+"Siti_Nurhaliza": {
+"name": "Siti Nurhaliza",
+"kind": "rewrite",
+"qid": "Q2725555"
+},
+"Sofia_Lundberg": {
+"name": "Sofia Lundberg",
+"kind": "new",
+"qid": "Q27042164"
+},
+"Sorina_Pintea": {
+"name": "Sorina Pintea",
+"kind": "new",
+"qid": "Q28112576"
+},
+"Stefanie_Sargnagel": {
+"name": "Stefanie Sargnagel",
+"kind": "new",
+"qid": "Q23059289"
+},
+"Sultana_Douha": {
+"name": "Sultana Doha",
+"kind": "rewrite",
+"qid": "Q100724326"
+},
+"Susan_T_Sommer": {
+"name": "Susan T. Sommer",
+"kind": "rewrite",
+"qid": "Q16981074"
+},
+"Susanne_Paivarinta": {
+"name": "Susanne Päivärinta",
+"kind": "new",
+"qid": "Q25843393"
+},
+"Tamara_Baroni": {
+"name": "Tamara Baroni",
+"kind": "new",
+"qid": "Q2391170"
+},
+"Tatyana_Ustinova": {
+"name": "Tatyana Ustinova",
+"kind": "new",
+"qid": "Q3482274"
+},
+"Tebogo_Mashego": {
+"name": "Tebogo Mashego",
+"kind": "new",
+"qid": "Q43564808"
+},
+"Titi_Oyinsan": {
+"name": "Titi Oyinsan",
+"kind": "new",
+"qid": "Q28861465"
+},
+"Victorious_Zawedde": {
+"name": "Zawedde Victorious",
+"kind": "rewrite",
+"qid": "Q105966758"
+},
+"Vivian_Urdaneta": {
+"name": "Vivian Urdaneta",
+"kind": "new",
+"qid": "Q2232596"
+},
+"Viviane_Moore": {
+"name": "Viviane Moore",
+"kind": "new",
+"qid": "Q3561586"
+},
+"Winni_Grosb_ll": {
+"name": "Winni Grosbøll",
+"kind": "new",
+"qid": "Q2201197"
+},
+"Yelena_Saparina": {
+"name": "Yelena Saparina",
+"kind": "new",
+"qid": "Q14889338"
+},
+"Yvette_Fuillet": {
+"name": "Yvette Fuillet",
+"kind": "new",
+"qid": "Q16262833"
+},
+"Zainunnisa_Gool": {
+"name": "Zainunnisa Gool",
+"kind": "rewrite",
+"qid": "Q8064867"
+},
+"Zanna_Kulakova": {
+"name": "Žanna Kulakova",
+"kind": "new",
+"qid": "Q3736489"
+}
+}
+}
