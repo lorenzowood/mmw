@@ -7,40 +7,41 @@ sources: ["https://fr.wikipedia.org/wiki/Viviane_Moore", "https://www.wikidata.o
 other_wikipedias: ["ckb", "fa", "fr", "mzn"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Viviane Moore (born 3 July 1960) is a French journalist and novelist. She is best known for a series of historical crime novels featuring a recurring hero, Galeran de Lesneven, a young knight of Léon through his father and a Gascon through his mother. She has also written further crime and historical series, other novels, and books and short stories for young readers.
+Viviane Moore (born 3 July 1960 in Hong Kong[^1]) is a French journalist and novelist. She is known for a series of historical crime novels featuring a recurring hero, Galeran de Lesneven, a young knight from Léon on his father's side and from Gascony on his mother's.[^2]
 
-## Early life and career
+## Career
 
-Moore was born in Hong Kong, the daughter of an architect and a stained-glass artist (*maître-verrier*). According to the French source, she was born in a rickshaw stuck in traffic, her parents having been unable to reach the nearest maternity hospital in time.
+Moore began her career as a [photographer](https://en.wikipedia.org/wiki/Photographer) at the age of 19. She then worked as a [freelance](https://en.wikipedia.org/wiki/Freelancer) [journalist](https://en.wikipedia.org/wiki/Journalist) before devoting herself entirely to writing. Her [historical crime novels](https://en.wikipedia.org/wiki/Historical_mystery) featuring Galeran de Lesneven quickly brought her to wide public attention. That success grew with the Saga of Tancrède the Norman (*Saga de Tancrède le Normand*), published in the Grands Détectives imprint of 10/18.
 
-She began her career as a photographer at the age of 19, then worked as a freelance journalist before devoting herself entirely to writing. She lives near Chartres.
+## Early life
 
-Her Galeran de Lesneven novels quickly brought her to the attention of a wide readership. That success grew with the Tancrède the Norman saga, published in the Grands Détectives collection of 10/18.
+Moore was born in [Hong Kong](https://en.wikipedia.org/wiki/Hong_Kong). Her father was an [architect](https://en.wikipedia.org/wiki/Architect) and her mother a stained-glass maker. She now lives near [Chartres](https://en.wikipedia.org/wiki/Chartres).
 
 ## Works
 
 ### Galeran de Lesneven series
 
-The volumes were not published in the chronological order of the novels. The series was published by Éditions du Masque, with paperback reissues by Le Livre de poche. It comprises seven numbered volumes:
+The volumes were not published in the chronological order of the novels. The series was published by Éditions du Masque and reissued by [Le Livre de Poche](https://en.wikipedia.org/wiki/Le_Livre_de_Poche). It includes:
 
-1. *La Couleur de l'archange* (1999)
-2. *Fauve* (2002)
-3. *Bleu Sang* (1997)
-4. *Noir Roman* (1997)
-5. *Rouge sombre* (1997)
-6. *Blanc Chemin* (1998)
-7. *Jaune sable* (1998)
-
-Two further novels, *Vert-de-gris* (1999) and *Les Oiseaux de Rhiannon* (2000), were also published by Éditions du Masque.
+- *La Couleur de l'archange* (1999, volume 1)
+- *Fauve* (2002, volume 2)
+- *Bleu Sang* (volume 3)
+- *Noir Roman* (volume 4)
+- *Rouge sombre* (volume 5)
+- *Blanc Chemin* (volume 6)
+- *Jaune sable* (volume 7)
+- *Les Oiseaux de Rhiannon* (2000)
+- *Vert-de-gris* (1999), published directly in paperback with no earlier large-format edition
 
 ### Celtic trilogy
 
-The trilogy was published by Éditions du Masque: *Par le feu* (2004), *Par la vague* (2004) and *Par le vent* (2005).
+Published by Éditions du Masque: *Par le feu* (2004), *Par la vague* (2004) and *Par le vent* (2005).
 
 ### Saga of Tancrède the Norman
 
-Published by 10/18 in the Grands Détectives collection under the series subtitle *L'épopée des Normands de Sicile*, the saga runs to seven volumes:
+Seven novels subtitled *L'épopée des Normands de Sicile*, published by 10/18 in the Grands Détectives series:
 
 - *Le Peuple du vent* (2006)
 - *Les Guerriers fauves* (2006)
@@ -52,13 +53,13 @@ Published by 10/18 in the Grands Détectives collection under the series subtitl
 
 ### Japanese trilogy
 
-- *Intramuros* (Éditions du Masque, 2000)
-- *Tokyo des ténèbres* (Flammarion, 2001; reissued by J'ai lu in 2002 and by Elytis in 2007)
-- *Ombre japonaise* (Flammarion, 2003; reissued by Elytis in 2008)
+- *Intramuros* (2000, Éditions du Masque)
+- *Tokyo des ténèbres* (2001, [Flammarion](https://en.wikipedia.org/wiki/Groupe_Flammarion); reissued by J'ai lu in 2002 and by Elytis in 2007)
+- *Ombre japonaise* (2003, [Flammarion](https://en.wikipedia.org/wiki/Groupe_Flammarion); reissued by Elytis in 2008)
 
 ### Alchemia series
 
-All titles were published by 10/18 in the Grands Détectives collection:
+Published by 10/18 in the Grands Détectives series:
 
 - *La Femme sans tête* (2014)
 - *L'Homme au masque de verre* (2016)
@@ -68,33 +69,32 @@ All titles were published by 10/18 in the Grands Détectives collection:
 
 ### Other novels
 
-- *Ilianday* (Éditions du Masque, 2001)
-- *Le Passager silencieux* (Flammarion, 2005)
-- *79° nord* (Elytis, 2009)
-- *Ainsi puis-je mourir* (10/18, 2013)
-- *Les Gardiens de la lagune* (10/18, 2019)
-- *La Quête de l'Orphanus* (10/18, 2022)
+- *Ilianday* (2001, Éditions du Masque)
+- *Le Passager silencieux* (2005, [Flammarion](https://en.wikipedia.org/wiki/Groupe_Flammarion))
+- *79° nord* (2009, Elytis)
+- *Ainsi puis-je mourir* (2013, 10/18)
+- *Les Gardiens de la lagune* (2019, 10/18)
+- *La Quête de l'Orphanus* (2022, 10/18)
 
-### Books for young readers
+### Other fiction
 
-Novels:
-
-- *Le Seigneur sans visage* (Flammarion, Castor Poche, 2005)
-- *Haro !* (Thierry Magnier, 2007)
-- *Made In Japan* (Rageot, 2008)
-- *La Nuit du loup vert* (Flammarion, Castor Poche, 2012)
+- *Le Seigneur sans visage* (2005, [Flammarion](https://en.wikipedia.org/wiki/Groupe_Flammarion), Castor Poche)
+- *Haro !* (2007, Thierry Magnier)
+- *Made In Japan* (2008, Rageot)
+- *La Nuit du loup vert* (2012, [Flammarion](https://en.wikipedia.org/wiki/Groupe_Flammarion), Castor Poche)
 - *Le Château du Diable Rouge* (2015)
-- *Le Maitre de l'arc*, written with Stéphane Gerland (Gallimard Jeunesse, 2017)
+- *Le Maitre de l'arc* (2017, with Stéphane Gerland, [Gallimard Jeunesse](https://en.wikipedia.org/wiki/Gallimard_Jeunesse))
 
-Short stories:
+### Short stories
 
-- "L'Ordalie des flammes", in the collection *La Danse des maudits* (Rageot, 2005)
-- "Après moi, le déluge", in *Nouvelles vertes* (Thierry Magnier, 2005)
-- "L'Œil des anges", in *Nouvelles re-vertes* (Thierry Magnier, 2008)
+- "L'Ordalie des flammes", in the collection *La Danse des maudits* (2005, Rageot)
+- "Après moi, le déluge", in the collection *Nouvelles vertes* (2005, Thierry Magnier)
+- "L'Œil des anges", in the collection *Nouvelles re-vertes* (2008, Thierry Magnier)
 
 ## Sources
 
 - French Wikipedia, "Viviane Moore": https://fr.wikipedia.org/wiki/Viviane_Moore
 - Wikidata: Q3561586
-- Bibliothèque nationale de France (BnF) catalogue records, as cited in the French article: 37199187 (*Les Oiseaux de Rhiannon*) and 37036839 (*Vert-de-gris*)
-- Official website ("Site officiel"), as listed under external links in the French article
+
+[^1]: [=](http://www.vivianemoore.com/pages/biographie.htm)
+[^2]: bas page 19 éditions Labyrinthes "Rouge Sombre"

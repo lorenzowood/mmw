@@ -7,27 +7,25 @@ sources: ["https://de.wikipedia.org/wiki/María_Auxiliadora_Correa_Zamora", "htt
 other_wikipedias: ["arz", "de", "fr", "pl"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-María Auxiliadora Correa Zamora (born 24 May 1972) is a Spanish politician of the Partido Popular (PP). She was a member of the Senate of Spain in two periods, served for many years on the town council of Puebla de la Calzada, and became a Member of the European Parliament in January 2012.
+**María Auxiliadora Correa Zamora** (born [24 May](https://en.wikipedia.org/wiki/May_24) [1972](https://en.wikipedia.org/wiki/1972) in [Badajoz](https://en.wikipedia.org/wiki/Badajoz)) is a Spanish politician of the [Partido Popular](https://en.wikipedia.org/wiki/People%27s_Party_%28Spain%29) (PP). She was a municipal councillor in Puebla de la Calzada from 1995 to 2012 and served twice as a [senator](https://en.wikipedia.org/wiki/Senate_of_Spain). In January 2012 she entered the [European Parliament](https://en.wikipedia.org/wiki/European_Parliament) as a replacement member.
 
-## Education and early career
+## Education and professional career
 
-In 1996 Correa Zamora obtained a bachelor's degree in law from the University of Extremadura. She subsequently worked as an expert in the prevention of occupational risks, including for the University of Barcelona.
+In 1996 Correa Zamora obtained a bachelor's degree in law from the [University of Extremadura](https://en.wikipedia.org/wiki/University_of_Extremadura). She then worked as an expert in the prevention of occupational risks, including for the [University of Barcelona](https://en.wikipedia.org/wiki/University_of_Barcelona).
 
 ## Political career
 
-Within the PP, Correa Zamora has been a member of the local executive of the party in Puebla de la Calzada, and of the executive committee and the presidium of the party in the province of Badajoz.
+Within the PP, Correa Zamora sat on the local board in [Puebla de la Calzada](https://en.wikipedia.org/wiki/Puebla_de_la_Calzada). She also sat on the executive committee and the board in the [Province of Badajoz](https://en.wikipedia.org/wiki/Province_of_Badajoz).
 
-From 1995 to 2012 she was a member of the town council of Puebla de la Calzada. She served as a senator from 2000 to 2004 and again from 2007 to 2008.
-
-In January 2012 she succeeded Íñigo Méndez de Vigo as a Member of the European Parliament, taking over his seat after he left it.
+She was a member of the town council of Puebla de la Calzada from 1995 to 2012. She was a senator from 2000 to 2004 and again from 2007 to 2008. In January 2012 she took the seat in the European Parliament vacated by the outgoing member [Íñigo Méndez de Vigo](https://en.wikipedia.org/wiki/%C3%8D%C3%B1igo_M%C3%A9ndez_de_Vigo).
 
 ## Other activities
 
-Correa Zamora is an active member of the Landfrauenverband (rural women's association) of Badajoz.
+Correa Zamora is an active member of the rural women's association of Badajoz.
 
 ## Sources
 
-- [María Auxiliadora Correa Zamora](https://de.wikipedia.org/wiki/María_Auxiliadora_Correa_Zamora), German Wikipedia
-- Wikidata item Q11771005
-- María Auxiliadora Correa Zamora, in the Members database of the European Parliament (as named in the German Wikipedia article's external links)
+- de Wikipedia: [María Auxiliadora Correa Zamora](https://de.wikipedia.org/wiki/María_Auxiliadora_Correa_Zamora)
+- Wikidata: Q11771005

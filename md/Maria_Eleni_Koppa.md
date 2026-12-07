@@ -7,19 +7,20 @@ sources: ["https://pl.wikipedia.org/wiki/Maria_Eleni_Kopa", "https://www.wikidat
 other_wikipedias: ["arz", "de", "el", "fr", "pl"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Maria-Eleni Koppa (Greek: Μαριλένα Κόππα; born 1 March 1963 in Athens) is a Greek politician and lawyer who served as a Member of the European Parliament in the sixth and seventh parliamentary terms.
+Maria Eleni Kopa (Greek: Μαριλένα Κόππα; born 1 March 1963 in [Athens](https://en.wikipedia.org/wiki/Athens)) is a [Greek](https://en.wikipedia.org/wiki/Greece) politician and lawyer who served as a [Member of the European Parliament](https://en.wikipedia.org/wiki/European_Parliament) in the sixth and seventh terms.
 
 ## Education and early career
 
-Koppa graduated in law from the University of Athens in 1985. She subsequently studied in Brussels and Paris, obtaining a DEA (diplôme d'études approfondies) and a doctorate in comparative politics. She has been a member of the Athens bar association since 1985. From 1994 to 2000 she worked as an adviser on the Balkans at the Ministry of Foreign Affairs. In 2002 she also began an academic career at Panteion University.
+Kopa graduated in law from the [University of Athens](https://en.wikipedia.org/wiki/National_and_Kapodistrian_University_of_Athens) in 1985. She then studied in [Brussels](https://en.wikipedia.org/wiki/City_of_Brussels) and [Paris](https://en.wikipedia.org/wiki/Paris), obtaining a DEA diploma and a doctorate in comparative politics. She has been a member of the Athens bar association since 1985. From 1994 to 2000 she was an adviser on the [Balkans](https://en.wikipedia.org/wiki/Balkans) at the Ministry of Foreign Affairs. In 2002 she also began academic work at Panteion University.
 
 ## Political career
 
-In 2005 Koppa joined the national council of the Panhellenic Socialist Movement (PASOK). The previous year she had stood unsuccessfully for the European Parliament on the party's list. She nonetheless took up a seat as a Member of the European Parliament during the parliamentary term in autumn 2007, and was re-elected in the 2009 elections. In the seventh term she joined the socialist group, as well as the Committee on Foreign Affairs and its Subcommittee on Security and Defence.
+In 2005 Kopa joined the national council of the [Panhellenic Socialist Movement](https://en.wikipedia.org/wiki/PASOK) (PASOK). The previous year she had stood unsuccessfully for the European Parliament on the party's list. She nevertheless took up a seat as a Member of the European Parliament during the [sixth term](https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_%282004%E2%80%932009%29), in autumn 2007. She was re-elected in the [2009 election](https://en.wikipedia.org/wiki/2009_European_Parliament_election_in_Greece), and in the [seventh term](https://en.wikipedia.org/wiki/List_of_members_of_the_European_Parliament_%282009%E2%80%932014%29) she joined the [socialist group](https://en.wikipedia.org/wiki/Progressive_Alliance_of_Socialists_and_Democrats) and became a member of the Committee on Foreign Affairs and the Subcommittee on Security and Defence.
 
 ## Sources
 
 - Polish Wikipedia, "Maria Eleni Kopa": https://pl.wikipedia.org/wiki/Maria_Eleni_Kopa
-- Wikidata, Q3296417
-- Profile on the website of the European Parliament (as cited in the Polish Wikipedia article)
+- Wikidata: Q3296417
+- Profile on the European Parliament website (as named in the source)

@@ -6,26 +6,35 @@ wikipedia_title: "Irma_Avegno"
 status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Irma_Avegno"]
 compared_with: "Carlos_Páez_Rodríguez"
+links_removed: 0
 ---
-Irma Avegno (20 December 1881 – June 1913) was a Uruguayan financier and moneylender from Montevideo. She also bet on horse races. Regarded in her time as liberal and transgressive, she died in Lomas de Zamora, Argentina, as a fugitive from Uruguayan justice, and the debts she left behind caused a scandal for the government of José Batlle y Ordóñez.
+**Irma Avegno** (20 December 1881 – June 1913) was a Uruguayan [moneylender](https://en.wikipedia.org/wiki/Moneylender) and financier in [Montevideo](https://en.wikipedia.org/wiki/Montevideo) high society.[^1] She died in Argentina in 1913 as a fugitive from Uruguayan justice, after her unpaid debts caused a scandal that shook the government of [José Batlle y Ordóñez](https://en.wikipedia.org/wiki/Jos%C3%A9_Batlle_y_Ord%C3%B3%C3%B1ez).[^1]
 
-## Career and public reputation
-Avegno dealt in financial business as a moneylender and took part in activities traditionally reserved for men, such as betting on horse races. Her contemporaries considered her liberal and transgressive on both counts. Her openly stated homosexual orientation, which could only be recognised implicitly at the time, also contributed to that perception.
+## Biography
 
-## Background
-Avegno belonged to the Montevidean high society and to a wealthy landowning family linked politically to the Colorado Party. According to her birth certificate, her parents were Emilio Avegno and María de Ávila. Her father was a deputy of that party for Artigas Department, and her uncle, Dr José Romeu, was Secretary of State, both during the second government of Batlle y Ordóñez.
+Avegno was born into a wealthy landowning family allied to the [Colorado Party](https://en.wikipedia.org/wiki/Colorado_Party_%28Uruguay%29). According to her birth certificate, her parents were Emilio Avegno and María de Ávila. Her father was a deputy for the party for [Artigas Department](https://en.wikipedia.org/wiki/Artigas_Department), and her uncle, Dr. José Romeu, was Secretary of State, both during the second government of Batlle y Ordóñez.
+
+She worked in financial business as a moneylender and also took part in activities traditionally reserved for men, such as betting on horse races. Her contemporaries considered her liberal and transgressive,[^2] a perception that was also shaped by her openly stated [homosexual orientation](https://en.wikipedia.org/wiki/Lesbian), which could only be recognized implicitly at the time.[^3]
 
 ## Death
-Avegno died in strange circumstances in Lomas de Zamora, Buenos Aires Province, Argentina, as a fugitive from Uruguayan justice. The scandal unleashed by the debts she left after escaping from the country sent a shockwave through the government of Batlle y Ordóñez. The official cause of death was suicide.
 
-Her body was buried in the Central Cemetery of Montevideo, after arriving on the steamer *Roma*, which was awaited by a crowd.
+Avegno died in strange circumstances in [Lomas de Zamora](https://en.wikipedia.org/wiki/Lomas_de_Zamora_Partido), [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires_Province) Province, [Argentina](https://en.wikipedia.org/wiki/Argentina), as a fugitive from Uruguayan justice. The scandal unleashed by the debts that she left after escaping from the country sent a shockwave through the government of Batlle y Ordóñez. The official cause of death was suicide.[^1]
+
+Her body was buried in the [Central Cemetery of Montevideo](https://en.wikipedia.org/wiki/Central_Cemetery_of_Montevideo), after having arrived on the steamer *Roma*, which was awaited by a crowd.[^4]
 
 ## Works about her life
-- Armas, Dino (2012). *Se ruega no enviar coronas* (theatre). Montevideo: Estuario. ISBN 9789974687998.
-- Vigil, Mercedes (2000). *Una mujer inconveniente: la historia de Irma Avegno* (narrative). Montevideo: Fin de Siglo. ISBN 9789974687998.
+
+- [Armas, Dino](https://en.wikipedia.org/wiki/Dino_Armas) (2012). *Se ruega no enviar coronas* (theater). Montevideo: Estuario [ISBN](https://en.wikipedia.org/wiki/ISBN_%28identifier%29) 9789974687998
+- Vigil, Mercedes (2000). *Una mujer inconveniente: la historia de Irma Avegno* (narrative). Montevideo: Fin de Siglo [ISBN](https://en.wikipedia.org/wiki/ISBN_%28identifier%29) 9789504912606
 
 ## What Mappa Mundi changed
-- **Gender marking in the first sentence:** The original called her "a Uruguayan woman of Montevidean high society who devoted herself to financial affairs". This named her gender and social standing but gave her no occupation. The lead now says she was a financier and moneylender, which is what she did.
-- **Career placed after family:** The original opened its biography with "the daughter of Emilio Avegno and María de Ávila" and her male relatives' political posts, and only then reached her work. Her work and reputation now come first, and family background follows in its own section.
-- **Activities framed as "reserved for men":** The original lead did not state what she did. The text also presented betting as notable because it was "traditionally reserved for men". The lead now states the activities directly. The gendered framing is kept in the body only as the reason for her contemporaries' reaction, which is the sourced point.
-- **Vague "devoted herself to financial affairs":** This wording is softer and less specific than the later "moneylender". It was replaced with the specific occupation, as is normal in biographies of men in finance.
+
+- **Gender marking in the first sentence:** the original called her "a Uruguayan woman of Montevidean high society who devoted herself to financial affairs". Leading with "woman" and a vague social position hides what she did. The lead now names her occupation, moneylender and financier, and states why she is notable.
+- **Family placed ahead of her career:** the Biography section began "Irma Avegno was the daughter of Emilio Avegno and María de Ávila", defining her by her parentage first. It now opens with her family background, folded into one sentence that leads with her as the subject, and the parents are mentioned as part of that background.
+- **First-name usage:** the original used "Irma Avegno" in the body text where a surname would be conventional. The body now uses "Avegno", as it does for men in biographies.
+- **Framing of her finances as a personal quirk:** "she dedicated herself to financial business (she was a moneylender) and to activities traditionally reserved for men" bundled her profession with betting as a transgression. The text now states her work as a moneylender plainly, then notes the horse-race betting separately as an activity from which she was traditionally excluded.
+
+[^1]: Guerra, Federico Gastón (25 February 2013). ["Irma Avegno: Una historia enmarcada en la leyenda"](https://web.archive.org/web/20171210232001/http://www.diariolatercera.com.ar/0/vnc/nota.vnc?id=793) \[Irma Avegno: A History Framed in the Legend\]. *Diario La Tercera* (in Spanish). Argentina. Archived from [the original](http://www.diariolatercera.com.ar/0/vnc/nota.vnc?id=793) on 10 December 2017. Retrieved 10 December 2017.
+[^2]: ["Folleto programa"](http://www.mec.gub.uy/innovaportal/file/12030/1/folleto_programa.pdf) (PDF) (in Spanish). [Ministry of Education and Culture](https://en.wikipedia.org/wiki/Ministry_of_Education_and_Culture_%28Uruguay%29). Retrieved 10 December 2017.
+[^3]: Brazeiro, Héctor. ["Breve historia de Piedras Blancas. Parte 5"](http://www.raicesuruguay.com/raices/brevehistoria_piedrasblancas.html) \[Brief History of Piedras Blancas. Part 5\]. *Revista Raíces* (in Spanish). Retrieved 10 December 2017.
+[^4]: ["Irma Avegno"](http://hemerotecadigital.bne.es/issue.vm?id=0004448307&search=&lang=es). *Caras y Caretas* (in Spanish). Vol. 16, no. 768. Buenos Aires. 21 June 1913. pp. 98–100. Retrieved 10 December 2017 – via Biblioteca Nacional de España.

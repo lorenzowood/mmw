@@ -7,43 +7,30 @@ sources: ["https://es.wikipedia.org/wiki/Elena_Saparina", "https://www.wikidata.
 other_wikipedias: ["ca", "de", "es", "fr", "pt"]
 enwiki_deletions: 1
 grokipedia: false
+links_removed: 0
 ---
-Yelena Saparina (Russian: Елена Викторовна Сапарина, Yelena Viktorovna Saparina; born 15 June 1931) is a Russian journalist and writer. She graduated from the Faculty of Journalism at Moscow State University in 1954 and was later editor of the magazine *Znanie-Sila* ("Knowledge is Power"). She is known for books on cybernetics, artificial intelligence and related sciences, and she was widely read in the 1970s for her ability to explain complex problems simply.
-
-## Early life and education
-
-Saparina was born in Moscow on 15 June 1931. In 1954 she graduated from the Faculty of Journalism at the University of Moscow.
+Yelena Viktorovna Saparina (Russian: Елена Викторовна Сапарина; born 15 June 1931) is a Russian journalist and [writer](https://en.wikipedia.org/wiki/Writer) who was director of the magazine *Znanie-Sila* ("Knowledge Is Power"). She was born in [Moscow](https://en.wikipedia.org/wiki/Moscow). In 1972 she published a book on [artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence) and related fields. She was very popular in the 1970s for her ability to explain complex problems easily.[^1][^2][^3][^4]
 
 ## Career
 
-Saparina served as director of the magazine *Znanie-Sila*. She also wrote popular works on science. In 1972 she published *Cybernetics Within Us* (*La cibernética dentro de nosotros*), a book dealing with artificial intelligence, heuristics, biology, psychology, cybernetics and bionics. She was very popular in the 1970s because she could explain complex problems with ease.
+In 1954 Saparina graduated from the Faculty of Journalism of [Moscow State University](https://en.wikipedia.org/wiki/Moscow_State_University).[^2] She was later director of the magazine *Znanie-Sila* (Spanish: "Conocimiento es Fuerza").
 
 ## Works
 
-The Spanish Wikipedia article lists the following works. The titles below are translated from the Spanish forms given there.
+In 1972 she published *Cybernetics Within Us* (Spanish: *La cibernética dentro de nosotros*). The book discusses artificial intelligence, [heuristics](https://en.wikipedia.org/wiki/Heuristic), [biology](https://en.wikipedia.org/wiki/Biology), [psychology](https://en.wikipedia.org/wiki/Psychology), [cybernetics](https://en.wikipedia.org/wiki/Cybernetics) and [bionics](https://en.wikipedia.org/wiki/Bionics).
 
-- 1959 – *The Celestial Surveyor* (*El agrimensor celestial*)
-- 1962 – *Man, the Cybernetic Animal* (*El Hombre, animal cibernético*)
-- 1963 – *Tortila Learns to Think* (*Tortila aprende a pensar*)
-- 1964 – *Why the Jellyfish Are Silent* (*Que callan las medusas*)
-- 1967 – *"Aha!" and Its Secrets* (*"¡Ajá!" y sus secretos*)
-- 1974 – *When the Animals Said…* (*Cuando los animales dijeron...*)
-- 1983 – *The Last Secret of Life: Pavlov* (*El último secreto de la vida: Pávlov*)
-- 1984 – *If Animals Go to School* (*Si los animales van a la escuela*)
+### *El hombre, animal cibernético*
 
-### *Man, the Cybernetic Animal*
+Saparina wrote this work in 1966. The Spanish edition was published in 1972 by Editorial Planeta. It introduces biocybernetics, the science concerned with applying to a living organism the principles of the construction and operation of cybernetic machines.
 
-According to the Spanish article, this work was written in 1966 and published in Spanish in 1972 by Editorial Planeta. It introduces biocybernetics, the science concerned with applying to a living organism the principles of construction and operation of cybernetic machines.
-
-The book's summary describes how modern instruments for collecting, storing and processing information about the structure and functioning of living organisms have opened important prospects for biology. It presents close cooperation between electronics experts, mathematicians and biologists as yielding significant theoretical and practical results. It mentions electronic diagnostic machines in medicine and devices able to replace the heart, lungs or kidneys during an operation, and it describes prospects in the study of nervous activity. It also discusses the automatic regulation of the organism's vital functions, with control units at cellular level represented by molecular structures observed under the electron microscope.
-
-## See also
-
-- Alan Turing
-- Isaac Asimov
+According to the Spanish Wikipedia summary of the book, modern instruments for collecting, storing and processing [information](https://en.wikipedia.org/wiki/Information) about the structure and functioning of living organisms have opened important prospects for biology. Close cooperation between experts in [electronics](https://en.wikipedia.org/wiki/Electronics), mathematicians and biologists is producing theoretical and practical results of growing value. The summary mentions electronic diagnostic machines in medicine. It also mentions apparatus built to replace the [heart](https://en.wikipedia.org/wiki/Heart), lungs or kidneys during an operation, and new prospects in the study of nervous activity. It describes the body's vital functions as automatically regulated. It says control units at cellular level are represented by molecular structures observed under the electron microscope, and that a fault in such a structure affects the chemical processes inside the cell, which in turn affect molecular configurations.
 
 ## Sources
 
 - Spanish Wikipedia, "Elena Saparina": https://es.wikipedia.org/wiki/Elena_Saparina
-- Wikidata, Q14889338
-- Editorial Planeta (publisher of the 1972 Spanish edition of *Man, the Cybernetic Animal*)
+- Wikidata: Q14889338
+
+[^1]: [http://www.iberlibro.com/buscar-libro/autor/yelena-saparina/pagina-1/](http://www.iberlibro.com/buscar-libro/autor/yelena-saparina/pagina-1/)
+[^2]: [http://www.buscalibre.com/el-hombre-animal-cibernetico-yelena-saparina-planeta/p/ny86zh2](http://www.buscalibre.com/el-hombre-animal-cibernetico-yelena-saparina-planeta/p/ny86zh2)
+[^3]: [http://www.libros-antiguos-alcana.com/ficha-el+hombre+animal+cibernetico-saparina+yelena-291703](http://www.libros-antiguos-alcana.com/ficha-el+hombre+animal+cibernetico-saparina+yelena-291703)
+[^4]: [«Copia archivada»](https://web.archive.org/web/20130926113247/http://www.freebase.com/m/0269jn9). Archivado desde [el original](http://www.freebase.com/m/0269jn9) el 26 de septiembre de 2013. Consultado el 10 de septiembre de 2013.

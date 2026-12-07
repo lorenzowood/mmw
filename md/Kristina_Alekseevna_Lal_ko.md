@@ -7,36 +7,42 @@ sources: ["https://be.wikipedia.org/wiki/Хрысціна_Аляксееўна_�
 other_wikipedias: ["be", "hy", "ru", "uk"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Kristina Alekseevna Lâlʹko (born 30 March 1956 in the village of Khadziuki, Lida district) is a Belarusian writer, translator and journalist. She has published prose and poetry, translated works by Pope John Paul II and other Polish authors into Belarusian, and served as editor-in-chief of the Catholic magazines *Nasha Vera* and *Ave Maria*. In 2012 she was awarded a papal medal for her contribution to the revival of the Catholic Church in Belarus.
+Khrystsina Alekseyeuna Lialko (Belarusian: Хрысціна Аляксееўна Лялько; born 30 March 1956) is a Belarusian writer, translator and journalist. She worked at the Yanka Kupala Literary Museum and on the weekly *Literatura i mastatstva* and the magazine *Belarus*, and served as editor-in-chief of the Catholic magazines *Nasha Vera* and *Ave Maria*.[^1] She has published prose and poetry and translated works by Pope [John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II) and other Polish authors into Belarusian. In 2012 she received a papal medal for her contribution to the revival of the Church in Belarus.[^2]
+
+## Early life and education
+
+Lialko was born on 30 March 1956 in the village of Khadziuki in [Lida district](https://en.wikipedia.org/wiki/Lida_district). She completed Tarnova secondary school in 1973 and graduated from the philology faculty of Belarusian State University in 1979.[^1]
 
 ## Career
 
-Lâlʹko completed secondary school in Tarnova in 1973 and graduated from the Faculty of Philology of the Belarusian State University in 1979. She worked at the Yanka Kupala Literary Museum, at the weekly newspaper *Literatura i mastatstva* and at the magazine *Belarus*. She became editor-in-chief of the Catholic magazines *Nasha Vera* and *Ave Maria*.
+After graduating she worked at the Yanka Kupala Literary Museum, on the weekly *Literatura i mastatstva* and at the magazine *Belarus*. She later became editor-in-chief of the Catholic magazines *Nasha Vera* and *Ave Maria*.[^1]
 
-## Honours
-
-On 18 December 2012, at the Church of Saints Simon and Helena in Minsk, the apostolic nuncio to Belarus, Archbishop Claudio Gugerotti, presented her with the papal medal *Bene merenti* ("To the especially deserving") for her great contribution to the revival of the Church in Belarus. Metropolitan Tadeusz Kondrusiewicz was present at the ceremony.
+On 18 December 2012, at the [Church of Saints Simon and Helena](https://en.wikipedia.org/wiki/Church_of_Saints_Simon_and_Helena) in Minsk, in the presence of [Metropolitan](https://en.wikipedia.org/wiki/Metropolitan_bishop) [Tadeusz Kondrusiewicz](https://en.wikipedia.org/wiki/Tadeusz_Kondrusiewicz), the [Apostolic Nuncio](https://en.wikipedia.org/wiki/Nuncio) to Belarus, [Archbishop](https://en.wikipedia.org/wiki/Archbishop) [Claudio Gugerotti](https://en.wikipedia.org/wiki/Claudio_Gugerotti), presented her with the papal medal *Bene merenti* ("To the well-deserving") for her major contribution to the revival of the Church in Belarus.[^2]
 
 ## Writing
 
-Lâlʹko published her first poems in 1971 in the Lida newspaper *Upered*. She is the author of the prose books *Daroha pad haru* ("The Road Up the Hill") and *Svitanak nad biarozami* ("Dawn over the Birches"), and of the poetry collections *Na dalonyakh lyubovi* ("In the Palms of Love") and *Advyachorak* ("Late Afternoon"). Her prose books *Belye brody* and *Konvalii* were published in Russian translation. Individual works of hers have been translated into Lithuanian, Polish and Slovenian. She also prepared a collection of Belarusian folk tales, *Khitrei svetu nie budzesh*.
-
-### Bibliography
-
-- *Daroha pad haru* (stories). Minsk: Mastatskaya litaratura, 1985. 151 pp.
-- *Belye brody*. Moscow: Molodaya gvardiya, 1986.
-- *Svitanak nad biarozami*. Minsk: Yunatstva, 1989. 223 pp.
-- *Konvalii*. Minsk: Yunatstva, 1993. 237 pp.
-- *Na dalonyakh lyubovi*. Minsk: Kanfida, 2006. 153 pp.
-- *Advyachorak*. Minsk: Pro Khrysto, 2016. 216 pp.
+She first published poems in 1971, in the Lida newspaper *Upered*. She is the author of the prose books *Daroha pad haru* and *Svitanak nad biarozami*, and the poetry collections *Na dalaniakh liubovi* and *Advyachorak*. Her prose books *Belye brody* and *Konvalii* were published in Russian translation, and some of her works have been translated into Lithuanian, Polish and Slovenian. She also adapted a collection of Belarusian folk tales, *Khitrei svetu nie budzesh*.
 
 ## Translations
 
-Lâlʹko has translated into Belarusian the essay *Minsk* by Władysław Syrokomla; the books of Pope John Paul II *Crossing the Threshold of Hope*, *Gift and Mystery*, *Rise, Let Us Be on Our Way* and *Memory and Identity*; the encyclicals *Fides et ratio* and *Ecclesia de Eucharistia*; the apostolic letter on the Rosary *Rosarium Virginis Mariae*; the *Diary* of Saint Faustina Kowalska; works by Jan Twardowski; and theological and poetic works by other Polish authors.
+Lialko has translated into Belarusian the essay *Minsk* by [Władysław Syrokomla](https://en.wikipedia.org/wiki/W%C5%82adys%C5%82aw_Syrokomla) and several books by [Pope John Paul II](https://en.wikipedia.org/wiki/Pope_John_Paul_II): *Crossing the Threshold of Hope*, *Gift and Mystery*, *Rise, Let Us Be on Our Way* and *Memory and Identity*. She also translated his encyclicals *Fides et ratio* and *Ecclesia de Eucharistia* and his apostolic letter on the Rosary, *Rosarium Virginis Mariae*. Other translations include the *Diary* of Saint [Faustina Kowalska](https://en.wikipedia.org/wiki/Faustina_Kowalska), works by [Jan Twardowski](https://en.wikipedia.org/wiki/Jan_Twardowski), and theological and poetic works by other Polish authors.
+
+## Selected bibliography
+
+- *Daroha pad haru* (stories). Minsk: Mastatskaya litaratura, 1985.
+- *Belye brody*. Moscow: Molodaya gvardiya, 1986.
+- *Svitanak nad biarozami*. Minsk: Yunatstva, 1989.
+- *Konvalii*. Minsk: Yunatstva, 1993.
+- *Na dalaniakh liubovi*. Minsk: Kanfida, 2006.
+- *Advyachorak*. Minsk: Pro Khrysto, 2016.
 
 ## Sources
 
 - Belarusian Wikipedia, "Хрысціна Аляксееўна Лялько": https://be.wikipedia.org/wiki/Хрысціна_Аляксееўна_Лялько
 - Wikidata: Q13033319
-- *Беларуская энцыклапедыя*: у 18 т. Т. 9: Кулібін — Малаіта. Minsk: БелЭн, 1999.
+- *Belaruskaya entsyklapedyya*, vol. 9: Kulibin – Malaita. Minsk: BelEn, 1999.
+
+[^1]: [Часопіс "НАША ВЕРА" :: Аўтары](https://media.catholic.by/nv/n28/authors.htm?2#auth84)**(нявызн.)**. *media.catholic.by*. Праверана 11 чэрвеня 2026.
+[^2]: [Выдавецтва "PRO CHRISTO" : Акцыі](https://pro-christo.catholic.by/by/actions-2012-12-08.htm)**(нявызн.)**. *pro-christo.catholic.by*. Праверана 11 чэрвеня 2026.

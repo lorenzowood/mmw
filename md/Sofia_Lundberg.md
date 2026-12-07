@@ -7,43 +7,42 @@ sources: ["https://de.wikipedia.org/wiki/Sofia_Lundberg", "https://www.wikidata.
 other_wikipedias: ["bg", "da", "de", "he", "sv"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Sofia Lundberg (born 1974) is a Swedish author and journalist. Her debut novel, *Den röda adressboken* (2015; *The Red Address Book*), had its rights sold to more than 30 countries. She has since published further novels in Swedish, several of which have appeared in German translation, and co-wrote the novel *Hilma* (2023) about the painter Hilma af Klint.
+Sofia Lundberg (born 1974)[^1] is a Swedish [writer](https://en.wikipedia.org/wiki/Writer) and former journalist. Her debut novel, *Den röda adressboken* (2015), had its rights sold to more than 30 countries.[^1] She has since published further novels in Sweden, most of them also in German translation.
 
-## Career
+## Life and career
 
-Lundberg attended the Carlforska upper secondary school (Gymnasium) in Västerås. She took a bachelor's degree in journalism in 2000 and afterwards worked as a journalist in Stockholm.
+Lundberg attended the Carlforsska upper secondary school in [Västerås](https://en.wikipedia.org/wiki/V%C3%A4ster%C3%A5s). In 2000 she earned a [bachelor's degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) in journalism and then worked as a journalist in [Stockholm](https://en.wikipedia.org/wiki/Stockholm).[^1][^2]
 
 ## Writing
 
-### *The Red Address Book*
+Lundberg published her debut novel, *Den röda adressboken* (German: *Das rote Adressbuch*), in 2015, and its rights were sold to more than 30 countries.[^1] A German translation by Kerstin Schöps was published by [Goldmann Verlag](https://en.wikipedia.org/wiki/Goldmann_%28publisher%29) in 2018. An audiobook, read by Beate Himmelstoß and Susanne Schroeder, was released by Der Hörverlag. In 2020 the novel ranked third in the paperback fiction category of the annual bestseller list compiled by [GfK](https://en.wikipedia.org/wiki/GfK) in Switzerland.[^3] In Germany it was listed at number 17 in the paperback fiction category of the 2020 *Spiegel* annual paperback bestseller list.[^4]
 
-Lundberg's debut novel, *Den röda adressboken*, was published in 2015 by Forum, Stockholm. Rights to the book were sold to more than 30 countries. A German translation by Kerstin Schöps, *Das rote Adressbuch*, was published by Goldmann Verlag in 2018, and an audiobook edition read by Beate Himmelstoß and Susanne Schroeder was issued by Der Hörverlag.
+Her second novel, *Ett frågetecken är ett halvt hjärta* (2018), appeared in German as *Ein halbes Herz* in 2020. The German edition of her third novel, *Och eken står där än* (2019), was published in 2021 as *Der Weg nach Hause*.[^5] Her fourth novel, *Som en fjäder i vinden*, was published in Sweden in 2021.[^6] That year she also published *Loui och Rio. Kampen mot tramset* with Rabén & Sjögren.
 
-In 2020 the novel ranked third on the GfK annual bestseller list for paperback fiction in Switzerland, and 17th on the *Spiegel* annual paperback fiction bestseller list in Germany.
-
-### Later novels
-
-Her second novel, *Ett frågetecken är ett halvt hjärta* (Forum, 2018), appeared in German as *Ein halbes Herz* in 2020, translated by Schöps and published by Goldmann. Her third novel, *Der Weg nach Hause* in German, was published in German translation in 2021; the source gives no Swedish title for it. A fourth novel, *Som en fjäder i vinden*, was published in Sweden in 2021.
-
-The German source also lists *Och eken står där än* (Forum, 2019) and a children's title, *Loui och Rio. Kampen mot tramset* (Rabén & Sjögren, 2021). The source does not describe either work further.
-
-### *Hilma*
-
-With Alyson Richman and M. J. Rose, Lundberg co-wrote *Hilma*, a novel about the painter Hilma af Klint. It was published by Piper Verlag in March 2023 in a German translation by Karin Dufner; the English-language title given in the source is *The Friday Night Club: A Novel of Artist Hilma AF Klint and Her Creative Circle*.
+With Alyson Richman and M. J. Rose she co-wrote the novel *Hilma*, about the painter [Hilma af Klint](https://en.wikipedia.org/wiki/Hilma_af_Klint). It was published by [Piper Verlag](https://en.wikipedia.org/wiki/Piper_Verlag) in March 2023.[^7] Its original English title is *The Friday Night Club: A Novel of Artist Hilma AF Klint and Her Creative Circle*.
 
 ## Selected works
 
-- *Den röda adressboken* (Forum, Stockholm, 2015)
-- *Ett frågetecken är ett halvt hjärta* (Forum, Stockholm, 2018)
-- *Och eken står där än* (Forum, Stockholm, 2019)
-- *Som en fjäder i vinden* (Forum, Stockholm, 2021)
-- *Loui och Rio. Kampen mot tramset* (Rabén & Sjögren, Stockholm, 2021)
-- *Hilma*, with Alyson Richman and M. J. Rose (Piper, Munich, 2023)
+- *Den röda adressboken* (Forum, Stockholm, 2015); German: *Das rote Adressbuch*, translated by Kerstin Schöps (Goldmann, 2018)
+- *Ett frågetecken är ett halvt hjärta* (Forum, 2018); German: *Ein halbes Herz*, translated by Kerstin Schöps (Goldmann, 2020)
+- *Och eken står där än* (Forum, 2019); German: *Der Weg nach Hause*, translated by Kerstin Schöps (Goldmann, 2021)
+- *Som en fjäder i vinden* (Forum, 2021)
+- *Loui och Rio. Kampen mot tramset* (Rabén & Sjögren, 2021)
+- *Hilma*, with Alyson Richman and M. J. Rose (German edition translated by Karin Dufner, Piper, 2023)
 
 ## Sources
 
-- de Wikipedia, "Sofia Lundberg": https://de.wikipedia.org/wiki/Sofia_Lundberg
-- Wikidata, Q27042164
-- Sofia Lundberg at salomonssonagency.se (English)
-- Sofia Lundberg at penguinrandomhouse.de
+- German Wikipedia, "Sofia Lundberg": https://de.wikipedia.org/wiki/Sofia_Lundberg
+- Wikidata: Q27042164
+- GfK annual bestseller list 2020, Switzerland, category *Taschenbuch Belletristik*
+- *Spiegel* annual paperback bestseller list 2020, category *Taschenbuch Belletristik*
+
+[^1]: [*Sofia Lundberg.*](https://www.penguinrandomhouse.de/Autor/Sofia-Lundberg/p632949.rhd) In: *penguinrandomhouse.de.* Abgerufen am 25. November 2021.
+[^2]: [*Debutanten om succén.*](https://www.vlt.se/2016-01-07/debutanten-om-succen) In: *vlt.se.* 7. Januar 2016, abgerufen am 25. November 2021 (schwedisch).
+[^3]: [*Buch-Jahresbestseller 2020: Das sind die beliebtesten Bücher der Schweiz.*](https://www.srf.ch/kultur/literatur/buch-jahresbestseller-2020-das-sind-die-beliebtesten-buecher-der-schweiz) In: *srf.ch.* 19. Januar 2021, abgerufen am 25. November 2021.
+[^4]: [*Jahresbestseller 20202.*](https://www.buchreport.de/spiegel-bestseller/jahresbestseller/taschenbuch/) In: *buchreport.de.* Abgerufen am 25. November 2021.
+[^5]: [*Der Weg nach Hause.*](https://www.paderzeitung.de/2021/11/der-weg-nach-hause/) In: *paderzeitung.de.* Abgerufen am 25. November 2021.
+[^6]: [*Ny roman av internationella bästsäljarförfattaren Sofia Lundberg.*](https://www.forum.se/nyheter/ny-roman-av-internationella-bastsaljarforfattaren-sofia-lundberg/) In: *forum.se.* 27. Januar 2021, abgerufen am 25. November 2021 (schwedisch).
+[^7]: [*Das perfekte Buch für den Moment: ...wenn ein Mann dich ständig unterbricht.*](https://www.deutschlandfunknova.de/beitrag/das-perfekte-buch-fuer-den-moment-wenn-ein-mann-dich-staendig-unterbricht) In: *deutschlandfunknova.de.* 2. April 2023, abgerufen am 6. April 2023.

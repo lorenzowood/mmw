@@ -7,38 +7,29 @@ sources: ["https://it.wikipedia.org/wiki/Paola_Gaiotti_De_Biase", "https://www.w
 other_wikipedias: ["arz", "fr", "it", "pl"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Paola Gaiotti De Biase (26 August 1927 – 13 July 2022) was an Italian politician. A member of the Democrazia Cristiana (Christian Democracy, DC), she was elected to the European Parliament in 1979 and later served in the Italian Chamber of Deputies from 1994 to 1996.
+**Paola Gaiotti De Biase** (26 August 1927 – 13 July 2022) was an Italian politician. A member of [Christian Democracy](https://en.wikipedia.org/wiki/Christian_Democracy_%28Italy%29), she was elected to the [European Parliament](https://en.wikipedia.org/wiki/European_Parliament) in [1979](https://en.wikipedia.org/wiki/1979) and later served in the Italian [Chamber of Deputies](https://en.wikipedia.org/wiki/Chamber_of_Deputies_%28Italy%29) from 1994 to 1996. She graduated in philosophy.
 
-## Education
+## European Parliament
 
-She graduated in philosophy.
+Gaiotti De Biase was elected to the [European Parliament](https://en.wikipedia.org/wiki/European_Parliament) in [1979](https://en.wikipedia.org/wiki/1979) as a member of Christian Democracy. She sat on the Committee on Youth, Culture, Education, Information and Sport, the Committee on the Rules of Procedure and Petitions, the Committee of Inquiry into the Situation of Women in [Europe](https://en.wikipedia.org/wiki/Europe), and the Delegation for relations with [Yugoslavia](https://en.wikipedia.org/wiki/Socialist_Federal_Republic_of_Yugoslavia). Her mandate ended in [1984](https://en.wikipedia.org/wiki/1984).
 
-## Political career
+## Later political career
 
-### Christian Democracy and the European Parliament
+In 1984 she left Christian Democracy and joined the movement *Lega Democratica – Cristiani per il Socialismo e le Comunità di Base* ("Democratic League – Christians for Socialism and the Base Communities").
 
-Gaiotti De Biase was elected to the European Parliament in 1979 as a representative of the DC. She became a member of the Committee on Youth, Culture, Education, Information and Sport; the Committee on the Rules of Procedure and Petitions; and the Committee of Inquiry into the Situation of Women in Europe. She was also a member of the Delegation for relations with Yugoslavia.
+In [1992](https://en.wikipedia.org/wiki/1992) she joined the [Democratic Party of the Left](https://en.wikipedia.org/wiki/Democratic_Party_of_the_Left) and was appointed a member of its national secretariat. In [1993](https://en.wikipedia.org/wiki/1993) she joined the newly founded [Social Christians](https://en.wikipedia.org/wiki/Social_Christians).[^1] In [1994](https://en.wikipedia.org/wiki/1994) she was elected to the [Chamber of Deputies](https://en.wikipedia.org/wiki/Chamber_of_Deputies_%28Italy%29) as part of the [Progressives](https://en.wikipedia.org/wiki/Alliance_of_Progressives) alliance, and remained in office until 1996.
 
-### Departure from the DC
-
-Her term ended in 1984. She then left the DC and joined the movement Lega Democratica – Cristiani per il Socialismo e le Comunità di Base.
-
-### Later political activity
-
-In 1992 she joined the Partito Democratico della Sinistra (Democratic Party of the Left) and was appointed a member of its national secretariat. In 1993 she joined the newly formed Cristiano Sociali (Social Christians). In 1994 she was elected to the Chamber of Deputies as part of the Progressisti (Progressives) list, and remained in office until 1996.
-
-In 1996 she became a member of the national coordination of the "Cittadini per l'Ulivo" ("Citizens for the Olive Tree"). She later wrote for the daily newspaper *Europa*.
+In [1996](https://en.wikipedia.org/wiki/1996) she became a member of the national coordination of "Cittadini per l'Ulivo" ("Citizens for the Olive Tree"). She later wrote for the newspaper *[Europa](https://en.wikipedia.org/wiki/Europa_%28Italian_newspaper%29)*.
 
 ## Death
 
-She died in the summer of 2022, at the age of 94. Sources give her place of birth as Naples and of death as Rome.
+She died in Rome in the summer of 2022, aged 94.
 
 ## Sources
 
-- Italian Wikipedia, "Paola Gaiotti De Biase": https://it.wikipedia.org/wiki/Paola_Gaiotti_De_Biase
-- Wikidata: Q3893565
-- "Paola Gaiotti De Biase", BeWeb, Conferenza Episcopale Italiana
-- "Paola Gaiotti De Biase", europarl.europa.eu, Parlamento europeo
-- "Paola De Biase Gaiotti", storia.camera.it, Camera dei deputati
-- "Paola Gaiotti De Biase", pace.coe.int, Assemblea parlamentare del Consiglio d'Europa (in English and French)
+- [Paola Gaiotti De Biase – Italian Wikipedia](https://it.wikipedia.org/wiki/Paola_Gaiotti_De_Biase)
+- Wikidata (Q3893565)
+
+[^1]: [Paola Gaiotti aderisce ai Cristiano Sociali](http://www.adnkronos.com/Archivio/AdnAgenzia/1993/09/16/Politica/PDS-PAOLA-GAIOTTI-ADERISCE-AI-CRISTIANO-SOCIALI_155100.php), su adnkronos.com.

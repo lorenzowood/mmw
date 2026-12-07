@@ -6,34 +6,28 @@ wikipedia_title: "Iris_Nazmy"
 status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Iris_Nazmy"]
 compared_with: "Fahmi_Huwaidi"
+links_removed: 0
 ---
-Iris Nazmy (Arabic: إيريس نظمي; died 4 March 2018) was an Egyptian writer, journalist and film critic. She was president of the Alexandria Film Festival and is considered the first Egyptian woman to head a cinema festival.
+**Iris Nazmy** ([Arabic](https://en.wikipedia.org/wiki/Arabic_language): إيريس نظمي; died 4 March 2018) was an Egyptian writer, journalist and film critic. She was president of the Alexandria Film Festival and is considered the first Egyptian woman to head a cinema festival.
+
+## Early life and education
+
+Nazmy was born in [Cairo](https://en.wikipedia.org/wiki/Cairo) and graduated from [Cairo University](https://en.wikipedia.org/wiki/Cairo_University)'s Faculty of Arts. As a student, she held a dialogue with the then Dean of the Faculty of Arts about the perceived inferiority of women who sit in cafeterias or coffee shops. The dialogue was published in *Al Qahira* newspaper.
 
 ## Career
 
-Nazmy was born in Cairo and graduated from the Faculty of Arts at Cairo University. As a student, she held a dialogue with the then Dean of the Faculty of Arts on the perceived inferiority of women who sit in cafeterias or coffee shops. The dialogue was published in the newspaper Al Qahira.
+At the start of her career, Nazmy worked at Sabāh al-Khayr and at *[Rose al-Yūsuf](https://en.wikipedia.org/wiki/Rose_al_Yusuf_%28magazine%29)* magazine. She also worked at Dar [Akhbar El Yom](https://en.wikipedia.org/wiki/Akhbar_El_Yom), in the accidents news department.
 
-At the beginning of her career, she worked at the magazines Sabāh al-Khayr and Rose al-Yūsuf. She also worked at Dar Akhbar El Yom, in the accidents news department.
-
-Nazmy took part in several festivals, including the establishment of the Cairo International Film Festival, the Alexandria International Film Festival and the African States Film Festivals in Aswan.
+Nazmy took part in several festivals, including the establishment of the [Cairo International Film Festival](https://en.wikipedia.org/wiki/Cairo_International_Film_Festival), the Alexandria International Film Festival and Aswan's African States Film Festivals. She was the first Egyptian woman to head a cinema festival.
 
 ## Awards and honours
 
-Nazmy won the honour of the Fourth National Festival of Egyptian Cinema. Mona Thabet wrote a book about her life, *Iris Nazmi: brave heart*, which was published by the Cultural Development Fund in Egypt.
-
-## See also
-
-- Lists of Egyptians
-- إيريس نظمي
-
-## External links
-
-- "CRITICS, HAVE YOU reached your verdict?", archived 19 October 2008 at the Wayback Machine
-- "Alexandria Film Festival President Iris Nazmy"
+Nazmy won the honour of the Fourth National Festival of Egyptian Cinema. A book about her life, *Iris Nazmi: brave heart*, was written by Mona Thabet and published by the Cultural Development Fund in Egypt.
 
 ## What Mappa Mundi changed
 
-- **"She has participated in several festivals… She is considered the first Egyptian woman to head a cinema festival."** The original buried the most notable fact, a first in Egyptian film festival leadership, at the end of the biography and left the lead as a bare job title. The claim is now in the lead, where it is retained as "first woman" because it is the notable fact itself.
-- **"She has participated in several festivals, including the establishment of…"** The wording was vague and made her role look peripheral. It was changed to the active "took part in", and the present perfect, which sat oddly beside a biography of someone who has died, was replaced with the past tense. The meaning is unchanged, and no roles were added, since the source does not specify them.
-- **"Nazmy won the honor of the Fourth National Festival of Egyptian Cinema."** This is a minor point. The wording is unclear and may be a mistranslation of an honour or tribute, but nothing was added because the source gives no further detail. Editors should check the original source and clarify.
-- **"A book about her life, Iris Nazmi: brave heart, was written by Mona Thabet…"** The sentence was passive, and its subject was the book rather than the person. The active "Mona Thabet wrote a book about her life" is clearer. The title "brave heart" is emotional language, and it is kept only because it is a title.
+- **Notability buried in a later section.** The original lead said only "an Egyptian writer, journalist and film critic. She was the President of the Alexandria Film Festival", while the first-in-role fact sat at the end of the career section as "She is considered the first Egyptian woman to head a cinema festival." This is the article's most notable fact, and it is a case where "first woman" is the substance. It now appears in the lead, with the career section keeping a plain statement of it.
+- **Passive and vague credit for achievements.** "She has participated in several festivals, including the establishment of the…" understated a founding role and used the present perfect for someone who had died. It now reads "Nazmy took part in several festivals, including the establishment of…". The original's wording on the founding is otherwise retained, because the source does not say how large a role she played. Editors should check this against a source.
+- **First-name or pronoun-only reference.** Career paragraphs began with "She", and the original gave no consistent surname use. The text now uses "Nazmy" at the start of paragraphs, as in biographies of men.
+- **Student anecdote framed as her "first dialogue".** "Her first dialogue was with the then-Dean… regarding the perceived inferiority of women who sit in cafeterias" put an unexplained anecdote in the foreground without context. It is now stated neutrally as a dialogue she held, with no "first" claim. Editors should consider whether it belongs in the article at all, or needs a source and context.
+- **Minimal bias otherwise.** The original has no spouse, family or appearance material. The edits are therefore light: the section structure was clarified (early life and education, career) and the "See also" and "External links" sections were omitted as instructed.

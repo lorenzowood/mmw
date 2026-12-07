@@ -7,40 +7,46 @@ sources: ["https://fr.wikipedia.org/wiki/Celia_de_la_Serna", "https://www.wikida
 other_wikipedias: ["ast", "es", "fr", "zh"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Celia de la Serna (21 June 1906 – 18 May 1965) was an Argentine political activist. She was active in the feminist movement and campaigned for women's right to vote in Argentina. Her political commitments included support for the Spanish Republic during the Spanish Civil War, participation in organisations backing the Allies during the Second World War, and, in the 1960s, the defence of the Cuban Revolution. She was the mother of Ernesto "Che" Guevara. She was born and died in Buenos Aires.
+**Celia de la Serna** (21 June 1906 – 18 May 1965) was an Argentine political activist. Her commitments moved from the Spanish Republic during the [Spanish Civil War](https://en.wikipedia.org/wiki/Spanish_Civil_War), through support organisations for the Allies in the [Second World War](https://en.wikipedia.org/wiki/World_War_II), to the defence of the [Cuban Revolution](https://en.wikipedia.org/wiki/Cuban_Revolution).[^1] She was born and died in [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires). She was the mother of [Che Guevara](https://en.wikipedia.org/wiki/Che_Guevara).
+
+## Activism
+
+According to the source, de la Serna was a very independent person with a strong interest in politics. She was active in the feminist movement and campaigned for women's right to vote in Argentina. She belonged to a generation of progressive, upper-middle-class Argentine women who promoted [feminism](https://en.wikipedia.org/wiki/Feminism), sexual freedom and women's autonomy. The most faithful representative of that generation was [Victoria Ocampo](https://en.wikipedia.org/wiki/Victoria_Ocampo).[^2]
+
+In 1960 the National Liberation Movement (MLN) was formed. Its figures included the brothers David and Ismael Viñas, the trade unionist Pico Vaseilles, the writer [Juan José Saer](https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_Saer), the journalist Roberto Maurer and the film-maker [Fernando Birri](https://en.wikipedia.org/wiki/Fernando_Birri). In Santa Fe, an event was held in the Plaza de España at which "Celia Guevara" was announced as the main speaker. Members of the [Tacuara Nationalist Movement](https://en.wikipedia.org/wiki/Tacuara_Nationalist_Movement) disrupted it with firecrackers and slogans and began attacking the crowd. De la Serna told her two bodyguards to go and fight and said she would stay at the microphone. She carried on speaking while MLN activists drove the disruptors away.
+
+In the 1960s, when she was already known as "the mother of Che", she suffered imprisonment and persecution. She declined her son's repeated invitations to move to Havana. She preferred to publicise the achievements of the Cuban experience from Argentina. As a result she was attacked with gunfire more than once and had to endure prison and life in hiding while already ill.
 
 ## Early life and education
 
-De la Serna came from a wealthy, traditional landowning (*estanciero*) family of Buenos Aires, and was the youngest of seven children. Her father, Juan Martín de la Serna, was a professor of law at the University of Buenos Aires, an ambassador and a politician. He died by suicide when she was two. Her mother, Edelmira Llosa, died when she was fifteen. In 1921 she was placed in the care of her elder sister Carmen and her paternal aunt Sara de la Serna Llosa.
+De la Serna belonged to a wealthy, traditional family of large landowners ([estancieros](https://en.wikipedia.org/wiki/Estancia)) in Buenos Aires. She was the youngest of seven children. Her father, Juan Martín de la Serna, a professor of law at the University of Buenos Aires, an ambassador and a politician, died by suicide when she was two. Her mother, Edelmira Llosa, died when she was fifteen. In 1921 she was placed in the care of her elder sister Carmen and her paternal aunt Sara de la Serna Llosa.
 
-She was educated at, and graduated from, the French Sacré-Cœur school in Buenos Aires, where she expressed a wish to become a nun. Having been a practising Catholic, she became an atheist, a change the source attributes partly to her sister's influence. She later became liberal and bohemian, and unsettled her social circle by defying its conventions, including by smoking and wearing her hair short. The source places her in a generation of progressive upper-class Argentine women who promoted feminism, sexual freedom and women's autonomy, and names Victoria Ocampo as its most faithful representative.
+She was educated at, and graduated from, the French Sacré Cœur school in Buenos Aires. At that time she expressed a wish to become a [nun](https://en.wikipedia.org/wiki/Nun). She was initially a practising Catholic. Under her sister's influence she became an atheist, and later a liberal and bohemian who defied the conventions of her social circle. She smoked and wore her hair short.
 
-## Political activity
+## Family life
 
-According to the source, de la Serna was strongly interested in politics from her youth. She was active in the feminist movement and fought for women's suffrage in Argentina. Over time her commitments widened to include active support for the Spanish Republic during the civil war and participation in organisations supporting the Allies in the Second World War.
+De la Serna married Ernesto Guevara Lynch on 10 December 1927, in her sister's house. Her family had refused her request for her inheritance, so she staged an escape to force their consent. They then bought a [yerba mate](https://en.wikipedia.org/wiki/Yerba_mate) plantation in the [province of Misiones](https://en.wikipedia.org/wiki/Misiones_Province). She gave birth to their first child, Ernesto, in Rosario on 14 May 1928. The couple had the birth recorded as premature, and the civil register gives 14 June 1928. The journalist Julia Constenla, a personal friend of de la Serna, first made this public in an interview in the magazine *La Mujer* on 5 January 1959, and reproduced it in a 2004 book.[^3]
 
-In the 1960s, when she was already known as "the mother of Che", she spoke publicly in support of the Cuban Revolution. The source describes one event in Santa Fe, linked to the National Liberation Movement (MLN) formed in 1960, where she was announced as the main speaker. Members of the fascist Tacuara nationalist movement disrupted the event with firecrackers and slogans, and then attacked the crowd. She sent her two bodyguards to join the fight and continued her speech while MLN activists drove the disruptors off.
+The couple had five children: Ernesto, Celia, Roberto, Ana María and Juan Martín. They moved several times within [Córdoba](https://en.wikipedia.org/wiki/C%C3%B3rdoba,_Argentina) province, among them [Villa Allende](https://en.wikipedia.org/wiki/Villa_Allende) and [Carlos Paz](https://en.wikipedia.org/wiki/Villa_Carlos_Paz). The couple agreed not to belong to any religion, and they raised their children on the same principles. In 1945 de la Serna was diagnosed with a breast tumour, and she had a first operation to remove it.
 
-She declined her son's repeated invitations to settle in Havana and work alongside him. She chose instead to publicise the Cuban experience from Argentina. The source states that she was imprisoned and persecuted during the 1960s, was shot at on more than one occasion, and endured prison and life in hiding while already ill.
+Economic difficulties and her husband's extramarital affairs permanently damaged the marriage.[^4] After the family moved to Buenos Aires in 1947, Guevara Lynch no longer lived with her. He eventually settled with another woman, abandoning her completely.
 
-## Illness and death
+## Death
 
-A breast tumour was diagnosed in 1945, and she had a first operation to remove it without removing the whole breast. The source reports a third recurrence of the cancer and a third operation, after which she was expelled from the hospital where she was being treated. In 1965, while fighting in the Congo, her son learned that she was gravely ill and wrote a short text expressing the intensity of their relationship. She died in Buenos Aires on 18 May 1965.
-
-## Family
-
-De la Serna met Ernesto Guevara Lynch while both were students in Buenos Aires. When she became pregnant, her family refused to release her inheritance. Argentine law then required women under 21 to have the consent of a father or guardian to marry or to take possession of an inheritance. She feigned running away and hid at an elder sister's house, which forced the family to consent, although they still had to go to court to obtain part of the inheritance. They married on 10 December 1927 at her sister's house. With the inheritance, the couple bought a *yerba mate* plantation in Misiones province, where they lived at first.
-
-Their first child, Ernesto, was born on 14 May 1928 in Rosario. The couple concealed how advanced the pregnancy had been at the wedding, and the birth certificate was falsified so that he appeared to have been born prematurely on 14 June 1928. The journalist Julia Constenla, a personal friend of de la Serna, first made this public in an interview published on 5 January 1959.
-
-The couple had five children: Ernesto, Celia (born 1929), Roberto (1932), Ana María (1934) and Juan Martín (1943). The family later lived in several places in Córdoba province, and in 1947 moved to Buenos Aires. De la Serna and her husband agreed not to belong to any religion, and raised their children accordingly. The source states that her husband's financial setbacks and extramarital affairs permanently damaged the marriage. He eventually left her to live with another woman.
-
-The source describes an extensive correspondence between de la Serna and her son Ernesto, from his childhood until his time as a Cuban *comandante*.
+De la Serna suffered a third recurrence of cancer and had a third operation, but she was expelled from the hospital where she was being treated.[^5] She died on 18 May 1965, aged 58. Her son was fighting in the [Congo](https://en.wikipedia.org/wiki/Belgian_Congo) at the time. On learning that she was gravely ill, he wrote a little-known text expressing the intensity of their relationship.[^6] He heard of her death a few days later. The farewell letter he had sent before leaving for Africa reached her too late for her to read it.
 
 ## Sources
 
-- "Celia de la Serna", French Wikipedia: https://fr.wikipedia.org/wiki/Celia_de_la_Serna
-- Wikidata item Q10861998
-- Julia Constenla, *Celia, la mère du Che* (Buenos Aires: Sudamericana), 2004
-- Interview "Il a toujours été mon fils le plus rebelle", *La Mujer*, 5 January 1959
+- fr Wikipedia, "Celia de la Serna": https://fr.wikipedia.org/wiki/Celia_de_la_Serna
+- Wikidata: Q10861998
+- Julia Constenla, *Celia, la mère du Che* (Buenos Aires: Sudamericana, 2004)
+- Julia Constenla, interview "Il a toujours été mon fils le plus rebelle", *La Mujer*, 5 January 1959
+
+[^1]: (es) « [Otro Uruguay es posible](http://pelusaradical.blogspot.com/2011/09/murio-chiquita-constenla-habia-iniciado.html) », sur pelusaradical.blogspot.com (consulté le 21 mai 2025).
+[^2]: (es) « [Victoria Ocampo: una vida dedicada a la cultura](https://www.cultura.gob.ar/victoria-ocampo-una-vida-dedicada-a-la-cultura-8896/) » (consulté le 22 mai 2025)
+[^3]: (es) « [La entrañable fortaleza](https://www.pagina12.com.ar/diario/suplementos/las12/13-1788-2005-02-25.html) », sur [Página/12](https://en.wikipedia.org/wiki/Página_12) (consulté le 21 mai 2025).
+[^4]: (es) « [Ernesto "Che" Guevara: Primeros años](https://web.archive.org/web/20070914075230/http://www.lajiribilla.cu/2005/n232_10/historia.html) » \[archive du 14 septembre 2007\] \[21 mai 2025\], sur lajiribilla.cu via [Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)
+[^5]: (es) « El "Che" Biografía - Parte 1ª », *Cuaderno de viaje: CAMAGÜEY CUBA Masserol\_team*,‎ 2011 ([lire en ligne](http://infocuba-camaguey.blogcindario.com/2011/08/00019-el-che-biografia-parte-1a.html) \[[archive du 5 mars 2016](http://web.archive.org/web/20160305220357/http://infocuba-camaguey.blogcindario.com/2011/08/00019-el-che-biografia-parte-1a.html)\], consulté le 22 mai 2025)
+[^6]: [«Murió Chiquita Constenla»](http://pelusaradical.blogspot.com.ar/2011/09/murio-chiquita-constenla-habia-iniciado.html), artículo del 15 de septiembre de 2011 en el sitio web Otro Uruguay es Posible. Consultado el 16 de marzo de 2013.

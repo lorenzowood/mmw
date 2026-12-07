@@ -7,28 +7,25 @@ sources: ["https://da.wikipedia.org/wiki/Dorthe_Andersen", "https://www.wikidata
 other_wikipedias: ["da", "de", "ko", "no", "sv"]
 enwiki_deletions: 0
 grokipedia: true
+links_removed: 0
 ---
-Dorthe Andersen (born 29 March 1968) is a Danish television presenter and singer. She took part in the Danish national selection for the Eurovision Song Contest, Dansk Melodi Grand Prix, in 1992 and won it in 1996. From 2002 to 2005 she hosted the DR programme series *Hvad er det værd?*.
+**Dorthe Andersen** (born 29 March 1968) is a [Danish](https://en.wikipedia.org/wiki/Danes) [television presenter](https://en.wikipedia.org/wiki/Television_presenter) and [singer](https://en.wikipedia.org/wiki/Singer). She presented the [DR](https://en.wikipedia.org/wiki/DR_%28broadcaster%29) programme series *Hvad er det værd?* from [2002](https://en.wikipedia.org/wiki/2002) to [2005](https://en.wikipedia.org/wiki/2005), and won [Dansk Melodi Grand Prix](https://en.wikipedia.org/wiki/Dansk_Melodi_Grand_Prix) in 1996.
 
-## Career
+## Television
 
-### Music
+Andersen was the presenter of DR's programme series *Hvad er det værd?* from 2002 to 2005.
 
-Andersen competed as a soloist in Dansk Melodi Grand Prix 1992 with the song "Vild med dig". The song did not reach the competition's final, in which points were awarded.
+## Music
 
-In 1996 she won Dansk Melodi Grand Prix with "Kun med dig", a duet performed with Martin Loft. That year, because of the number of participating countries, a pre-selection round was introduced to decide which entries would go forward to the main final. Denmark did not advance from this pre-selection and therefore did not take part in the Eurovision Song Contest 1996, so the duet was not performed at the event.
+Andersen took part as a soloist in Dansk Melodi Grand Prix 1992 with the song "Vild med dig". The song did not reach the competition's scoring final.
 
-### Television
-
-Andersen hosted the DR programme series *Hvad er det værd?* from 2002 to 2005.
+She won Dansk Melodi Grand Prix in 1996 with "Kun med dig", a duet performed with Martin Loft. Because of an excess of participating countries, that year's [Eurovision Song Contest](https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1996) included a pre-selection round, through which all submitted songs had to pass in order to reach the final. Denmark did not advance from this pre-selection and therefore did not take part in [Eurovision Song Contest 1996](https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1996); the duet consequently did not go forward to the event.
 
 ## Personal life
 
-Andersen is the sister of the singer Jette Torp.
+Andersen is the sister of the singer [Jette Torp](https://en.wikipedia.org/wiki/Jette_Torp).
 
 ## Sources
 
-- Danish Wikipedia, "Dorthe Andersen": https://da.wikipedia.org/wiki/Dorthe_Andersen
-- Wikidata, Q513440
-- Dorthe Andersen at the Internet Movie Database
-- Dorthe Andersen at MusicBrainz
+- da Wikipedia, "Dorthe Andersen": https://da.wikipedia.org/wiki/Dorthe_Andersen
+- Wikidata (Q513440)

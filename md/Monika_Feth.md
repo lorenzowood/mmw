@@ -7,89 +7,89 @@ sources: ["https://de.wikipedia.org/wiki/Monika_Feth", "https://www.wikidata.org
 other_wikipedias: ["ar", "de", "fr", "nl"]
 enwiki_deletions: 0
 grokipedia: true
+links_removed: 0
 ---
-Monika Feth (born 8 June 1951 in Hagen) is a German journalist and author. She has written adult fiction, picture books, books for reading aloud, and books for children and young adults, and since 2003 she has also written thrillers. Her works have been translated into 24 languages.
+**Monika Feth** (born 8 June 1951 in [Hagen](https://en.wikipedia.org/wiki/Hagen)) is a German journalist and writer. She has written adult fiction, picture books, books for reading aloud, and children's and young-adult books.[^1] Her works have been translated into more than twenty languages.[^2][^3]
 
-## Life and education
+## Life
 
-Feth was born in Hagen and attended a convent school there. She studied German and English language and literature (Germanistik and Anglistik) at the Rheinische Friedrich-Wilhelms-Universität Bonn. She then worked as a journalist, writing for newspapers, anthologies and radio. She lives as a freelance author in Nörvenich, a village in the Voreifel.
+Feth was born in Hagen and attended a convent school there. She studied German and English language and literature at the [University of Bonn](https://en.wikipedia.org/wiki/University_of_Bonn) and then worked as a journalist, writing for newspapers, [anthologies](https://en.wikipedia.org/wiki/Anthology) and radio.[^4][^5] She lives as a freelance author in [Nörvenich](https://en.wikipedia.org/wiki/N%C3%B6rvenich), a village in the Voreifel.[^6]
 
-## Writing
+## Work
 
-Feth's writing career began in 1980 with the book *Examen*, which she wrote in response to the suicide of a university friend who could not withstand the pressure of examinations. She has since written picture books, books for reading aloud, children's and young-adult books, novels and, from 2003, crime fiction. Her works have been translated into languages including Portuguese, Japanese, Chinese, Catalan, Greek, Korean and Slovenian.
+Feth's writing career began in 1980 with the book *Examen*. She wrote it in response to the suicide of a fellow student who could not withstand the pressure of examinations.[^7] She went on to write picture books and books for reading aloud, children's and young-adult books, and novels. Since 2003 she has also written crime thrillers. Her works have been translated into 24 languages,[^8] including Portuguese, Japanese, Chinese, Catalan, Greek, Korean and Slovenian.
 
-Her thrillers have been issued as audiobooks by GoyaLiT. Some of her books have been filmed, including *Die blauen und die grauen Tage* and *Feindliche Übernahme*. The picture books *Der Maler, die Stadt und das Meer*, *Der Schilderputzer* and *Der Gedankensammler* were adapted for the television programme *Die Sendung mit der Maus*.
+Her thrillers have been issued as audiobooks by GoyaLiT.[^9] Some of her books have been adapted for film or television, among them *Die blauen und die grauen Tage*[^10] and *Feindliche Übernahme*.[^11] The picture books *Der Maler, die Stadt und das Meer*, *Der Schilderputzer* and *Der Gedankensammler* were adapted for [Die Sendung mit der Maus](https://en.wikipedia.org/wiki/Die_Sendung_mit_der_Maus).[^12]
 
-In her children's and young-adult books she addresses difficult subjects because children are confronted with them. These include broken families in *Kein Vater fürs Wochenende*, dementia and Alzheimer's disease in *Die blauen und die grauen Tage* and *Eigentlich ist Tante Lynn Prinzessin*, and dealing with death in *Fee*. The solutions she offers are realistic and aim to help readers cope with the problems raised.
+Feth says she draws inspiration in everyday life from "every piece of information, however small, every image, every sound, every taste and every mood".[^13]
 
-Her thrillers deal with complex themes such as incest, multiple personality disorder, stalking and manipulation. They focus less on the question of who committed the crime than on why it was committed. She places at the centre of her work the triggering moment that shifts the balance between the good and bad dispositions within a person. She has said she draws inspiration in everyday life from "every piece of information, however small, every image, every sound, every taste and every mood".
+### Children's and young-adult books
 
-## Selected works
+Feth takes on difficult subjects in her children's and young-adult books, arguing that children are confronted with them anyway. *Kein Vater fürs Wochenende* deals with broken families. Dementia and Alzheimer's disease are the subject of *Die blauen und die grauen Tage* and *Eigentlich ist Tante Lynn Prinzessin*. *Fee* deals with coping with death. The solutions she offers are realistic and are meant to help readers cope with the problems raised.[^14][^15]
 
-**Picture books**
-- *Der Gedankensammler* (1986)
-- *Der Schilderputzer* (1995)
-- *Der Maler, die Stadt und das Meer* (1996)
-- *Als die Farben verboten wurden* (1997)
-- *Opa, ich kann Hummeln zähmen* (2007)
-- *Der kleine Gedanke* (2008)
-- *Eigentlich ist Tante Lynn Prinzessin* (2010)
+### Thrillers
 
-**Children's and read-aloud books**
-- *Der Weg, durch die Bilder* (1992)
-- *Kein Vater fürs Wochenende* (1993)
-- *Klatschmohn und Pistazieneis* (1994)
-- *Marie kann alles* (2001)
-- *Meine kleine Schwester und andere Katastrophen* (2008)
+Her thrillers address complex themes such as incest, multiple personality disorder, stalking and manipulation.[^16] They are concerned less with the obvious question of who committed the crime than with why it was committed. At the centre of her works is the triggering moment that shifts the balance between the good and bad dispositions within a person.[^17]
 
-**Young-adult books**
-- *Examen* (1980)
-- *Das Haus mit den Fensteraugen* (1989)
-- *Und was ist mit mir?* (1990)
-- *Die blauen und die grauen Tage* (1996)
-- *Fee: Schwestern bleiben wir immer* (1999)
-- *Das blaue Mädchen* (2001)
-- *Nele oder Das zweite Gesicht* (2004)
-- *Liebe, Liebe, Liebe: zweimal Kribbeln im Bauch!* (2007, with Nina George)
-- *Du auf der anderen Seite* (2015)
+### Selected works
 
-**Thrillers**
-- *Der Erdbeerpflücker* (2003)
-- *Der Mädchenmaler* (2005)
-- *Der Scherbensammler* (2007)
-- *Teufelsengel* (2009)
-- *Der Schattengänger* (2009)
-- *Der Sommerfänger* (2011)
-- *Spiegelschatten* (2012)
-- *Der Bilderwächter* (2013)
-- *Der Libellenflüsterer* (2015)
-- *Die Julibraut* (2020)
+- Picture books: *Der Gedankensammler* (1986), *Der Schilderputzer* (1995), *Der Maler, die Stadt und das Meer* (1996), *Der kleine Gedanke* (2008)
+- Children's books and books for reading aloud: *Kein Vater fürs Wochenende* (1993), *Mit Zahnspange und Sommersprossen* (1995), *Meine kleine Schwester und andere Katastrophen* (2008)
+- Young-adult books: *Examen* (1980), *Die blauen und die grauen Tage* (1996), *Das blaue Mädchen* (2001), *Nele oder Das zweite Gesicht* (2004), *Du auf der anderen Seite* (2015)
+- Thrillers: *Der Erdbeerpflücker* (2003), *Der Mädchenmaler* (2005), *Der Scherbensammler* (2007), *Teufelsengel* (2009), *Der Schattengänger* (2009), *Der Sommerfänger* (2011), *Spiegelschatten* (2012), *Der Bilderwächter* (2013), *Der Libellenflüsterer* (2015), *Die Julibraut* (2020)
 
 ## Awards and honours
 
-- 1983/84: Stipendium (grant) of the Deutscher Literaturfonds e.V.
-- 1991: Preis der Leseratten des ZDF for *Und was ist mit mir?*
-- 1992: Listed among the seven best of the Zürcher Literaturpreis *La vache qui lit* for *Der Weg durch die Bilder*
-- 1994: Shortlisted for the Eulenspiegelpreis and for the Rattenfänger-Literaturpreis, both for *Der Gedankensammler*
-- 1995: "Bilderbuch des Monats" (February), Deutsche Akademie für Kinder- und Jugendliteratur, Volkach, for *Der Schilderputzer*
-- 1996: Autorenstipendium (author's grant) of the state of North Rhine-Westphalia for *Die blauen und die grauen Tage*
-- 1997: "Silberne Feder" recommendation list of the Deutscher Ärztinnenbund for *Die blauen und die grauen Tage*
-- 2001: Recommendation lists of Saarländischer Rundfunk and Radio Bremen, and of the Katholischer Kinder- und Jugendbuchpreis, for *Das blaue Mädchen*
-- 2004: Nominated for the Hansjörg-Martin-Preis for *Der Erdbeerpflücker*
-- 2007: "Bilderbuch des Monats" (April), Deutsche Akademie für Kinder- und Jugendliteratur, Volkach, and the Luchs jury recommendation list in *Die Zeit*, both for *Opa, ich kann Hummeln zähmen*
-- 2009: Winning title of the JungenMedienJury of Goya Libre for *Der Erdbeerpflücker*
-- 2011: "Silberne Feder" recommendation list of the Deutscher Ärztinnenbund for *Eigentlich ist Tante Lynn Prinzessin*
-
-## Further reading
-
-- Mirjam Zimmermann, "Welche Religion tut (mir) gut? Monika Feths Roman 'Das blaue Mädchen' im Religionsunterricht", *Religion 5–10* 19 (2015), pp. 16–19.
+- 1983/84: Scholarship from the Deutscher Literaturfonds e.V.[^18]
+- 1991: ZDF Leseratten prize for *Und was ist mit mir?*[^19]
+- 1992: Shortlist of the seven best for the Zurich literature prize La vache qui lit, with *Der Weg durch die Bilder*[^20]
+- 1994: Shortlist for the Eulenspiegel Prize with *Der Gedankensammler*[^21]
+- 1994: Shortlist for the Rattenfänger literature prize with *Der Gedankensammler*[^22]
+- 1995: Picture Book of the Month for February, awarded by the Deutsche Akademie für Kinder- und Jugendliteratur in [Volkach](https://en.wikipedia.org/wiki/Volkach), for *Der Schilderputzer*[^23]
+- 1996: Author's scholarship from the state of North Rhine-Westphalia for *Die blauen und die grauen Tage*[^24]
+- 1997: "Silberne Feder" recommendation list of the Deutscher Ärztinnenbund with *Die blauen und die grauen Tage*[^25]
+- 2001: Recommendation lists of [Saarländischer Rundfunk](https://en.wikipedia.org/wiki/Saarl%C3%A4ndischer_Rundfunk) and [Radio Bremen](https://en.wikipedia.org/wiki/Radio_Bremen) with *Das blaue Mädchen*[^26]
+- 2001: Recommendation list of the Katholischer Kinder- und Jugendbuchpreis for *Das blaue Mädchen*[^27]
+- 2004: Nomination for the Hansjörg Martin Prize with *Der Erdbeerpflücker*[^28]
+- 2007: Picture Book of the Month for April, awarded by the Deutsche Akademie für Kinder- und Jugendliteratur in Volkach, for *Opa, ich kann Hummeln zählen*[^29]
+- 2007: Recommendation list of the Luchs jury in *[Die Zeit](https://en.wikipedia.org/wiki/Die_Zeit)* with *Opa, ich kann Hummeln zählen*[^30]
+- 2009: Winning title of the JungenMedienJury of Goya Libre for *Der Erdbeerpflücker*[^31]
+- 2011: "Silberne Feder" recommendation list of the Deutscher Ärztinnenbund with *Eigentlich ist Tante Lynn Prinzessin*[^32]
 
 ## Sources
 
 - German Wikipedia, "Monika Feth": https://de.wikipedia.org/wiki/Monika_Feth
 - Wikidata: Q102880
-- Mirjam Zimmermann, "Welche Religion tut (mir) gut? Monika Feths Roman 'Das blaue Mädchen' im Religionsunterricht", *Religion 5–10* 19 (2015)
-- Literature by and about Monika Feth, Deutsche Nationalbibliothek catalogue
-- Monika Feth at Perlentaucher
-- www.monika-feth.de (official homepage)
-- www.monikafeth-thriller.de (cbt publisher's website for the author)
+
+[^1]: [*Feth, Monika*](https://d-nb.info/gnd/119522748). In: Deutsche Nationalbibliothek, abgerufen am 26. Mai 2015.
+[^2]: [*Monika Feth: Das blaue Mädchen*](http://groups.uni-paderborn.de/deutsch-treff/projekte-Dateien/Lesezirkel_WS_11_12/Handouts/Feth_Das_blaue_Maedchen.pdf). In Uni Paderborn, abgerufen am 27. Mai 2015
+[^3]: *Demenz ein Thema für Jugendliche*. In: Frankenpost - Ausgabe Naila, 17. November 2015, Seite 15.
+[^4]: Lina-Marie Ostertag, Carolin Lindow: .mw-parser-output .webarchiv-memento a{color:inherit}[*Interview mit Monika Feth*](https://web.archive.org/web/20150610232108/http://www.die-blaue-seite.de/2013/05/13/interview-mit-monika-feth/#more-3070) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des .mw-parser-output .dewiki-iconexternal\>a{background-position:center right!important;background-repeat:no-repeat!important}body.skin-minerva .mw-parser-output .dewiki-iconexternal\>a{background-image:url("https://upload.wikimedia.org/wikipedia/commons/a/a4/OOjs\_UI\_icon\_external-link-ltr-progressive.svg")!important;background-size:10px!important;padding-right:13px!important}body.skin-timeless .mw-parser-output .dewiki-iconexternal\>a,body.skin-monobook .mw-parser-output .dewiki-iconexternal\>a{background-image:url("https://upload.wikimedia.org/wikipedia/commons/3/30/MediaWiki\_external\_link\_icon.svg")!important;padding-right:13px!important}body.skin-vector .mw-parser-output .dewiki-iconexternal\>a{background-image:url("https://upload.wikimedia.org/wikipedia/commons/9/96/Link-external-small-ltr-progressive.svg")!important;background-size:0.857em!important;padding-right:1em!important}[Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.die-blaue-seite.de%2F2013%2F05%2F13%2Finterview-mit-monika-feth%2F%23more-3070) vom 10. Juni 2015 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.die-blaue-seite.de/2013/05/13/interview-mit-monika-feth/#more-3070)[@2](http://www.die-blaue-seite.de/2013/05/13/interview-mit-monika-feth/#more-3070)Vorlage:Webachiv/IABot/www.die-blaue-seite.de. In: Blaue Seite, abgerufen am 21. Mai 2015.
+[^5]: [*Monika Feth*](https://web.archive.org/web/20170316113308/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fliteraturlandwestfalen.de%2Fautoren-detailansicht%2Fcontroller-action%2FAuthor%2Fshow%2Fautor-ident%2Ffeth%2F) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)[@2](http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)Vorlage:Webachiv/IABot/literaturlandwestfalen.de. In: Literaturland Westfalen, abgerufen am 26. Mai 2015.
+[^6]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^7]: Barbara Beiner-Meßing: [*Interview mit Monika Feth*](https://www.antolin.de/leitartikel/krimi_1010/1009_monika_feth_interview.pdf). Abgerufen am 21. Mai 2015.
+[^8]: *Demenz ein Thema für Jugendliche*. In: Frankenpost - Ausgabe Naila, 17. November 2015, Seite 15.
+[^9]: [*Monika Feth*](https://web.archive.org/web/20170316113308/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fliteraturlandwestfalen.de%2Fautoren-detailansicht%2Fcontroller-action%2FAuthor%2Fshow%2Fautor-ident%2Ffeth%2F) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)[@2](http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)Vorlage:Webachiv/IABot/literaturlandwestfalen.de. In: Literaturland Westfalen, abgerufen am 26. Mai 2015.
+[^10]: [*Monika Feth*](https://www.imdb.com/name/nm0275302/). In: Internet Movie Database (IMDb), abgerufen am 28. Mai 2015.
+[^11]: [*Monika Feth*](https://www.imdb.com/name/nm0275302/). In: Internet Movie Database (IMDb), abgerufen am 28. Mai 2015.
+[^12]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^13]: Barbara Beiner-Meßing: [*Interview mit Monika Feth*](https://www.antolin.de/leitartikel/krimi_1010/1009_monika_feth_interview.pdf). Abgerufen am 21. Mai 2015.
+[^14]: [@1](http://IABotdeadurl.invalid/http://www.ratsgymnasium-gladbeck.de/tl_files/rats/schuelerprojekte/lockvogel/biographie.html)[@2](http://www.ratsgymnasium-gladbeck.de/tl_files/rats/schuelerprojekte/lockvogel/biographie.html)Vorlage:Toter Link/www.ratsgymnasium-gladbeck.de[*Die Autorin Monika Feth*](http://www.ratsgymnasium-gladbeck.de/tl_files/rats/schuelerprojekte/lockvogel/biographie.html) (Seite nicht mehr abrufbar, festgestellt im Mai 2019. [Suche im Internet Archive](https://web.archive.org/web/*/http://www.ratsgymnasium-gladbeck.de/tl_files/rats/schuelerprojekte/lockvogel/biographie.html)) ( **Info:** Der Link wurde automatisch als defekt markiert. Bitte prüfe den Link gemäß Anleitung und entferne dann diesen Hinweis.). Abgerufen am 26. Mai 2015.
+[^15]: [*Von der Träumerin zum Traumberuf*](https://web.archive.org/web/20141004232830/http://www.literaturnet.uni-koblenz.de/artikel/feth1.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.literaturnet.uni-koblenz.de%2Fartikel%2Ffeth1.html) vom 4. Oktober 2014 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.literaturnet.uni-koblenz.de/artikel/feth1.html)[@2](http://www.literaturnet.uni-koblenz.de/artikel/feth1.html)Vorlage:Webachiv/IABot/www.literaturnet.uni-koblenz.de. In: Literaturnetz Mittelrhein, abgerufen am 28. Mai 2015.
+[^16]: Isabelle Grubert: [*Porträt*](https://web.archive.org/web/20160514103654/http://www.monikafeth-thriller.de/monikafeth_besuch.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.monikafeth-thriller.de%2Fmonikafeth_besuch.html) vom 14. Mai 2016 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.monikafeth-thriller.de/monikafeth_besuch.html)[@2](http://www.monikafeth-thriller.de/monikafeth_besuch.html)Vorlage:Webachiv/IABot/www.monikafeth-thriller.de. Abgerufen am 21. Mai 2015.
+[^17]: Lina-Marie Ostertag, Carolin Lindow: [*Interview mit Monika Feth*](https://web.archive.org/web/20150610232108/http://www.die-blaue-seite.de/2013/05/13/interview-mit-monika-feth/#more-3070) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.die-blaue-seite.de%2F2013%2F05%2F13%2Finterview-mit-monika-feth%2F%23more-3070) vom 10. Juni 2015 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.die-blaue-seite.de/2013/05/13/interview-mit-monika-feth/#more-3070)[@2](http://www.die-blaue-seite.de/2013/05/13/interview-mit-monika-feth/#more-3070)Vorlage:Webachiv/IABot/www.die-blaue-seite.de. In: Blaue Seite, abgerufen am 21. Mai 2015.
+[^18]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^19]: [*Preis der Leseratten des ZDF Winners*](http://www.goodreads.com/award/show/8925-preis-der-leseratten-des-zdf). Abgerufen am 26. Mai 2015.
+[^20]: [*Monika Feth*](https://web.archive.org/web/20170316113308/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fliteraturlandwestfalen.de%2Fautoren-detailansicht%2Fcontroller-action%2FAuthor%2Fshow%2Fautor-ident%2Ffeth%2F) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)[@2](http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)Vorlage:Webachiv/IABot/literaturlandwestfalen.de. In: Autoren - Literaturland Westfalen, abgerufen am 26. Mai 2015.
+[^21]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^22]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^23]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^24]: [*Monika Feth*](https://web.archive.org/web/20170316113308/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fliteraturlandwestfalen.de%2Fautoren-detailansicht%2Fcontroller-action%2FAuthor%2Fshow%2Fautor-ident%2Ffeth%2F) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)[@2](http://literaturlandwestfalen.de/autoren-detailansicht/controller-action/Author/show/autor-ident/feth/)Vorlage:Webachiv/IABot/literaturlandwestfalen.de. In: Literaturland Westfalen, abgerufen am 26. Mai 2015.
+[^25]: [*Monika Feth*](https://web.archive.org/web/20170316113012/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.nrw-literatur-im-netz.de%2Fdatenbank%2Fautoren%2F13-feth-monika.html) vom 16. März 2017 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)[@2](http://www.nrw-literatur-im-netz.de/datenbank/autoren/13-feth-monika.html)Vorlage:Webachiv/IABot/www.nrw-literatur-im-netz.de. In: NRW Literatur im Netz, abgerufen am 27. Mai 2015.
+[^26]: [*Monika Feth: Das blaue Mädchen*](http://groups.uni-paderborn.de/deutsch-treff/projekte-Dateien/Lesezirkel_WS_11_12/Handouts/Feth_Das_blaue_Maedchen.pdf). In Uni Paderborn, abgerufen am 27. Mai 2015.
+[^27]: [*Monika Feth: Das blaue Mädchen*](http://groups.uni-paderborn.de/deutsch-treff/projekte-Dateien/Lesezirkel_WS_11_12/Handouts/Feth_Das_blaue_Maedchen.pdf). In Uni Paderborn, abgerufen am 27. Mai 2015.
+[^28]: [*Monika Feth: Das blaue Mädchen*](http://groups.uni-paderborn.de/deutsch-treff/projekte-Dateien/Lesezirkel_WS_11_12/Handouts/Feth_Das_blaue_Maedchen.pdf). In Uni Paderborn, abgerufen am 27. Mai 2015.
+[^29]: [*Archiv Buch des Monats*](https://web.archive.org/web/20151211011412/http://www.akademie-kjl.de/pdf/1400492822_Buch_des_Monats_2007.pdf) ([Memento](https://en.wikipedia.org/wiki/Web_archiving) des [Originals](https://redirecter.toolforge.org/?url=http%3A%2F%2Fwww.akademie-kjl.de%2Fpdf%2F1400492822_Buch_des_Monats_2007.pdf) vom 11. Dezember 2015 im *[Internet Archive](https://en.wikipedia.org/wiki/Internet_Archive)*) **Info:** Der Archivlink wurde automatisch eingesetzt und noch nicht geprüft. Bitte prüfe Original- und Archivlink gemäß Anleitung und entferne dann diesen Hinweis.[@1](http://IABotmemento.invalid/http://www.akademie-kjl.de/pdf/1400492822_Buch_des_Monats_2007.pdf)[@2](http://www.akademie-kjl.de/pdf/1400492822_Buch_des_Monats_2007.pdf)Vorlage:Webachiv/IABot/www.akademie-kjl.de. In: Deutsche Akademie für Kinder- und Jugendliteratur e. V., abgerufen am 20. Mai 2015.
+[^30]: [*Kinderbuchempfehlungen*](https://www.zeit.de/suche/index?q=Monika+Feth). In: Die Zeit, abgerufen am 20. Mai 2015.
+[^31]: [*Siegertitel der JungenMedienJury*](https://www.jumboverlag.de/Jugendliche/9/auszeichnungen/22/). In: Goya Libre, abgerufen am 30. Mai 2015.
+[^32]: [*17. Silberne Feder*](http://www.berlinerliteraturkritik.de/detailseite/artikel/verleihung-der-silbernen-feder.html). In: Berliner Literaturkritik, abgerufen am 30. Mai 2015.

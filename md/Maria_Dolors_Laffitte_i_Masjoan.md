@@ -7,65 +7,55 @@ sources: ["https://es.wikipedia.org/wiki/Maria_Dolors_Laffitte", "https://www.wi
 other_wikipedias: ["ca", "es", "eu", "fi", "mzn"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Maria Dolors Laffitte i Masjoan (1 August 1949 – 15 February 2008) was a Spanish singer who performed in Catalan. Her repertoire included singer-songwriter material, traditional Catalan music and troubadour lyric. She also revived early and Sephardic music and promoted the work of Catalan poets. She was linked in her early career to the Nova Cançó movement. She performed first as Dolors Laffitte and later as Maria Laffitte. She co-founded the Tradicionàrius festival and the cultural foundation Pangea Music, and in her later years she was also active in ecologist politics.
-
-## Early life
-
-Laffitte was born in Roda de Ter, in the province of Barcelona. Her family was of Occitan origin on her father's side. She began singing in 1964 in Manlleu, which the source calls her city of adoption.
+**Maria Dolors Laffitte i Masjoan** (born [Roda de Ter](https://en.wikipedia.org/wiki/Roda_de_Ter), 1 August 1949; died [Girona](https://en.wikipedia.org/wiki/Girona), 15 February 2008) was a Spanish singer in the [Catalan language](https://en.wikipedia.org/wiki/Catalan_language). Her repertoire included the singer-songwriter tradition, traditional Catalan music and troubadour lyric. She revived early and Sephardic music and promoted the work of Catalan poets. Linked in her early career to the [Nova Cançó](https://en.wikipedia.org/wiki/Nova_Can%C3%A7%C3%B3) movement, she was known first as Dolors Laffitte and later as Maria Laffitte. In her last years she became more active in ecologist politics.
 
 ## Career
 
-### Nova Cançó and early recordings
+### Beginnings and the Nova Cançó
 
-Laffitte was one of the promoters of the Nova Cançó movement in the late 1960s, following in the footsteps of Raimon, Ovidi Montllor and Joan Manuel Serrat. She recorded her first album, *Cançons occitanes*, in 1968, at the age of 18. It included versions by Josep Maria Espinàs of texts by Robèrt Lafont, set to music by Gui Broglia.
+Laffitte was one of the movers of the [Nova Cançó](https://en.wikipedia.org/wiki/Nova_Can%C3%A7%C3%B3) movement in the late 1960s, following [Raimon](https://en.wikipedia.org/wiki/Raimon), [Ovidi Montllor](https://en.wikipedia.org/wiki/Ovidi_Montllor) and [Joan Manuel Serrat](https://en.wikipedia.org/wiki/Joan_Manuel_Serrat). She co-founded the Tradicionàrius festival and the cultural foundation Pangea Music. She is described as a committed ecologist with an interest in Eastern philosophy and mysticism.[^1]
 
-In 1968 she took part in the Festival de la Canción Mediterránea alongside Lluís Llach, singing "A cara o creu" by Josep Maria Andreu and Lleó Borrell. The song brought her to the attention of the Catalan public. The single, issued by Concèntric, also contained Jacques Brel's "Les vieux", translated by Espinàs as "Els vells". That year she received the Disc Català award for the year.
+She began singing in 1964 in [Manlleu](https://en.wikipedia.org/wiki/Manlleu), her adopted home town. In 1968, aged 18, she recorded her first album, *Cançons occitanes*. It included versions by [Josep Maria Espinàs](https://en.wikipedia.org/wiki/Josep_Maria_Espin%C3%A0s) of texts by [Robèrt Lafont](https://en.wikipedia.org/wiki/Rob%C3%A8rt_Lafont), set to music by Gui Broglia. That year she took part alongside [Lluís Llach](https://en.wikipedia.org/wiki/Llu%C3%ADs_Llach) in the Festival de la Canción Mediterránea with *A cara o creu*, by Josep Maria Andreu and Lleó Borrell, which brought her to the attention of the Catalan public. The single released by Concèntric also contained [Jacques Brel](https://en.wikipedia.org/wiki/Jacques_Brel)'s *Les vieux*, translated by Espinàs as *Els vells*. In the same year she received the *Disc Català* of the year.
 
-In 1969 Concèntric released an EP on which she sang Brel's "Que n'havem fet, bona gent?", adapted by Francesc Vallverdú, and Espinàs's "Una parella als afores". She also sang two songs by Jean Ferrat, "Feliç aquell que mor d'amor" and "Els petits cafès", adapted into Catalan by Espinàs. In 1971 Concèntric also issued her *Cançons d'Israel*.
+In 1969 Concèntric released an EP on which she sang Brel's *Que n'havem fet, bona gent?* (adapted by Francesc Vallverdú), Espinàs's *Una parella als afores*, and two songs by [Jean Ferrat](https://en.wikipedia.org/wiki/Jean_Ferrat), *Feliç aquell que mor d'amor* and *Els petits cafès*, adapted into Catalan by Espinàs. In 1971 she released *Cançons d'Israel*, also on Concèntric.[^2]
 
-### Theatre, children's song and *Hello, Dolors!*
+### Cabaret, children's song and *Hello, Dolors!*
 
-In 1972 she took part in the record and stage show *Bestiari*, based on texts by Pere Quart and produced by La Trinca. Her fellow performers included Miquel Cors, Joan Borràs and Carme Molina. She also collaborated in the "Ca-barret" theatre sessions at La Cova del Drac in Barcelona. In 1973 she released *Varietat de varietats*, a record of songs from those shows. It included another Brel song, "Le diable (ça va)", in Catalan "Bé va". It also featured pieces by Maria Aurèlia Capmany and Jaume Vidal Alcover, based on popular songs or set to music by Josep Maria Martí, ranging from humour to drama.
+In 1972 she took part in the album and show *Bestiari*, with texts by [Pere Quart](https://en.wikipedia.org/wiki/Joan_Oliver_i_Sallar%C3%A8s), produced by La Trinca. Miquel Cors, Joan Borràs and Carme Molina were among the other participants. She also worked on the "Ca-barret" theatre sessions at La Cova del Drac in Barcelona. In 1973 she released *Varietat de varietats*, collecting songs from these shows. Apart from another Brel song, *Le diable (ça va)* (in Catalan, *Bé va*), it includes pieces by [Maria Aurèlia Capmany](https://en.wikipedia.org/wiki/Maria_Aur%C3%A8lia_Capmany) and Jaume Vidal Alcover. These were based on popular songs or set to music by Josep Maria Martí, and range from humour to drama.
 
-Laffitte belonged to the groups Ara va de bo (1970s) and L'arc en el cel (1980s), which were devoted to children's song, and also to La Corranda and Ensamble Llull.
+Laffitte was a member of the groups Ara va de bo (1970s) and L'arc en el cel (1980s), both devoted to children's song, and of La Corranda and Ensamble Llull. In 1975 she recorded *Hello, Dolors!*, made up of previously unreleased songs written for her by several well-known singers. They were:
 
-In 1975 she recorded *Hello, Dolors!*, consisting of previously unreleased songs written for her by various well-known performers and writers. They were:
-
-- "Hello, Dolors!", La Trinca's parody of "Hello, Dolly!"
-- "Ja us he reconegut", a Mistinguett song popularised in Catalan by Núria Feliu
-- "Costes de Riago" by Teresa Rebull
-- "Digues-m'ho de prop" by Joan Isaac
-- "Sol que es un poema", a poem by Josep Palau i Fabre set to music by Ramon Muntaner, who later recorded it on his own album
-- "L'home de Cromagnon" by Toni Llovet
-- "Somni d'alba" by Lluís Llach
-- "Les oliveres" by Maria del Mar Bonet
-- "Senyoreta de bon casar" by Pere Tàpias
-- "Fuig" by Ovidi Montllor
-- "Vaig com les aus", a poem by Palau i Fabre set to music by Laffitte herself
+- *Hello, Dolors!*, by La Trinca, a parody of *Hello, Dolly!* and of *Ja us he reconegut* by [Mistinguett](https://en.wikipedia.org/wiki/Mistinguett), popularised in Catalan by [Núria Feliu](https://en.wikipedia.org/wiki/N%C3%BAria_Feliu)
+- *Costes de Riago*, by [Teresa Rebull](https://en.wikipedia.org/wiki/Teresa_Rebull)
+- *Digues-m'ho de prop*, by Joan Isaac
+- *Sol*, a poem by [Josep Palau i Fabre](https://en.wikipedia.org/wiki/Josep_Palau_i_Fabre) set to music by Ramon Muntaner, who later recorded it on his own album
+- *L'home de Cromagnon*, by Toni Llovet
+- *Somni d'alba*, by [Lluís Llach](https://en.wikipedia.org/wiki/Llu%C3%ADs_Llach)
+- *Les oliveres*, by [Maria del Mar Bonet](https://en.wikipedia.org/wiki/Maria_del_Mar_Bonet)
+- *Senyoreta de bon casar*, by [Pere Tàpias](https://en.wikipedia.org/wiki/Pere_T%C3%A0pias)
+- *Fuig*, by [Ovidi Montllor](https://en.wikipedia.org/wiki/Ovidi_Montllor)
+- *Vaig com les aus*, a poem by Palau i Fabre set to music by Laffitte
 
 ### Troubadour and early music
 
-Laffitte founded the group Els trobadors with Alfons Encinas, the father of her two children. In 1991 they recorded *Et ades sera l'alba*, which consisted of troubadour songs and pieces by Ramon Llull performed on early instruments. The album circulated internationally. According to the source, it was later a reference for the singer Loreena McKennitt in her 1994 work *The Mask and Mirror*. Laffitte also collaborated with the guitarist and composer Jordi Rossinyol.
+Laffitte founded the group *Els trobadors* with Alfons Encinas, the father of her two children. In 1991 they recorded *Et ades sera l'alba*, with troubadour songs and songs on texts by [Ramon Llull](https://en.wikipedia.org/wiki/Ramon_Llull), performed on period instruments. The album had international circulation and was a later reference for the singer [Loreena McKennitt](https://en.wikipedia.org/wiki/Loreena_McKennitt) in her 1994 work *The Mask and Mirror*. She also collaborated with the guitarist and composer Jordi Rossinyol.
 
-In her later years she performed as a soloist, changing her name from Dolors Laffitte to Maria D. Laffitte and then, in 1996, to Maria Laffitte. She intensified her ecologist political activism. She devoted herself especially to the dissemination of Occitan troubadour music, Sephardic songs and the voices of poets whom she set to music. The last of these was the 1995 work *Estimats poetes. Cants del esperit*, made with Mercè Torrents.
+Her career took her to live first in [Barcelona](https://en.wikipedia.org/wiki/Barcelona), then in [Piera](https://en.wikipedia.org/wiki/Piera), [Vilert](https://en.wikipedia.org/wiki/Esponell%C3%A0) and [Banyoles](https://en.wikipedia.org/wiki/Banyoles). In 2002 she settled in Girona, where she worked on recovering traditional and medieval music, the Sephardic songbook and troubadour lyric. In her later years she performed as a soloist, changing her name from Dolors Laffitte to Maria D. Laffitte and, in 1996, to Maria Laffitte. She intensified her political activism, with an ecologist profile. She devoted herself especially to spreading Occitan troubadour music, Sephardic songs and the voices of poets whom she set to music in *Estimats poetes. Cants del esperit* (1995), made with Mercè Torrents.[^3]
 
 ### Later work
 
-In 2001 she released *Canciones tradicionales de Catalunya*, accompanied by Lautaro Rosas, returning to the Catalan popular songbook. In 2002 she contributed to the book-and-disc *Ávila Mística* (Villamonte Editores), published in collaboration with the Centro Internacional de Estudios Místicos de Ávila. It presents music and poems by figures including Teresa de Jesús, Juan de la Cruz, Moshe Ben Semtov, Tomás Luis de Victoria and Antonio de Cabezón, and material from the Cancionero de Uppsala, performed by Laffitte, Accentus, Oni Wytars and Cuarteto Victoria.
+In 2001 she released *Canciones tradicionales de Catalunya*, accompanied by Lautaro Rosas, returning to the Catalan popular songbook. *Carrer segueixo*, an old Occitan song recorded in 1968, is among her last recorded legacies. It was issued in 2007 in a collection on the *cançó* offered by the newspaper [Avui](https://en.wikipedia.org/wiki/Avui). She is remembered for the emotional energy of her performances.[^4]
 
-"Carrer segueixo", an old Occitan song she had recorded in 1968, was among her last releases. It appeared in a collection on the *cançó* offered by the newspaper *Avui* in 2007. She is remembered for the emotional energy of her performances.
-
-## Personal life
-
-Laffitte lived in Barcelona, then in Piera, Vilert and Banyoles, before settling in Girona in 2002. The source describes her as a committed ecologist with an interest in Eastern philosophy and mysticism. She died in Girona on 15 February 2008.
+In 2002 she contributed to the book-and-disc *Ávila Mística* (Villamonte Editores), published in collaboration with the Centro Internacional de Estudios Místicos de Ávila. It contains music and poems by Teresa de Jesús, Juan de la Cruz, Moshe Ben Semtov, Tomás Luis de Victoria, Antonio de Cabezón, the Cancionero de Uppsala and anonymous authors, among others. They are performed by Maria Laffitte, Accentus, Oni Wytars and Cuarteto Victoria.[^5]
 
 ## Selected discography
 
 - *Cançons occitanes* (Concèntric, 1968)
 - *Cançons d'Israel* (Concèntric, 1971)
 - *Hello Dolors!* (Edigsa, 1975)
-- *Et ades sera l'alba*, with Els Trobadors (Sonifolk S.A., 1991)
+- *Et Ades sera l'Alba*, with Els Trobadors (Sonifolk S.A., 1991)
 - *Estimats poetes*, with Mercè Torrents (Picap, 1995)
 - *Music of the Trobadours*, with Ensemble Unicorn and Michael Posch (Naxos, 1996)
 - *D'amic e amat* (Institut d'Estudis Baleàrics, 1998)
@@ -75,4 +65,10 @@ Laffitte lived in Barcelona, then in Piera, Vilert and Banyoles, before settling
 
 - Spanish Wikipedia, "Maria Dolors Laffitte": https://es.wikipedia.org/wiki/Maria_Dolors_Laffitte
 - Wikidata: Q9028860
-- Miquel Pujadó, *Diccionari de la Cançó. D'Els Setze Jutges al Rock Català*, Enciclopèdia Catalana, 2000.
+- *Ávila Mística* (Villamonte Editores), as named in the Spanish article
+
+[^1]: [El Periódico - Fallece Dolors Laffitte, pionera de la Nova Cançó](https://www.elperiodico.com/es/actualidad/20080217/fallece-dolors-laffitte-pionera-nova-24171)
+[^2]: [RTVE - Tradicionàrius - Recordant Maria Dolors Laffitte (en catalán)](https://blog.rtve.es/tradicionarius/2018/02/recordant-maria-dolors-laffitte.html)
+[^3]: [El País - Fallece Dolors Lafitte, voz de la cara clásica de la Cançó](https://elpais.com/diario/2008/02/17/catalunya/1203214057_850215.html)
+[^4]: [Enderrock - Estimada Maria Laffitte (en catalán)](https://www.enderrock.cat/sonsdelamediterrania/noticia/8621)
+[^5]: [El argonauta - Ávila Mística](https://www.elargonauta.com/libros/avila-mistica/978-84-931286-4-7/)

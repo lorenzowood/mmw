@@ -7,27 +7,26 @@ sources: ["https://ca.wikipedia.org/wiki/Cristina_Piris_López-Doriga", "https:/
 other_wikipedias: ["ast", "ca", "es", "pt"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Cristina Piris López-Doriga (20 December 1949 – 26 December 2003) was a Spanish politician and trade unionist, active in Valencia. She took part in founding the first Comissions Obreres (Workers' Commissions) in the Valencian textile sector and was a member of the Moviment Comunista del País Valencià (MCPV). She later taught Valencian. In 2007 the Corts Valencianes posthumously awarded her the Premi 8 de Març.
+**Cristina Piris López-Doriga** (20 December 1949 – 26 December 2003) was a Valencian politician and trade unionist. She was born in [Santander](https://en.wikipedia.org/wiki/Santander,_Spain) and died in [Valencia](https://en.wikipedia.org/wiki/Valencia).[^1]
 
-## Life and career
+## Career
 
-Piris was born in Santander. In the early 1970s she moved to Valencia, where she worked in the textile industry. She graduated in Philosophy and Letters (*Filosofia i Lletres*) from the University of Valencia, where she was a student of Josep Vicent Marquès.
+In the early 1970s Piris moved to Valencia, where she worked in the textile industry. She graduated in Philosophy and Letters from the University of Valencia, where she was a student of Josep Vicent Marquès. She took part in the founding of the first [Workers' Commissions](https://en.wikipedia.org/wiki/Workers%27_Commissions) (Comissions Obreres) in the Valencian textile sector.
 
-## Political and trade-union activity
+She was a member of the [Communist Movement of the Valencian Country](https://en.wikipedia.org/wiki/Communist_Movement_of_the_Valencian_Country) (MCPV). She later took part in the collaboration between the [Communist Movement](https://en.wikipedia.org/wiki/Communist_Movement) and the [LCR](https://en.wikipedia.org/wiki/Revolutionary_Communist_League_%28Spain%29), from which Revolta emerged. This found expression in the Ca Revolta civic centre in Velluters.
 
-Piris took part in the founding of the first Comissions Obreres in the Valencian textile sector. She belonged to the Moviment Comunista del País Valencià (MCPV). She later took part in the collaboration between the Moviment Comunista and the LCR, from which Revolta emerged. Revolta took concrete form in the Centre Cívic Ca Revolta in Velluters.
+She also worked as a teacher of [Valencian](https://en.wikipedia.org/wiki/Valencian_language) at the La Marxadella vocational training institute in [Torrent](https://en.wikipedia.org/wiki/Torrent,_Valencia).[^1]
 
-## Teaching
+## Recognition
 
-Piris also worked as a teacher of Valencian at the Institut de Formació Professional La Marxadella in Torrent.
-
-## Death and recognition
-
-Piris died in Valencia on 26 December 2003. In 2007 the Corts Valencianes awarded her the Premi 8 de Març posthumously.
+In 2007 the [Valencian Corts](https://en.wikipedia.org/wiki/Valencian_Corts) posthumously awarded her the 8 March Prize (Premi 8 de Març).[^2][^1]
 
 ## Sources
 
 - Catalan Wikipedia, "Cristina Piris López-Doriga": https://ca.wikipedia.org/wiki/Cristina_Piris_López-Doriga
-- Wikidata, Q11916121
-- marxists.org (the Catalan article states that its text is taken from this source under a GFDL licence)
+- Wikidata: Q11916121
+
+[^1]: Navarro i Borràs, Pilar. «[Cristina Piris López-Dóriga](https://memoriavalencianista.cat/biografies/piris-lopez-doriga-cristina)». Memòria Valencianista. \[Consulta: 2 novembre 2023\].
+[^2]: «[Cristina Piris López-Doriga](https://dbd.vives.org/fitxa_biografies.php?id=850)». *Diccionari Biogràfic de Dones*. Barcelona: [Associació Institut Joan Lluís Vives](https://en.wikipedia.org/wiki/Xarxa_Vives_d'Universitats) Web ([CC-BY-SA](https://en.wikipedia.org/wiki/Creative_Commons) via OTRS).

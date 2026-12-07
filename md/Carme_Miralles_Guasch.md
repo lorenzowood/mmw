@@ -7,34 +7,37 @@ sources: ["https://ca.wikipedia.org/wiki/Maria_del_Carme_Miralles_i_Guasch", "ht
 other_wikipedias: ["arz", "ca", "cy", "es"]
 enwiki_deletions: 0
 grokipedia: false
+links_removed: 0
 ---
-Carme Miralles-Guasch (born 14 May 1961 in Reus) is a Spanish geographer, academic and politician. She is Professor of Urban Geography at the Autonomous University of Barcelona (UAB) and a specialist in mobility and territorial planning. She served as a councillor for the PSC-PSOE in Reus and as a deputy for the province of Tarragona after the 2000 Spanish general election.
+Carme Miralles-Guasch (born 14 May 1961 in [Reus](https://en.wikipedia.org/wiki/Reus)) is a Spanish geographer, academic and politician. She is Professor of Urban Geography at the [Universitat Autònoma de Barcelona](https://en.wikipedia.org/wiki/Autonomous_University_of_Barcelona) (UAB) and a specialist in mobility and territorial planning.[^1] She has served as a councillor for Reus and as a member of the Spanish parliament for the [province of Tarragona](https://en.wikipedia.org/wiki/Province_of_Tarragona).[^4]
 
 ## Academic career
 
-Miralles-Guasch is a full professor (*catedràtica*) of Urban Geography at the UAB. At the university she has been head of the Department of Geography, deputy director and coordinator of the master's programme at the Institute of Environmental Science and Technology (ICTA), and Vice-Rector for Campus, Sustainability and Territory.
+At the UAB, Miralles-Guasch has been head of the Department of Geography, deputy director and coordinator of the ICTA master's programme, and Vice-Rector for Campus, Sustainability and Territory. During her term as vice-rector she created the Espai SiS (Healthy and Sustainable Campus), a traffic-free area for the use and enjoyment of students.[^2]
 
-As vice-rector she created the Espai SiS (Healthy and Sustainable Campus), a traffic-free area of the campus intended for students to use and enjoy.
+She leads the Mobility, Transport and Territory Study Group (Grup d'Estudis de Mobilitat, Transports i Territori), through which she has directed and managed a number of competitive national and international projects. She also collaborates with the schools of architecture of the Pontifical Catholic University of Chile and the University of Guadalajara in Mexico. She has carried out studies of the road and rail networks for the Institut d'Estudis Regionals i Metropolitans de Barcelona.
 
-She leads the Mobility, Transport and Territory Studies Group (*Grup d'Estudis de Mobilitat, Transports i Territori*), within which she has directed and managed a number of competitive national and international projects. She also collaborates with the schools of architecture of the Pontifical Catholic University of Chile and the University of Guadalajara in Mexico.
-
-## Research and writing
-
-Miralles-Guasch is a full member (*sòcia numerària*) of the Catalan Society of Geography. In 1991 she presented a paper, "La política de transport i de transformació urbana: una reflexió entorn el cas de París" ("Transport policy and urban transformation: a reflection on the case of Paris"), at the First Catalan Congress of Geography; it was published in the congress proceedings. She has also carried out studies of the road and rail networks for the Institute of Regional and Metropolitan Studies of Barcelona.
-
-Her published books include:
-
-- *Transport i ciutat: reflexió sobre la Barcelona contemporània* (1997)
-- *Ciudad y transporte. El binomio imperfecto* (Ariel, 2002), which received the Joan Sardà Prize of the *Revista Econòmica de Catalunya*
+She is a full member of the Societat Catalana de Geografia. In 1991 she presented a paper at the First Catalan Congress of Geography, "La política de transport i de transformació urbana: una reflexió entorn el cas de París" (transport policy and urban transformation: a reflection on the case of Paris), which was published in the proceedings of the congress.[^3]
 
 ## Political career
 
-Miralles-Guasch has been a councillor (*regidora*) for the PSC-PSOE in Reus. She was a deputy for the province of Tarragona following the 2000 Spanish general election, at a time when Pasqual Maragall was President of the Generalitat of Catalonia.
+Miralles-Guasch has been a councillor for Reus for the [PSC-PSOE](https://en.wikipedia.org/wiki/Socialists%27_Party_of_Catalonia). She was a deputy for the province of Tarragona after the [2000 Spanish general election](https://en.wikipedia.org/wiki/2000_Spanish_general_election),[^4] at a time when Pasqual Maragall was president of the Generalitat de Catalunya.
+
+## Works
+
+- *Transport i ciutat: reflexió sobre la Barcelona contemporània* (1997)
+- *Ciudad y transporte. El binomio imperfecto* (Ariel, 2002), which won the Premi Joan Sardà of the *Revista Econòmica de Catalunya*
 
 ## Sources
 
 - Catalan Wikipedia, "Maria del Carme Miralles i Guasch": https://ca.wikipedia.org/wiki/Maria_del_Carme_Miralles_i_Guasch
 - Wikidata: Q17195279
-- *Actes* of the First Catalan Congress of Geography (1991), as named in the source
-- Ariel (2002), *Ciudad y transporte. El binomio imperfecto*
-- Article by Carme Miralles Guasch in *El País* (listed as an external link in the source)
+- Proceedings (*Actes*) of the First Catalan Congress of Geography (the 1991 paper above)
+- Institut d'Estudis Regionals i Metropolitans de Barcelona (studies on the road and rail networks)
+- *Ciudad y transporte. El binomio imperfecto* (Ariel, 2002)
+- *Transport i ciutat: reflexió sobre la Barcelona contemporània* (1997)
+
+[^1]: [Entrevista](http://revistaplaneo.uc.cl/2013/10/01/entrevista-a-carme-miralles-guasch-la-movilidad-y-los-derechos-urbanos/) [Arxivat](https://web.archive.org/web/20160303233959/http://revistaplaneo.uc.cl/2013/10/01/entrevista-a-carme-miralles-guasch-la-movilidad-y-los-derechos-urbanos/) 2016-03-03 a [Wayback Machine](https://en.wikipedia.org/wiki/Wayback_Machine). a la revista *Planeo*
+[^4]: [Fitxa del Congrés dels Diputats](http://www.congreso.es/portal/page/portal/Congreso/Congreso/Diputados/BusqForm?_piref73_1333155_73_1333154_1333154.next_page=/wc/fichaDiputado?idDiputado=244&idLegislatura=7)
+[^2]: «[Espai SiS - UAB Medi ambient - UAB Barcelona](https://www.uab.cat/web/natura-i-biodiversitat/espai-sis-1345857545725.html)». \[Consulta: 1r novembre 2024\].
+[^3]: «[Pàgina de la Societat Catalana de Geografia](https://web.archive.org/web/20160303210251/http://scg.iec.cat/Scg7/Scg71M/S71M0633.htm)». Arxivat de l'[original](http://scg.iec.cat/Scg7/Scg71M/S71M0633.htm) el 2016-03-03. \[Consulta: 25 juliol 2015\].

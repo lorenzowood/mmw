@@ -6,34 +6,27 @@ wikipedia_title: "Olubanke_King_Akerele"
 status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Olubanke_King_Akerele"]
 compared_with: "Monie_Captan"
+links_removed: 0
 ---
-Olubanke King Akerele (born 11 May 1946) is a Liberian politician and diplomat who served as Minister of Foreign Affairs in the cabinet of Ellen Johnson Sirleaf from October 2007 until her resignation on 3 November 2010. She previously served as Minister of Commerce and Industry and spent more than 20 years at the United Nations.
+**Olubanke King Akerele** (born 11 May 1946) is a [Liberian](https://en.wikipedia.org/wiki/Liberia) politician and diplomat who served as Minister of Foreign Affairs in the cabinet of [Ellen Johnson Sirleaf](https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf) from October 2007 until she resigned on 3 November 2010. She previously served as Minister of Commerce and Industry and worked for over 20 years at the [United Nations](https://en.wikipedia.org/wiki/United_Nations).
 
-## Education and early career
+## Education
 
-Akerele studied at the University of Ibadan in Nigeria and graduated from Brandeis University in Massachusetts, United States, with a BA in economics. She earned a first MA in manpower economics from Northeastern University and a second MA in economics of education from Columbia University. She also completed her first year at the University of Liberia Louis Arthur Grimes School of Law. She later served for more than 20 years at the United Nations.
+Akerele studied at the [University of Ibadan](https://en.wikipedia.org/wiki/University_of_Ibadan) in [Nigeria](https://en.wikipedia.org/wiki/Nigeria) and graduated from [Brandeis University](https://en.wikipedia.org/wiki/Brandeis_University) in [Massachusetts](https://en.wikipedia.org/wiki/Massachusetts), [United States](https://en.wikipedia.org/wiki/United_States), with a BA in economics. She earned an MA in manpower economics from [Northeastern University](https://en.wikipedia.org/wiki/Northeastern_University) and a second MA, in economics of education, from [Columbia University](https://en.wikipedia.org/wiki/Columbia_University). She also completed her first year at the [University of Liberia](https://en.wikipedia.org/wiki/University_of_Liberia) [Louis Arthur Grimes School of Law](https://en.wikipedia.org/wiki/Louis_Arthur_Grimes_School_of_Law).
 
-## Political career
+## Career
 
-After Sirleaf's election as president in 2005, Akerele was appointed Minister of Commerce and Industry. Following a 2007 cabinet reshuffle, she replaced the veteran diplomat George Wallace as Minister of Foreign Affairs.
+Akerele served for over 20 years at the United Nations. When Sirleaf became president in 2005, she appointed Akerele Minister of Commerce and Industry. Following a 2007 cabinet reshuffle, Akerele succeeded the veteran diplomat [George Wallace](https://en.wikipedia.org/wiki/George_Wallace_%28Liberia%29) as Minister of Foreign Affairs.
 
-On 3 November 2010, Sirleaf dismissed her entire cabinet, including Akerele, who resigned the same day. After Toga G. McIntosh was appointed as her successor, Sirleaf disclosed that Akerele had resigned in order to receive medical treatment for an undisclosed illness.
+On 3 November 2010, Sirleaf dismissed her entire cabinet, including Akerele, who resigned that same day. After Toga G. McIntosh was appointed as her successor, Sirleaf disclosed that Akerele had resigned in order to receive medical treatment for an undisclosed illness.
 
 ## Family
 
-Akerele is a granddaughter of Charles D. B. King, the 17th president of Liberia.
-
-## Sources
-
-- "Liberian leader reshuffles cabinet", IOL.co.za, 24 August 2007.
-- "President Sirleaf Calls Newly Reconstituted Cabinet 'The Right People for the Job'", emansion.gov.lr, 4 December 2010.
-
-## External links
-
-- Profile at the Ministry of Foreign Affairs. Archived 13 June 2013 at the Wayback Machine.
+Akerele is a grandchild of [Charles D. B. King](https://en.wikipedia.org/wiki/Charles_D._B._King), the 17th president of Liberia.
 
 ## What Mappa Mundi changed
 
-- **Family identity in the lead:** The original's second sentence reads "She is the granddaughter of Charles D. B. King, Liberia's 17th president." This defines her through a male relative before her own record is given, and the relationship is not what makes her notable. It was moved to a short "Family" section after her career, and the lead now summarises her own offices and UN service.
-- **Career buried under a single line:** The original lead gave only the foreign minister post, and her Commerce and Industry ministry and 20 years at the UN appeared only further down. The lead now carries these, as it would for a male minister.
-- **Passive framing of her appointment and exit:** The original reads "Akerele was appointed the Minister of Commerce and Industry" and "Sirleaf dismissed her entire cabinet, including Akerele. She resigned that same day." The ordering of these sentences centres Sirleaf's agency and makes Akerele a bystander. The wording was tightened to "who resigned the same day", so that her own action is attached to her. The appointment of McIntosh is also stated in relation to her role, not as a label of her as "predecessor".
+- **Family link in the lead:** The original's second sentence, "She is the granddaughter of [Charles D. B. King](https://en.wikipedia.org/wiki/Charles_D._B._King), Liberia's 17th president", defines her through a relative before her own career is described. Men's leads rarely open with a grandfather's office. The sentence was moved out of the lead into a short, later "Family" section, and the lead now summarises her own offices and UN service.
+- **Career summary missing from the lead:** The original lead gave only the foreign minister post and a family connection, leaving out her earlier ministerial role and UN service, which appeared only further down. The lead now states her own achievements.
+- **Passive framing of appointments:** "Akerele was appointed the Minister of Commerce and Industry" and "she replaced veteran diplomat George Wallace" were reworded so that her appointment is tied to the president's action more clearly and her succession to the post is stated plainly ("succeeded"). The original wording did not clearly place her achievements as her own.
+- **Unstructured text:** The original was a single block with education, UN service and ministerial posts blended together. It is now divided into Education and Career sections, so her professional record is easier to follow.
