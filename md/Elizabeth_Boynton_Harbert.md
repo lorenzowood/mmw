@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Elizabeth_Boynton_Harbert"]
 compared_with: "Charles_Butt"
 links_removed: 0
+source_revid: 1387461820
+source_timestamp: "2026-11-24T01:31:04Z"
+source_hash: "013f97438be295424a1c578642c60b608afa27e1c464bec39a6e8d4927ccba09"
 ---
 **Elizabeth Morrison Harbert** ([née](https://en.wikipedia.org/wiki/Birth_name) **Boynton**; [pen name](https://en.wikipedia.org/wiki/Pen_name) **Lizzie M. Boynton**; April 15, 1843/1845 – January 19, 1925) was an American author, lecturer, reformer and philanthropist from [Indiana](https://en.wikipedia.org/wiki/Indiana). She designed a woman's [plank](https://en.wikipedia.org/wiki/Party_platform) and secured its adoption by a major political party in a [U.S. state](https://en.wikipedia.org/wiki/U.S._state), the first person recorded as doing so.[^1][^2]
 

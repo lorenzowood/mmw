@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Mathapelo_Siwisa"]
 compared_with: "A._A._Karuppasamy"
 links_removed: 0
+source_revid: 1350070620
+source_timestamp: "2026-04-20T03:14:52Z"
+source_hash: "8b46dd35a5a1a7b6cb447ab54fd2f1676e1c45d5376f890df5990a2b22a27991"
 ---
 **Annacleta Mathapelo Siwisa** is a South African politician who has served as a [Member of the National Assembly of South Africa](https://en.wikipedia.org/wiki/Member_of_the_National_Assembly_of_South_Africa) for the [Economic Freedom Fighters](https://en.wikipedia.org/wiki/Economic_Freedom_Fighters). She was elected to parliament in [2019](https://en.wikipedia.org/wiki/2019_South_African_general_election).[^1][^2]
 

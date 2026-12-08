@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Madhu_Azad"]
 compared_with: "A._Anwhar_Raajhaa"
 links_removed: 0
+source_revid: 1360615150
+source_timestamp: "2026-06-22T16:09:28Z"
+source_hash: "72fe5c052935cac075e7a796ce26261147424393eef4c34483807125908f4487"
 ---
 **Madhu Azad** is an Indian politician from [Haryana](https://en.wikipedia.org/wiki/Haryana) representing the [Bharatiya Janata Party](https://en.wikipedia.org/wiki/Bharatiya_Janata_Party). She was elected mayor of [Gurgaon](https://en.wikipedia.org/wiki/Gurgaon) in the 2017 [Gurgaon Municipal Corporation](https://en.wikipedia.org/wiki/Gurgaon_Municipal_Corporation) election and was the first woman to hold the post in Gurugram.[^1][^2][^3][^4][^5] Her term ended in 2022, after the election was delayed because the delimitation exercise had not been completed.[^6]
 

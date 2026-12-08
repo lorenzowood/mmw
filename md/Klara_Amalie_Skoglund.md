@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Klara_Amalie_Skoglund"]
 compared_with: "Aage_Schavland"
 links_removed: 0
+source_revid: 1259235738
+source_timestamp: "2024-11-24T02:56:47Z"
+source_hash: "bbae5e52a0430bdf82da4b2489a0e302fc2d803d2f8b2dbf1506ac038cb712aa"
 ---
 **Klara Amalie Skoglund** (22 September 1891 – 8 May 1978) was a Norwegian politician for the [Labour Party](https://en.wikipedia.org/wiki/Norwegian_Labour_Party). She was elected to the [Norwegian Parliament](https://en.wikipedia.org/wiki/Stortinget) from [Østfold](https://en.wikipedia.org/wiki/%C3%98stfold) in 1945 and was re-elected on two occasions.
 

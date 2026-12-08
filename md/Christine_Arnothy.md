@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Christine_Arnothy"]
 compared_with: "André_Stil"
 links_removed: 0
+source_revid: 1374292441
+source_timestamp: "2026-09-11T02:28:55Z"
+source_hash: "81613a9c5729f1c412b400dedbea07b6e515b11f2578b37bd1f0c39c5b2ee2eb"
 ---
 **Christine Arnothy** (born **Irène Kovach de Szendrö**; 20 November 1930 – 6 October 2015) was a Hungarian-born French writer. She was born in [Budapest](https://en.wikipedia.org/wiki/Budapest). Her first book, *J'ai quinze ans et je ne veux pas mourir* (*I Am Fifteen and I Do Not Want to Die*),[^1] was submitted for a literary competition and won the Grand Prix Verité in 1954. She went on to write novels and, under the pseudonym *William Dickinson*, several detective stories.[^12]
 

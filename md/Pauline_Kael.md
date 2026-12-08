@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Pauline_Kael"]
 compared_with: "Jacob_Riis"
 links_removed: 0
+source_revid: 1389537385
+source_timestamp: "2026-12-04T07:37:16Z"
+source_hash: "362c5a26495d87dac646fed573ca3adc16d13207475415b2a43abf196d23a5f7"
 ---
 **Pauline Kael** (/keɪl/ *KAYL*; June 19, 1919 – September 3, 2001) was an American [film critic](https://en.wikipedia.org/wiki/Film_criticism) who wrote for *[The New Yorker](https://en.wikipedia.org/wiki/The_New_Yorker)* from 1968 to 1991. Known for her "witty, biting, highly opinionated and sharply focused" reviews,[^2] Kael often defied the consensus of her contemporaries.
 

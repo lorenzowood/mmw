@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Judith_Adem_Owigar"]
 compared_with: "Naiboi"
 links_removed: 0
+source_revid: 1389353233
+source_timestamp: "2026-12-03T06:00:28Z"
+source_hash: "205fe713b2cd6608961ae194706cfd1881172435bc2430a846bb920ffab74c80"
 ---
 **Judith Adem Owigar** (born 1985) is a Kenyan technology entrepreneur and activist, known for promoting [gender diversity](https://en.wikipedia.org/wiki/Gender_diversity) in the African technology sector. She is co-founder and president of AkiraChix, an organisation that aims to empower women through technology, and founder of JuaKali Workforce, a platform that connects young people to short-term jobs in Kenya's informal sector.[^1][^2][^3][^4][^5][^6] She also works as a consultant for UN-Habitat.
 

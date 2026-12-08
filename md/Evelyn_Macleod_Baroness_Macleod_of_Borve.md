@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Evelyn_Macleod,_Baroness_Macleod_of_Borve"]
 compared_with: "Adam_Patel,_Baron_Patel_of_Blackburn"
 links_removed: 0
+source_revid: 1389440439
+source_timestamp: "2026-12-03T19:01:20Z"
+source_hash: "0da38e856606749985c0ce946cc7b855271bcf4f16acb45ecc00841d5d9c8d27"
 ---
 **Evelyn Hester Macleod, Baroness Macleod of Borve** [DL](https://en.wikipedia.org/wiki/Deputy_Lieutenant) (née Blois; 19 February 1915 – 17 November 1999) was a British [public servant](https://en.wikipedia.org/wiki/Public_servant). She was a [magistrate](https://en.wikipedia.org/wiki/Magistrate), a founder chair and later president of the National Association of Leagues of Hospital Friends (renamed Attend in 2006), a co-founder of Crisis at Christmas in 1967, and a life peer who sat in the [House of Lords](https://en.wikipedia.org/wiki/House_of_Lords) from 1971.[^4][^5]
 

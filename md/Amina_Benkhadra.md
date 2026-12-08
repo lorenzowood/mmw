@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Amina_Benkhadra"]
 compared_with: "Abdelhadi_Boutaleb"
 links_removed: 0
+source_revid: 1373154306
+source_timestamp: "2026-09-04T08:54:15Z"
+source_hash: "8edc7b1325cc513bde408e44f61224a859b61ed2be6f97bd6dc0f67d0d52c1dd"
 ---
 **Amina Benkhadra** (born 28 November 1954 in [Salé](https://en.wikipedia.org/wiki/Sal%C3%A9), [Morocco](https://en.wikipedia.org/wiki/Morocco)) is a Moroccan politician and executive. She is Director General of the National Office of Hydrocarbons and Mines (ONHYM).[^4] A member of the [National Rally of Independents](https://en.wikipedia.org/wiki/National_Rally_of_Independents), she served as [Minister of Energy and Mines](https://en.wikipedia.org/wiki/Ministry_of_Energy_Transition_and_Sustainable_Development) from 2007 to 2012 in the government of [Abbas El Fassi](https://en.wikipedia.org/wiki/Abbas_El_Fassi).[^1][^2][^3]
 

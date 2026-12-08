@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Miriyala_Sirisha_Devi"]
 compared_with: "Abdul_Ahad_Vakil"
 links_removed: 0
+source_revid: 1361833901
+source_timestamp: "2026-06-30T10:42:26Z"
+source_hash: "61852325353349e4edb56cbf827574983070c0a7a3f45ece661092fb05972318"
 ---
 **Miriyala Sirisha Devi** (born 1994) is an Indian politician from [Andhra Pradesh](https://en.wikipedia.org/wiki/Andhra_Pradesh) and a member of the Legislative Assembly (MLA) for the [Rampachodavaram Assembly constituency](https://en.wikipedia.org/wiki/Rampachodavaram_Assembly_constituency), which is reserved for the Scheduled Tribe community, in the [Alluri Sitharama Raju district](https://en.wikipedia.org/wiki/Alluri_Sitharama_Raju_district). A member of the [Telugu Desam Party](https://en.wikipedia.org/wiki/Telugu_Desam_Party), she won the seat at the [2024 Andhra Pradesh Legislative Assembly election](https://en.wikipedia.org/wiki/2024_Andhra_Pradesh_Legislative_Assembly_election), her first election victory.[^1]
 

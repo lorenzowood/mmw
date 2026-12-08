@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Rashmi_Arya"]
 compared_with: "Abu_Nasar_Khan_Choudhury"
 links_removed: 0
+source_revid: 1350679266
+source_timestamp: "2026-04-23T09:25:51Z"
+source_hash: "f860f253958e58ca902133eb34b3de4ae08b6c0aec40a09ad808bc3017879720"
 ---
 **Rashmi Jayprakash Arya** is an Indian politician from [Uttar Pradesh](https://en.wikipedia.org/wiki/Uttar_Pradesh). She was elected a [Member of Legislative Assembly](https://en.wikipedia.org/wiki/Uttar_Pradesh_Legislative_Assembly) for the [Mauranipur](https://en.wikipedia.org/wiki/Mauranipur_%28Assembly_constituency%29) Assembly Constituency in [2022](https://en.wikipedia.org/wiki/2022_Uttar_Pradesh_Legislative_Assembly_election).
 

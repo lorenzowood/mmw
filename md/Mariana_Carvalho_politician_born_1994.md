@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Mariana_Carvalho_(politician,_born_1994)"]
 compared_with: "Ademar_Frederico_Duwe"
 links_removed: 0
+source_revid: 1385355362
+source_timestamp: "2026-11-12T23:25:48Z"
+source_hash: "469c3979dec598564929553fc3c1f51f8f2f6c1fd36b80453a58cb0de052fa0f"
 ---
 **Tacilla Mariana Carvalho Silva** (born 2 July 1994) is a Brazilian politician. From 2023 to 2024, she was a member of the [Chamber of Deputies](https://en.wikipedia.org/wiki/Chamber_of_Deputies_%28Brazil%29).[^1] In the [2020 municipal elections](https://en.wikipedia.org/wiki/2020_Brazilian_municipal_elections), she was a candidate for mayor of [Imperatriz](https://en.wikipedia.org/wiki/Imperatriz).[^2]
 

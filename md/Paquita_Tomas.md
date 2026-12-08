@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Paquita_Tomàs"]
 compared_with: "Aitor_Albizua"
 links_removed: 0
+source_revid: 1297461633
+source_timestamp: "2025-06-26T09:34:50Z"
+source_hash: "0f70c1436c5ed64cb72bf232d5f74390c19f7da329430c69c5c7580b7d10c490"
 ---
 Francisca Tomàs Suau (1943 – 7 May 2025), known as Paquita Tomàs, was a Spanish chef, television presenter and author of culinary books. She became known for hosting the television programme *Sa bona cuina de Paquita Tomàs* on the regional channel [IB3](https://en.wikipedia.org/wiki/IB3_%28TV_channel%29). Her book *La cuina de sempre amb Paquita Tomàs* was published in four languages.
 

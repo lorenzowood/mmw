@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Sihem_Bensedrine"]
 compared_with: "Jacob_Chemla"
 links_removed: 0
+source_revid: 1386904015
+source_timestamp: "2026-11-21T08:57:45Z"
+source_hash: "fa7f5851cf834458eaf8321fb609e92652b67975ec0fa0cfadd455bc2e7d71dd"
 ---
 **Sihem Bensedrine** ([Arabic](https://en.wikipedia.org/wiki/Arabic_language): سهام بن سدرين; born 28 October 1950) is a [Tunisian](https://en.wikipedia.org/wiki/Tunisia) journalist and [human rights](https://en.wikipedia.org/wiki/Human_rights) activist. She founded the Conseil National pour les Libertés en Tunisie (CNLT) and the online journal Kalima, and has headed the [Truth and Dignity Commission](https://en.wikipedia.org/wiki/Truth_and_Dignity_Commission_%28Tunisia%29) since 2014. In 2005, she was honoured with the [Oxfam Novib/PEN Award](https://en.wikipedia.org/wiki/Oxfam_Novib%2FPEN_Award).[^1]
 

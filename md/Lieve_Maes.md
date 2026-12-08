@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Lieve_Maes"]
 compared_with: "Adolphe_Allard"
 links_removed: 0
+source_revid: 1362002690
+source_timestamp: "2026-07-01T10:19:16Z"
+source_hash: "364f574f0473e30acc4081570516d11f6e53df9c94cec945b1db3f09e5c78573"
 ---
 **Lieve Maes** (born 12 May 1960 in [Brussels](https://en.wikipedia.org/wiki/City_of_Brussels)) is a [Belgian](https://en.wikipedia.org/wiki/Belgium) politician and member of the [N-VA](https://en.wikipedia.org/wiki/New_Flemish_Alliance). She has sat in the [Belgian Senate](https://en.wikipedia.org/wiki/Belgian_Senate) since 2010.[^1]
 

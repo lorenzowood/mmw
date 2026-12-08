@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Rita_Cosby"]
 compared_with: "A._B._Spellman"
 links_removed: 0
+source_revid: 1387331526
+source_timestamp: "2026-11-23T13:02:28Z"
+source_hash: "01ed10a7ce1823f73b870e65f75f53c4766145de612572f749d8acf1104bd184"
 ---
 **Rita Cosby** (born 18 November 1964) is an American television [news anchor](https://en.wikipedia.org/wiki/News_anchor) and bestselling author who has worked for Fox, MSNBC and Newsmax. She hosts the two-hour news programme *Saturday Report* on [Newsmax](https://en.wikipedia.org/wiki/Newsmax) and is a special correspondent for the [CBS](https://en.wikipedia.org/wiki/CBS) syndicated programme *[Inside Edition](https://en.wikipedia.org/wiki/Inside_Edition)*, specialising in interviews with newsmakers and political figures. She has received the Jack Anderson Award for investigative excellence, the Matrix Award, the [Ellis Island Medal of Honor](https://en.wikipedia.org/wiki/Ellis_Island_Medal_of_Honor) and the Lech Walesa Freedom Award.[^1] 11 October 2010 was declared "Rita Cosby Day" in the State of [New York](https://en.wikipedia.org/wiki/New_York_%28state%29) for her "extraordinary journalism and exemplary service on behalf of her community".[^2]
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Beth_Kerttula"]
 compared_with: "Aaron_B._Rollins"
 links_removed: 0
+source_revid: 1389533381
+source_timestamp: "2026-12-04T06:57:08Z"
+source_hash: "d942d979e55b4c42b7efa3a57ff0e2c70e0a34d472ba4194a5e5735eda1448a5"
 ---
 **Elizabeth J. Kerttula** (born January 8, 1956) is an American [Democratic](https://en.wikipedia.org/wiki/Democratic_Party_%28United_States%29) politician who represented the 3rd District in the [Alaska House of Representatives](https://en.wikipedia.org/wiki/Alaska_House_of_Representatives) from 1998 until her resignation at the start of the 2014 legislative session. She was House Minority Leader from 2006 until she resigned, when Chris Tuck succeeded her. She resigned to accept a fellowship at the Center for Ocean Solutions at [Stanford University](https://en.wikipedia.org/wiki/Stanford_University), her alma mater, and on June 5, 2014, was appointed Director of the National Oceans Council under President [Barack Obama](https://en.wikipedia.org/wiki/Barack_Obama).
 

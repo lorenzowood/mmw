@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Clemencia_Coetzee"]
 compared_with: "Gerhard_Tötemeyer"
 links_removed: 0
+source_revid: 1346378395
+source_timestamp: "2026-03-31T14:15:39Z"
+source_hash: "23bd215a171190b4627cda92fa50e7dfa91ab6f1e8dd0c107d601494ceefc04e"
 ---
 Clemencia Emma Coetzee is a Namibian politician from [SWAPO](https://en.wikipedia.org/wiki/SWAPO). She has been a member of the [Parliament of Namibia](https://en.wikipedia.org/wiki/Parliament_of_Namibia) since 2025,[^1] having been elected in the [2024 Namibian general election](https://en.wikipedia.org/wiki/2024_Namibian_general_election).[^2] She advocates for affordable housing.[^3]
 

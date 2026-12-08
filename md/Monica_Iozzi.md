@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Monica_Iozzi"]
 compared_with: "Carlos_Drummond_de_Andrade"
 links_removed: 0
+source_revid: 1306660794
+source_timestamp: "2025-08-19T00:51:19Z"
+source_hash: "b165ded18b0e42ef888f3c4f03b4a2dd7235a6f4828759026d530fc7062c3ed4"
 ---
 **Monica Iozzi de Castro**[^1] (born 2 November 1981, [Ribeirão Preto](https://en.wikipedia.org/wiki/Ribeir%C3%A3o_Preto)) is a Brazilian [actress](https://en.wikipedia.org/wiki/Actress) and [reporter](https://en.wikipedia.org/wiki/Reporter). She gained prominence as a [reporter](https://en.wikipedia.org/wiki/Reporter) for the [Band](https://en.wikipedia.org/wiki/Rede_Bandeirantes) programme [CQC](https://en.wikipedia.org/wiki/Custe_o_Que_Custar).
 

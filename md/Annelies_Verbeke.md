@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Annelies_Verbeke"]
 compared_with: "Élie_Reclus"
 links_removed: 0
+source_revid: 1372821913
+source_timestamp: "2026-09-02T12:57:11Z"
+source_hash: "294f31df0867015a46a743d4646e86260044e7b5ba6bc1b855e470094569d796"
 ---
 **Annelies Verbeke** (born 6 February 1976) is a [Belgian author](https://en.wikipedia.org/wiki/Belgian_literature) who writes in [Dutch](https://en.wikipedia.org/wiki/Flemish_literature).[^1][^2] She made her name with the [novel](https://en.wikipedia.org/wiki/Novel) *Slaap!* (Sleep!), which has been translated into several languages.
 

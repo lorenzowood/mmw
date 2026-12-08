@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Gabriela_Canavilhas"]
 compared_with: "Afonso_Dias"
 links_removed: 0
+source_revid: 1373169762
+source_timestamp: "2026-09-04T11:20:00Z"
+source_hash: "1167f0e789538357ff121c675a3d08fffe041e14d389c2da0b201d79d37974f6"
 ---
 **Gabriela Canavilhas** (born 1961) is a Portuguese classical pianist, music teacher and former politician. She was Minister of Culture from 2009 to 2011 and a deputy in the [Assembly of the Republic](https://en.wikipedia.org/wiki/Assembly_of_the_Republic_%28Portugal%29) from 2011 until 2018.
 

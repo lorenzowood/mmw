@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Marguerite_Poullain"]
 compared_with: "Aamir_J._Sheikh"
 links_removed: 0
+source_revid: 1385627048
+source_timestamp: "2026-11-14T09:03:19Z"
+source_hash: "20d5405a5b24fc27efa9ffc9367c7a4a88dc974efc7d60cecb8518811f23159b"
 ---
 **Marguerite Poullain** (1537–1613) was a French merchant, described as the richest merchant in [Nantes](https://en.wikipedia.org/wiki/Nantes) in the 16th century. She was the only woman to be a member of the powerful Nantes merchant association *Contractation*, and was at one point its only female leader.[^1]
 

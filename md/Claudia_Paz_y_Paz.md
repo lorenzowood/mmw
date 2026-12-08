@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Claudia_Paz_y_Paz"]
 compared_with: null
 links_removed: 0
+source_revid: 1379380129
+source_timestamp: "2026-10-09T16:59:16Z"
+source_hash: "ba345e420b54528dfbc36c07a9a093cdaa0f329fc00ba46cf52884786d0d90af"
 ---
 **Claudia Paz y Paz Bailey** (born 1966) is a Guatemalan lawyer who served as [attorney general of Guatemala](https://en.wikipedia.org/wiki/Attorney_General_of_Guatemala) from 2010 to 2014, the first woman to hold the office. A former judge and litigator, she made unprecedented strides in the prosecution of [organized crime](https://en.wikipedia.org/wiki/Organized_crime), corruption and human rights violations.[^1]
 

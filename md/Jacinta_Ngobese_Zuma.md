@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Jacinta_Ngobese-Zuma"]
 compared_with: "Don_Mattera"
 links_removed: 0
+source_revid: 1388378831
+source_timestamp: "2026-11-27T23:05:42Z"
+source_hash: "c60877ca335f192dc18f4d7365843c565d7835f7775e5bf95d04ad2d5fc3325d"
 ---
 **March and March** (established in March 2024)[^3] is a South African [civic organisation](https://en.wikipedia.org/wiki/Civil_society) focused on [illegal immigration](https://en.wikipedia.org/wiki/Illegal_immigration_to_South_Africa).[^4][^5][^6] The movement is associated with [Operation Dudula](https://en.wikipedia.org/wiki/Operation_Dudula) and [Patriotic Alliance](https://en.wikipedia.org/wiki/Patriotic_Alliance)'s call of deporting illegal and undocumented immigrants, using the slogan *Abahambe* (They must go) during demonstrations. In 2026, their demonstrations and protests have spread [nationwide](https://en.wikipedia.org/wiki/2026_anti-immigrant_movement_in_South_Africa) and have been linked to a number of [xenophobic](https://en.wikipedia.org/wiki/Xenophobia) and violent actions against foreigners.[^5][^7][^8]
 

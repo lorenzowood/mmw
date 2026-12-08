@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Reshmin_Chowdhury"]
 compared_with: "Afshin_Rattansi"
 links_removed: 0
+source_revid: 1389850153
+source_timestamp: "2026-12-06T01:55:37Z"
+source_hash: "c07825c11e6b0ea284cc5820006a0df3054d80393a845eefdc870603caaa1dfb"
 ---
 Chowdhury is a multilingual British [sports journalist](https://en.wikipedia.org/wiki/Sports_journalism), broadcaster and event host, born on 16 December 1977. She currently presents live [UEFA Champions League](https://en.wikipedia.org/wiki/UEFA_Champions_League) coverage for [TNT Sports](https://en.wikipedia.org/wiki/TNT_Sports_%28United_Kingdom%29). She also presents [Premier League](https://en.wikipedia.org/wiki/Premier_League) football on [Talksport](https://en.wikipedia.org/wiki/Talksport) every Saturday morning on *GameDay Exclusive*.
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Margaret_Kobia"]
 compared_with: "Aden_Duale"
 links_removed: 0
+source_revid: 1350059303
+source_timestamp: "2026-04-20T02:18:35Z"
+source_hash: "741c852bb0213ff8899a75658b39b8198571990b996229d352b996314576b383"
 ---
 Margaret Kanyiri Kobia ([née](https://en.wikipedia.org/wiki/Birth_name) Rukaria) is a Kenyan civil servant and educator. She was nominated by President [Uhuru Kenyatta](https://en.wikipedia.org/wiki/Uhuru_Kenyatta) as Cabinet Secretary for the Public Service, Youth, and Gender Affairs on 26 January 2018.[^1] From December 2012 until January 2018 she chaired the Kenya Public Service Commission, the first Kenyan woman to hold that position.[^2]
 

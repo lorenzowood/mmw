@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Leopoldine,_Princess_of_Liechtenstein"]
 compared_with: "Josef_Ospelt"
 links_removed: 0
+source_revid: 1377657484
+source_timestamp: "2026-09-30T11:22:46Z"
+source_hash: "9b57e247fc1e36c7932adfdb71a61ad694542c1c1beb3d570419e3e10604c82f"
 ---
 **Leopoldine von Sternberg** (Maria Leopoldine Walburga Eva; 11 December 1733, [Vienna](https://en.wikipedia.org/wiki/Vienna) – 1 March 1809, [Valtice](https://en.wikipedia.org/wiki/Valtice)) was an Austrian noblewoman and a member of the salon of five princesses headed by [Eleonore of Liechtenstein](https://en.wikipedia.org/wiki/Eleonore_of_Liechtenstein), who acted as political advisers to [Emperor Joseph II](https://en.wikipedia.org/wiki/Joseph_II,_Holy_Roman_Emperor). She was princess consort of [Liechtenstein](https://en.wikipedia.org/wiki/Liechtenstein) through her marriage to Prince [Franz Joseph I](https://en.wikipedia.org/wiki/Franz_Joseph_I,_Prince_of_Liechtenstein).
 

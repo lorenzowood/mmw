@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Anna_Sissak-Bardizbanian"]
 compared_with: "Adolf_Hallman"
 links_removed: 0
+source_revid: 1306250431
+source_timestamp: "2025-08-16T19:17:05Z"
+source_hash: "d46d417490e6f8d500786d6394b240c92e137226d550b3e246a23e2e8e7d2d0c"
 ---
 **Anna Sissak-Bardizbanian** ([née](https://en.wikipedia.org/wiki/Birth_name) **Hallman**; 1876–1919), also known as **Anna Hallman-Knös** and **Anna Sissak**, was a Swedish journalist and author. She was employed at *[Svenska Dagbladet](https://en.wikipedia.org/wiki/Svenska_Dagbladet)* in 1897–1899 and freelanced for *[Dagens Nyheter](https://en.wikipedia.org/wiki/Dagens_Nyheter)* from 1896 onward, becoming a well-known figure in the contemporary Swedish press. She was one of the first female reporters in Sweden and was long portrayed as such in the Swedish press. She used the signatures *Cendrillon* and *Catherine*.
 

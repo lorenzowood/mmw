@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Joanna_Bator"]
 compared_with: "Tadeusz_Boy-Żeleński"
 links_removed: 0
+source_revid: 1342364454
+source_timestamp: "2026-03-08T15:14:01Z"
+source_hash: "aacc2a8e4bf45661659fc10395bdb6a3c9d2f9c5dea2b3fb349995477e86c2e3"
 ---
 **Joanna Bator** (born 2 February 1968) is a [Polish](https://en.wikipedia.org/wiki/Polish_people) [novelist](https://en.wikipedia.org/wiki/Novelist), [journalist](https://en.wikipedia.org/wiki/Journalist), [feminist](https://en.wikipedia.org/wiki/Feminist) and academic who specializes in [cultural anthropology](https://en.wikipedia.org/wiki/Cultural_anthropology) and [gender studies](https://en.wikipedia.org/wiki/Gender_studies).[^2] She won the 2013 [Nike Award](https://en.wikipedia.org/wiki/Nike_Award), Poland's top literature prize.
 

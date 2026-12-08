@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Josefina_Valencia"]
 compared_with: "Baldomero_Sanín_Cano"
 links_removed: 0
+source_revid: 1371247060
+source_timestamp: "2026-08-25T12:17:06Z"
+source_hash: "6f1fd2846ebf21c91f07fdf3dd16bb9715d3f8fe730804d234542d2046fd3a6e"
 ---
 Josefina Valencia Muñoz (22 September 1913 – 4 October 1991) was a Colombian politician. She was the first woman appointed [Governor of Cauca](https://en.wikipedia.org/wiki/Governor_of_Cauca), the first woman to head a [Colombian department](https://en.wikipedia.org/wiki/Department_of_Colombia), and the first woman appointed to a [cabinet-level position](https://en.wikipedia.org/wiki/Council_of_Ministers_of_the_Republic_of_Colombia), as the 46th [Minister of National Education of Colombia](https://en.wikipedia.org/wiki/Minister_of_National_Education_of_Colombia).
 

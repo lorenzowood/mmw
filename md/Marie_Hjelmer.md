@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Marie_Hjelmer"]
 compared_with: "Anders_Nielsen_(politician)"
 links_removed: 0
+source_revid: 1069964835
+source_timestamp: "2022-02-05T00:13:31Z"
+source_hash: "9d4c957689e620d309000039e0b54a1f69fc3657ba9fd387cbdc0b58a9803ac7"
 ---
 **Fanny Marie Annette Hjelmer** (née Raaschou; 1869–1937) was a Danish [women's rights](https://en.wikipedia.org/wiki/Women%27s_rights) activist and politician. In 1918, she was one of the first five women elected to the [Landsting](https://en.wikipedia.org/wiki/Landsting_%28Denmark%29), where she remained for 18 years. She joined the [Danish Women's Society](https://en.wikipedia.org/wiki/Danish_Women%27s_Society) in 1922, became a board member in 1925 and served as its president from 1931 to 1936.[^1][^2]
 

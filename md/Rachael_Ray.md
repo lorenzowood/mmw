@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Rachael_Ray"]
 compared_with: "Avram_Glazer"
 links_removed: 0
+source_revid: 1388601643
+source_timestamp: "2026-11-29T00:14:45Z"
+source_hash: "2bdcdb075a05e820e5c4761af41d7631d8b79aa383b04d45f660cd8f77b6b09b"
 ---
 **Rachael Domenica Ray** (born August 25, 1968) is an American cook,[^4] television personality, businesswoman and author. She hosted the [syndicated](https://en.wikipedia.org/wiki/Television_syndication) daily talk and lifestyle programme *[Rachael Ray](https://en.wikipedia.org/wiki/Rachael_Ray_%28talk_show%29)*.[^5] Her other programmes include *[30 Minute Meals](https://en.wikipedia.org/wiki/30_Minute_Meals)*, *[Rachael Ray's Tasty Travels](https://en.wikipedia.org/wiki/Rachael_Ray%27s_Tasty_Travels)*, *[$40 a Day](https://en.wikipedia.org/wiki/%2440_a_Day)*, *Rachael Ray's Week in a Day*, and the reality formats *[Rachael vs. Guy: Celebrity Cook-Off](https://en.wikipedia.org/wiki/Rachael_vs._Guy:_Celebrity_Cook-Off)* and *[Rachael Ray's Kids Cook-Off](https://en.wikipedia.org/wiki/Rachael_Ray%27s_Kids_Cook-Off)*. Ray has written several cookbooks based on the *30 Minute Meals* concept and launched a magazine, *[Every Day with Rachael Ray](https://en.wikipedia.org/wiki/Every_Day_with_Rachael_Ray)*, in 2006. Her television shows have won three [Daytime Emmy Awards](https://en.wikipedia.org/wiki/Daytime_Emmy_Awards).
 

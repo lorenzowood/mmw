@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Jo_Ann_Zimmerman"]
 compared_with: "Aaron_Henry_(politician)"
 links_removed: 0
+source_revid: 1365612137
+source_timestamp: "2026-07-23T12:38:45Z"
+source_hash: "318818580dd02f50bd49edf6c730f2d5335cc83213c88a66b4e1ce2f0d847c41"
 ---
 **Jo Ann McIntosh Zimmerman** (24 December 1936 – 22 October 2019) was an American Democratic politician and nurse who served as the 42nd [Lieutenant Governor of Iowa](https://en.wikipedia.org/wiki/Lieutenant_Governor_of_Iowa) from 1987 to 1991.[^1] She was the first woman to hold the office in Iowa's history. Previously a nurse and a member of the [Iowa House of Representatives](https://en.wikipedia.org/wiki/Iowa_House_of_Representatives), she was also involved in various administrative organisations. Zimmerman advocated for women's and farmers' rights.
 

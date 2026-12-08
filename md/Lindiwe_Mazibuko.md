@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Lindiwe_Mazibuko"]
 compared_with: "Alan_Winde"
 links_removed: 0
+source_revid: 1389733459
+source_timestamp: "2026-12-05T09:11:15Z"
+source_hash: "07e441a9f4d70579bd53104868aaf8135b0136aabde974359f06e35134996db8"
 ---
 Lindiwe Desire Mazibuko (born 9 April 1980) is a South African writer, activist and former politician. From 2011 to 2014 she was the parliamentary leader of the [Democratic Alliance](https://en.wikipedia.org/wiki/Democratic_Alliance_%28South_Africa%29) (DA) and the [Leader of the Opposition](https://en.wikipedia.org/wiki/Leader_of_the_Opposition_%28South_Africa%29) in the [National Assembly of South Africa](https://en.wikipedia.org/wiki/National_Assembly_of_South_Africa). She was the DA's first black parliamentary leader and South Africa's first black Leader of the Opposition. She served in the National Assembly through the [Fourth Parliament](https://en.wikipedia.org/wiki/25th_South_African_Parliament) until her resignation in May 2014.
 

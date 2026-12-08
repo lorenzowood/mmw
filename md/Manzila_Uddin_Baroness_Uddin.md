@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Manzila_Uddin,_Baroness_Uddin"]
 compared_with: "Abdullah_Abu_Sayeed"
 links_removed: 0
+source_revid: 1389065246
+source_timestamp: "2026-12-01T16:44:26Z"
+source_hash: "10446b89c8616bc1be43f6fb7935fe2b7e5e510d175d14e033b00faceca1e165"
 ---
 **Manzila Pola Uddin, Baroness Uddin** (*née* Khan; born 17 July 1959) is a British [life peer](https://en.wikipedia.org/wiki/Life_peer), [member of the House of Lords](https://en.wikipedia.org/wiki/List_of_current_members_of_the_House_of_Lords) and community activist. She previously sat for Labour. In 2009 she was included on *[The Guardian](https://en.wikipedia.org/wiki/The_Guardian)*'s Muslim Women Power List for [Britain](https://en.wikipedia.org/wiki/Great_Britain).[^2] In 2012 she was required to repay £125,349 in House of Lords expenses, the largest amount in the United Kingdom parliamentary expenses scandal.
 

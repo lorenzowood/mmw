@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Iris_Nazmy"]
 compared_with: "Fahmi_Huwaidi"
 links_removed: 0
+source_revid: 1372534151
+source_timestamp: "2026-09-01T03:46:50Z"
+source_hash: "c8c430e9e033404d9d8fc876c9a7f0dc2a0b93f8d8ce86a8274a0a0562e9cb5d"
 ---
 **Iris Nazmy** ([Arabic](https://en.wikipedia.org/wiki/Arabic_language): إيريس نظمي; died 4 March 2018) was an Egyptian writer, journalist and film critic. She was president of the Alexandria Film Festival and is considered the first Egyptian woman to head a cinema festival.
 

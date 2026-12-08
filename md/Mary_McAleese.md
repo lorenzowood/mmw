@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Mary_McAleese"]
 compared_with: "Enda_Kenny"
 links_removed: 0
+source_revid: 1385514414
+source_timestamp: "2026-11-13T17:58:57Z"
+source_hash: "9758519b94d88429c5985cb4ab79d4877f9f2d2b6ddfdccc919170d064875744"
 ---
 Mary Patricia McAleese ([née](https://en.wikipedia.org/wiki/Birth_name) Leneghan; born 27 June 1951)[^1] is an Irish lawyer, academic, author and former politician who served as the [president of Ireland](https://en.wikipedia.org/wiki/President_of_Ireland) from November 1997 to November 2011. She was first [elected in 1997](https://en.wikipedia.org/wiki/1997_Irish_presidential_election) with the nomination of [Fianna Fáil](https://en.wikipedia.org/wiki/Fianna_F%C3%A1il), and nominated herself for [re-election in 2004](https://en.wikipedia.org/wiki/2004_Irish_presidential_election), when she was returned unopposed for a second term.[^3] Born in [Ardoyne](https://en.wikipedia.org/wiki/Ardoyne), north [Belfast](https://en.wikipedia.org/wiki/Belfast), she was the first president of Ireland from [Ulster](https://en.wikipedia.org/wiki/Ulster).[^4] She succeeded [Mary Robinson](https://en.wikipedia.org/wiki/Mary_Robinson), the first time anywhere in the world that one woman succeeded another as president, and was the second [female president](https://en.wikipedia.org/wiki/Female_president) of Ireland.[^2]
 

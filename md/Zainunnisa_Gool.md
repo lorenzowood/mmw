@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Zainunnisa_Gool"]
 compared_with: "Alfred_Baphethuxolo_Nzo"
 links_removed: 0
+source_revid: 1377887054
+source_timestamp: "2026-10-01T19:21:44Z"
+source_hash: "39d2ea4ae645c5d7b0a17feac0f02ea7732f99d66f60d30070cc43d1eb14b04c"
 ---
 Zainunnisa "Cissie" Gool (6 November 1897 – 1 July 1963) was a South African anti-apartheid political and civil rights leader. She founded the National Liberation League and helped to create the Non-European United Front (NEUF). As a city councillor she represented District Six in Cape Town for many years, and she was known as the "Jewel of District Six" and "Joan of Arc" among South Africans as a champion of the poor.[^1]
 

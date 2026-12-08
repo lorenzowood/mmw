@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Padma_Devender_Reddy"]
 compared_with: "Abani_Mohan_Joardar"
 links_removed: 0
+source_revid: 1376677831
+source_timestamp: "2026-09-25T16:34:34Z"
+source_hash: "215a46de9169379aff0589da0702d65755149a7b18f36a763296cfe7b9c1567f"
 ---
 **Padma Devender Reddy** (born 6 January 1969) is an Indian politician and advocate. She was the [1st Deputy Speaker of the Telangana Legislative Assembly](https://en.wikipedia.org/wiki/List_of_speakers_of_the_Telangana_Legislative_Assembly) from 12 June 2014 to 16 January 2019 and Member of the Telangana Legislative Assembly for [Medak constituency](https://en.wikipedia.org/wiki/Medak_%28Assembly_constituency%29) from 2 June 2014 to 3 December 2023.[^2] She belongs to the [Bharat Rashtra Samithi](https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi) and is a former MLA for Ramayampet assembly constituency.[^3][^4] She appears regularly in television political debates and is known for her oratory.
 

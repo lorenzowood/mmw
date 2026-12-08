@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Gloria_Borger"]
 compared_with: "Alan_Colmes"
 links_removed: 0
+source_revid: 1389351831
+source_timestamp: "2026-12-03T05:49:36Z"
+source_hash: "36f4aefb4d16997ae7c0190392740d4184e4e8b3ad5de0114e9c68be4186068a"
 ---
 **Gloria Anne Borger** (born September 22, 1952)[^1] is an American political pundit, journalist and columnist. She was a senior political analyst for [CNN](https://en.wikipedia.org/wiki/CNN) from 2007 to 2024, appearing on a variety of its programmes, including *[The Situation Room](https://en.wikipedia.org/wiki/The_Situation_Room_with_Wolf_Blitzer)*.[^2]
 

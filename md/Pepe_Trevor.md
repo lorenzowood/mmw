@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Pepe_Trevor"]
 compared_with: "Allan_Fraser_(Australian_politician)"
 links_removed: 0
+source_revid: 1384054102
+source_timestamp: "2026-11-06T09:00:38Z"
+source_hash: "b006a617b1adae6bc16b38da664b20470c501905e6100d451a02aac1ec8a9ac1"
 ---
 **Pepe Trevor** (born Penelope Trevor in 1960)[^1] is an [Australian](https://en.wikipedia.org/wiki/Australians) former actress, screenwriter, journalist, author and visual artist. She is perhaps best known for playing Alexis "Lexie" Patterson, a young card shark and trouble-maker, in the television series *[Prisoner](https://en.wikipedia.org/wiki/Prisoner_%28TV_series%29)* (1985–86).[^2]
 

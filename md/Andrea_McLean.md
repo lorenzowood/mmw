@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Andrea_McLean"]
 compared_with: "Aatish_Taseer"
 links_removed: 0
+source_revid: 1387277740
+source_timestamp: "2026-11-23T07:18:58Z"
+source_hash: "6170395b072e5d1a71a330271d0bce61db21808096bd9c8c8713efbdffadf407"
 ---
 **Andrea McLean** (born 5 October 1969) is a Scottish journalist and television presenter, best known for her work on [ITV](https://en.wikipedia.org/wiki/ITV_%28TV_network%29) Daytime.
 

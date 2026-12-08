@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Margarita_Tsomou"]
 compared_with: "Asteris_Koutoulas"
 links_removed: 0
+source_revid: 1372661440
+source_timestamp: "2026-09-01T17:56:42Z"
+source_hash: "f769ed6e2039a17e17215a544ff7cd3795f146d498984a1b18e0e3856efcad42"
 ---
 **Margarita Tsomou** (born 2 July 1977 in [Thessaloniki](https://en.wikipedia.org/wiki/Thessaloniki)) is a Greek-German [dramaturgist](https://en.wikipedia.org/wiki/Dramaturgist), curator, performance artist, dancer and activist. She is an editor of the pop feminist *Missy Magazine*, professor of contemporary theatre praxis at [Osnabrück University of Applied Sciences](https://en.wikipedia.org/wiki/Osnabr%C3%BCck_University_of_Applied_Sciences)[^1] and curator for theory and discourse at the theatre and performance centre [Hebbel am Ufer](https://en.wikipedia.org/wiki/Hebbel_am_Ufer) in [Berlin](https://en.wikipedia.org/wiki/Berlin).[^2]
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Silvia_Fregolent"]
 compared_with: "Adolfo_Battaglia"
 links_removed: 0
+source_revid: 1358861847
+source_timestamp: "2026-06-11T12:56:46Z"
+source_hash: "365b674d2082eefe9b859bafe4c750d96e614e4dfc6df26de628f869eea4d8c4"
 ---
 **Silvia Fregolent** (born 25 January 1972) is an Italian politician. She has been a member of the [Senate](https://en.wikipedia.org/wiki/Senate_of_the_Republic_%28Italy%29) since 2022.[^1] From 2013 to 2022, she was a member of the [Chamber of Deputies](https://en.wikipedia.org/wiki/Chamber_of_Deputies_%28Italy%29).[^2]
 

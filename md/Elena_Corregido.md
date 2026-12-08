@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Elena_Corregido"]
 compared_with: "Adolfo_Bermejo"
 links_removed: 0
+source_revid: 1347554519
+source_timestamp: "2026-04-07T11:29:51Z"
+source_hash: "51e70876021bc45bb13779a284d755a0dd3be2e9a10fc9c92622ca9eac8bbba1"
 ---
 **Elena Mercedes Corregido** (born 4 December 1956, [Buenos Aires](https://en.wikipedia.org/wiki/Buenos_Aires)) is an [Argentine](https://en.wikipedia.org/wiki/Argentina) [Justicialist Party](https://en.wikipedia.org/wiki/Justicialist_Party) politician. She sat in the [Argentine Senate](https://en.wikipedia.org/wiki/Argentine_Senate) for [Chaco Province](https://en.wikipedia.org/wiki/Chaco_Province) in the majority [Front for Victory](https://en.wikipedia.org/wiki/Front_for_Victory) block from 2007 to 2013.[^1][^2]
 

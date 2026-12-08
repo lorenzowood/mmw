@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Alice_Schroeder"]
 compared_with: "Aberjhani"
 links_removed: 0
+source_revid: 1388240149
+source_timestamp: "2026-11-27T06:05:22Z"
+source_hash: "4a8383d11fdc4c6afb520e51744febfe04acc2c1f1cb4526e6573e82dd9ac43f"
 ---
 **Alice Lynnette Davey Schroeder** (born December 14, 1956) is an American executive, financial journalist and author. She was [Berkshire Hathaway](https://en.wikipedia.org/wiki/Berkshire_Hathaway)'s leading [sell-side](https://en.wikipedia.org/wiki/Sell_side) insurance analyst at [Morgan Stanley](https://en.wikipedia.org/wiki/Morgan_Stanley) and later became [Warren Buffett](https://en.wikipedia.org/wiki/Warren_Buffett)'s appointed biographer.[^1] As a project manager for the US [Financial Accounting Standards Board](https://en.wikipedia.org/wiki/Financial_Accounting_Standards_Board), she oversaw the release of [SFAS](https://en.wikipedia.org/wiki/List_of_FASB_pronouncements) No. 113, a critical change in US [reinsurance](https://en.wikipedia.org/wiki/Reinsurance) accounting regulations. In the first week of October 2008, she published *[The Snowball: Warren Buffett and the Business of Life](https://en.wikipedia.org/wiki/The_Snowball:_Warren_Buffett_and_the_Business_of_Life)*, a [*New York Times* bestseller](https://en.wikipedia.org/wiki/The_New_York_Times_Bestseller_List). Since 2008, she has worked as a [columnist](https://en.wikipedia.org/wiki/Columnist) for [Bloomberg News](https://en.wikipedia.org/wiki/Bloomberg_News). A widely regarded insurance expert, she most recently served as a Non-Executive Director on the Board of [Prudential PLC](https://en.wikipedia.org/wiki/Prudential_plc).[^2]
 

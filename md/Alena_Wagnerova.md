@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Alena_Wagnerová"]
 compared_with: "Alfred_Herrmann"
 links_removed: 0
+source_revid: 1317140698
+source_timestamp: "2025-10-16T15:46:12Z"
+source_hash: "ac10095868b84b79dc6a9851674612b27d67fd79fb5bca2eadfe7a8628c5c204"
 ---
 **Alena Wagnerová** (born 18 May 1936) is a [Czech](https://en.wikipedia.org/wiki/Czechs) author and journalist who writes in both Czech and German.[^1] She has written biographies and histories on German-language authors from Prague and on Bohemian cultural figures, and her fiction and non-fiction explore the status of women and Czech-German relations.[^1]
 

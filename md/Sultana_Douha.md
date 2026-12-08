@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Sultana_Douha"]
 compared_with: "Abdul_Jalil_(politician)"
 links_removed: 0
+source_revid: 1327875908
+source_timestamp: "2025-12-16T16:22:29Z"
+source_hash: "85e968a39b67ecf1d402b81db41e5962d12a100c139f89553b8ed2ee3da29469"
 ---
 **Sultana Douha** ([Bengali](https://en.wikipedia.org/wiki/Bengali_language): সুলতানা দৌহা) is a [Jatiya Party (Ershad)](https://en.wikipedia.org/wiki/Jatiya_Party_%28Ershad%29) politician and a former member of the [Bangladesh Parliament](https://en.wikipedia.org/wiki/Jatiya_Sangsad) for a reserved seat.
 

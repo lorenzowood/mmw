@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Farah_Omar_(journalist)"]
 compared_with: "Abdul_Raheem_Glailati"
 links_removed: 0
+source_revid: 1384933066
+source_timestamp: "2026-11-10T21:56:03Z"
+source_hash: "a7981e84a75f140649d8e006955b6c3abcd698c999c03bec8b1d3dce41f23d0f"
 ---
 **Farah Omar** ([Arabic](https://en.wikipedia.org/wiki/Arabic_language): فرح عمر; 16 June 1998 – 21 November 2023) was a Lebanese journalist based in [Beirut](https://en.wikipedia.org/wiki/Beirut). She worked for various media outlets, including [Radio Lebanon](https://en.wikipedia.org/wiki/Radio_Lebanon) and [Al Mayadeen](https://en.wikipedia.org/wiki/Al_Mayadeen). She was killed in an Israeli airstrike while reporting on the [Gaza war](https://en.wikipedia.org/wiki/Gaza_war) in [Tyre District](https://en.wikipedia.org/wiki/Tyre_District).
 

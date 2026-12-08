@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Hilaria_Supa"]
 compared_with: "Héctor_Valer"
 links_removed: 1
+source_revid: 1379395017
+source_timestamp: "2026-10-09T19:09:44Z"
+source_hash: "969930f14f935010366250d8151af35adeb6f0e826b511b3649fd41f09c65cb9"
 ---
 **Hilaria Supa Huamán** (born 28 December 1957) is a [Peruvian](https://en.wikipedia.org/wiki/Peru) politician and [human rights](https://en.wikipedia.org/wiki/Human_rights) activist, and a member of several Indigenous women's organisations in [Peru](https://en.wikipedia.org/wiki/Peru) and around the world. She was a member of the [Congress of the Republic](https://en.wikipedia.org/wiki/Congress_of_the_Republic_of_Peru) representing [Cusco](https://en.wikipedia.org/wiki/Cusco_Region) from 2006 to 2011, for Ollanta Humala's Partido Nacionalista Peruano. In 2006 she became the first parliamentarian in Peru's history to take the oath of office in an [Indigenous language](https://en.wikipedia.org/wiki/Indigenous_language), and in 2010 she was elected president of the Congress's Education Commission.
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Bar_Refaeli"]
 compared_with: "Ezer_Weizman"
 links_removed: 0
+source_revid: 1388583288
+source_timestamp: "2026-11-28T22:32:46Z"
+source_hash: "fb0ae6391c0361a1dfb7ed5b17d712be296011bd81db35759d54bbb7e888664e"
 ---
 **Bar Refaeli** ([Hebrew](https://en.wikipedia.org/wiki/Hebrew_language): בר רפאלי; born 4 June 1985) is an Israeli model, actress, philanthropist and television host. She is among the most internationally successful models to come from [Israel](https://en.wikipedia.org/wiki/Israel),[^13] appeared on the cover of the 2009 [*Sports Illustrated* Swimsuit Issue](https://en.wikipedia.org/wiki/Sports_Illustrated_Swimsuit_Issue), and was voted No. 1 on *[Maxim](https://en.wikipedia.org/wiki/Maxim_%28magazine%29)*'s Hot 100 list of 2012. Refaeli has hosted *[The X Factor Israel](https://en.wikipedia.org/wiki/The_X_Factor_Israel)* since 2013 and co-hosted the [Eurovision Song Contest 2019](https://en.wikipedia.org/wiki/Eurovision_Song_Contest_2019) in [Tel Aviv](https://en.wikipedia.org/wiki/Tel_Aviv).[^14][^15][^16]
 

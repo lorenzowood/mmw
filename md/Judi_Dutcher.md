@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Judi_Dutcher"]
 compared_with: "Aaron_Harding"
 links_removed: 0
+source_revid: 1382681191
+source_timestamp: "2026-10-29T19:41:21Z"
+source_hash: "41ad5ee291ad8d43b1cd25b178504b81d7fff60f0d8e234557d55c7abe318ddc"
 ---
 **Judith H. Dutcher** (born 27 November 1962) is an American attorney and former politician who served as [Minnesota State Auditor](https://en.wikipedia.org/wiki/Minnesota_State_Auditor) from 1995 to 2003, as both a [Republican](https://en.wikipedia.org/wiki/Republican_Party_of_Minnesota) and a [Democrat](https://en.wikipedia.org/wiki/Minnesota_Democratic-Farmer-Labor_Party) (DFL). She was the first woman to hold the office. In 2006 she was the DFL candidate for lieutenant governor on a ticket with Mike Hatch.
 

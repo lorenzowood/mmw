@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Lillian_Harman"]
 compared_with: "Essex_Hemphill"
 links_removed: 0
+source_revid: 1387243229
+source_timestamp: "2026-11-23T03:39:07Z"
+source_hash: "17016dd29331f58d5e0e27020a86a7437b8610138dec5bf11f2b066319579f7b"
 ---
 Lillian Susan Harman-O'Brien[^1] ([née](https://en.wikipedia.org/wiki/Birth_name) Harman; December 23, 1869 – March 5, 1929) was an American [sex radical feminist](https://en.wikipedia.org/wiki/Sex_radical_feminist) and editor. Brought up around her father's paper, *Lucifer, the Light-Bearer*, she became a national figure in the campaign for women's [sexual freedom](https://en.wikipedia.org/wiki/Sexual_freedom) after a "free marriage" outside state and church recognition and her subsequent imprisonment. After her release she edited several publications, including an [anarchist](https://en.wikipedia.org/wiki/Anarchism) periodical, and in 1897 became president of a British organisation, the [Legitimation League](https://en.wikipedia.org/wiki/Legitimation_League), which campaigned to legitimise non-marital sex. Little is known about her life after 1910.
 

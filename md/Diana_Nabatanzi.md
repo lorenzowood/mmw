@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Diana_Nabatanzi"]
 compared_with: "Shaka_Ssali"
 links_removed: 0
+source_revid: 1381723292
+source_timestamp: "2026-10-24T10:36:59Z"
+source_hash: "016182ef11f026cc709d4fa898f3dc1af85f564c7dab704b8370157015ab740d"
 ---
 **Diana Nabatanzi** is a [Ugandan](https://en.wikipedia.org/wiki/Uganda) film entertainer, radio personality, TV presenter, film maker, essayist, chief and scriptwriter. She is a moderator at [BBS Terefayina](https://en.wikipedia.org/wiki/BBS_Terefayina), where she hosts several shows, including a morning show called *sumulula, kasukali and uga hood show*.
 

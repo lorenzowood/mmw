@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Eugenia_Żmijewska"]
 compared_with: "Adam_Wyszyński"
 links_removed: 0
+source_revid: 1341414392
+source_timestamp: "2026-03-03T02:58:46Z"
+source_hash: "0fff1f2c1fcb32187ce8ab751811d55c9a8093b6ef54c6d19f3d42117d0affac"
 ---
 **Eugenia Żmijewska** (1865, [Uman](https://en.wikipedia.org/wiki/Uman), Ukraine – 1923, [Warsaw](https://en.wikipedia.org/wiki/Warsaw), Poland) was a Polish novelist, current affairs writer, editor and literary translator. She was the first translator into Polish of two of [Arthur Conan Doyle's](https://en.wikipedia.org/wiki/Arthur_Conan_Doyle%27s) [Sherlock Holmes](https://en.wikipedia.org/wiki/Sherlock_Holmes) novels, and one of the founders of the Polish Writers and Journalists Association.
 

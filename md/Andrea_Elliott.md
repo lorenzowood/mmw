@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Andrea_Elliott"]
 compared_with: "Adam_Mansbach"
 links_removed: 0
+source_revid: 1372324642
+source_timestamp: "2026-08-31T07:21:52Z"
+source_hash: "4e2711e0a557153f023a5c0988ac7635daf1e2bd67f8f9cf44a666f3b7ee1941"
 ---
 **Andrea Elliott** is an American journalist and a staff writer for *[The New York Times](https://en.wikipedia.org/wiki/The_New_York_Times)*. She has won the Pulitzer Prize in both Journalism (2007) and Letters (2022), the first woman to do so. She received the 2007 [Pulitzer Prize for Feature Writing](https://en.wikipedia.org/wiki/Pulitzer_Prize_for_Feature_Writing) for a series of articles on an Egyptian-born [imam](https://en.wikipedia.org/wiki/Imam) living in [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn) and the 2022 [Pulitzer Prize for General Nonfiction](https://en.wikipedia.org/wiki/Pulitzer_Prize_for_General_Nonfiction) for *[Invisible Child: Poverty, Survival & Hope in an American City](https://en.wikipedia.org/wiki/Invisible_Child:_Poverty,_Survival_%26_Hope_in_an_American_City)*, a book about Dasani, a young girl enduring homelessness in New York City.
 

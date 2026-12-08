@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Maggie_Alphonsi"]
 compared_with: "Adam_Rutherford"
 links_removed: 0
+source_revid: 1385447009
+source_timestamp: "2026-11-13T09:13:55Z"
+source_hash: "caa57d07401b85e62ed4846a129d09560356932e61a8a749f400c0199839c7c7"
 ---
 Margaret Omotayo Sanni Alphonsi [MBE](https://en.wikipedia.org/wiki/Member_of_the_Order_of_the_British_Empire) (born 20 December 1983) is an English former [rugby union](https://en.wikipedia.org/wiki/Women%27s_rugby_union) player who played as a [flanker](https://en.wikipedia.org/wiki/Flanker_%28rugby_union%29) for Saracens W.R.F.C. and [England](https://en.wikipedia.org/wiki/England_women%27s_national_rugby_union_team) before retiring in 2014.[^1] She was [*The Sunday Times* Sportswoman of the Year](https://en.wikipedia.org/wiki/Sunday_Times_Sportswomen_of_the_Year_Awards) in 2010, and was inducted into the [World Rugby Hall of Fame](https://en.wikipedia.org/wiki/World_Rugby_Hall_of_Fame) in November 2016 during the opening ceremonies for the Hall's first physical location in [Rugby, Warwickshire](https://en.wikipedia.org/wiki/Rugby,_Warwickshire).[^2] She was appointed a [Member of the Order of the British Empire](https://en.wikipedia.org/wiki/Member_of_the_Order_of_the_British_Empire) (MBE) in the [2012 Birthday Honours](https://en.wikipedia.org/wiki/2012_Birthday_Honours) for services to rugby.[^3]
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Annemarie_Huber-Hotz"]
 compared_with: "Ernst_Brugger"
 links_removed: 0
+source_revid: 1378272646
+source_timestamp: "2026-10-03T19:41:44Z"
+source_hash: "37c2f5a27c3c42b3e6237e6c5306b5946cb7309841a17657878befcf80eefb40"
 ---
 **Annemarie Huber-Hotz** (16 August 1948 – 1 August 2019) was a Swiss politician who served as the [Federal Chancellor of Switzerland](https://en.wikipedia.org/wiki/Federal_Chancellor_of_Switzerland) from 2000 to 2007. Nominated by the [FDP](https://en.wikipedia.org/wiki/Free_Democratic_Party_of_Switzerland), she was elected to the office on 15 December 1999. In 2011, she became President of the [Swiss Red Cross](https://en.wikipedia.org/wiki/Swiss_Red_Cross) and ex officio vice-president of the [IFRC](https://en.wikipedia.org/wiki/International_Federation_of_Red_Cross_and_Red_Crescent_Societies).[^1]
 

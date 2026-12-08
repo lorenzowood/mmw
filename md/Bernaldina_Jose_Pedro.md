@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Bernaldina_José_Pedro"]
 compared_with: "Eduardo_(rapper)"
 links_removed: 0
+source_revid: 1326809560
+source_timestamp: "2025-12-11T00:46:50Z"
+source_hash: "7cfabbc32ebdc6eb66ec489b8fa8867e219e34e151dd0e1e42f3159fc934a3a3"
 ---
 **Bernaldina José Pedro** (25 March 1945 – 24 June 2020), known as **Grandma Bernaldina** ([Portuguese](https://en.wikipedia.org/wiki/Portuguese_language): *Vovó Bernaldina*), was a Brazilian activist, tribal leader and shaman. A member of the [Macushi people](https://en.wikipedia.org/wiki/Macushi), she was known for her knowledge of tribal customs and for her strong support of [Pope Francis](https://en.wikipedia.org/wiki/Pope_Francis). She died in 2020 from complications related to [COVID-19](https://en.wikipedia.org/wiki/COVID-19).
 

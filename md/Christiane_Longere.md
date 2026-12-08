@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Christiane_Longère"]
 compared_with: "Abdelkader_Lahmar"
 links_removed: 0
+source_revid: 1179131947
+source_timestamp: "2023-10-08T03:08:39Z"
+source_hash: "5166de83fa06bf5b8bc730f2c60a9af0f70cd8bbaa26611afd76325a0e6d2bf9"
 ---
 **Christiane Longère** (born 11 April 1953) is a French politician. A member of the [Union for a Popular Movement](https://en.wikipedia.org/wiki/Union_for_a_Popular_Movement), she represented the [department](https://en.wikipedia.org/wiki/Departments_of_France) of [Loire](https://en.wikipedia.org/wiki/Loire_%28department%29) in the French [Senate](https://en.wikipedia.org/wiki/Senate_%28France%29) from 17 April 2010 to 30 September 2011.[^1] She has been mayor of [Briennon](https://en.wikipedia.org/wiki/Briennon) since 1997.[^2][^3]
 

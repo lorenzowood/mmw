@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Ekaterina_Varnava"]
 compared_with: "Kamil_Larin"
 links_removed: 0
+source_revid: 1382006963
+source_timestamp: "2026-10-26T00:50:57Z"
+source_hash: "02f58c1a0d20fa0ca6a548d42e37acc07483e69ae3e312e6d6b9d69521ff50ae"
 ---
 **Ekaterina Vladimirovna Varnava** (born 9 December 1984) is a Russian theatre, film, television and voice actress, television presenter, comedian and choreographer. She is best known as a performer and choreographer on the comedy television show ***[Comedy Woman](https://en.wikipedia.org/wiki/Comedy_Woman)*** (2008–2020).
 

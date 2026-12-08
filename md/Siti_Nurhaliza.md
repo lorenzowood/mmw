@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Siti_Nurhaliza"]
 compared_with: "Jho_Low"
 links_removed: 0
+source_revid: 1386350266
+source_timestamp: "2026-11-18T02:07:34Z"
+source_hash: "4b29619c47d821c6c9b34aa7290bf4c61862e2a574739e792c1d12060fd5a694"
 ---
 Siti Nurhaliza binti Tarudin ([Jawi](https://en.wikipedia.org/wiki/Jawi_script): سيتي نورهاليزا بنت تارودين, \[ˈsiti nʊrhaˈliza ˈbinti taˈrudɪn\]; born 11 January 1979) is a Malaysian singer, composer, lyricist, songwriter, and actress. Referred to as the "Voice of Asia", she is regarded as one of the most influential artists in the [Malay world](https://en.wikipedia.org/wiki/Malay_world).[^1][^2] She has recorded songs in multiple languages, including [Malay](https://en.wikipedia.org/wiki/Malaysian_Malay), English, [Arabic](https://en.wikipedia.org/wiki/Arabic), [Mandarin](https://en.wikipedia.org/wiki/Standard_Chinese), Japanese, and [Tamil](https://en.wikipedia.org/wiki/Tamil_language).
 

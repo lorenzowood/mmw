@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Jen_Miller"]
 compared_with: "Adam_Clymer"
 links_removed: 0
+source_revid: 1357405765
+source_timestamp: "2026-06-02T12:47:02Z"
+source_hash: "b03b77fd6d4eface4ca3e5402e0dbd5454c0c861c7348748bcb32901e79fe5c5"
 ---
 **Jennifer Miller** (also known as **Saint Reverend Jen** and **Reverend Jen**; born 24 July 1972 in [Silver Spring](https://en.wikipedia.org/wiki/Silver_Spring,_Maryland), [Maryland](https://en.wikipedia.org/wiki/Maryland)) is an American [performer](https://en.wikipedia.org/wiki/Performer), actress, author, [painter](https://en.wikipedia.org/wiki/Painting), [director](https://en.wikipedia.org/wiki/Film_director) and poet based in [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn), New York City.[^1][^2][^3] In 2002 the *Village Voice* named her "Best D.I.Y. Go-Girl" in the category of "Over 21".[^4]
 

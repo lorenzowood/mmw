@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Grace_Diaz"]
 compared_with: "Aaron_B._Rollins"
 links_removed: 0
+source_revid: 1388361257
+source_timestamp: "2026-11-27T21:17:32Z"
+source_hash: "7ca08b23fec344ece491a63ce70be8be4965bd19d657d2821ee9e5b63ab138ea"
 ---
 Grace Diaz (born 21 February 1957) is an American politician who has served as a [Democratic](https://en.wikipedia.org/wiki/Democratic_Party_%28United_States%29) member of the Rhode Island House of Representatives for District 11 in [Providence, Rhode Island](https://en.wikipedia.org/wiki/Providence,_Rhode_Island), since her election in 2004. She was the first [Dominican-American](https://en.wikipedia.org/wiki/Dominican-American) woman elected to state office in the United States. She is vice-chair of the [Rhode Island Democratic Party](https://en.wikipedia.org/wiki/Rhode_Island_Democratic_Party), and her appointment made her the first Latina in Rhode Island to hold a post of that rank.[^1] She has advocated for legislation on women, children and minorities, affordable housing, social justice, criminal justice reform and immigration.[^1]
 

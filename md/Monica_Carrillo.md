@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Mónica_Carrillo"]
 compared_with: "Agustí_Centelles"
 links_removed: 0
+source_revid: 1371064821
+source_timestamp: "2026-08-24T11:02:22Z"
+source_hash: "58e5ba58b247858548c7a3773a267dc3645e872a298fd897aa02a3634eded071"
 ---
 Mónica Carrillo Martínez (born 16 September 1976) is a Spanish journalist and writer who works for [Antena 3](https://en.wikipedia.org/wiki/Antena_3_%28Spanish_TV_channel%29) on its *[Antena 3 Noticias](https://en.wikipedia.org/wiki/Antena_3_Noticias)* news bulletins. She worked for [Televisión Española](https://en.wikipedia.org/wiki/Televisi%C3%B3n_Espa%C3%B1ola) on the [24 horas](https://en.wikipedia.org/wiki/24_Horas_%28Spanish_TV_channel%29) rolling news channel, co-founded the PSOE Media Monitoring Office, and has read the news on *Antena 3 Noticias* since 2006. Carrillo has broadcast on the radio stations [Europa FM](https://en.wikipedia.org/wiki/Europa_FM_%28Spain%29) and [Onda Cero](https://en.wikipedia.org/wiki/Onda_Cero). She is the author of four books and won the [Premio Azorín](https://en.wikipedia.org/wiki/Premio_Azor%C3%ADn) in 2020.
 

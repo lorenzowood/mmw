@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Kathrin_Schmidt"]
 compared_with: "Albrecht_Behmel"
 links_removed: 0
+source_revid: 1283679372
+source_timestamp: "2025-04-03T00:36:28Z"
+source_hash: "8a69cf7971bec0dd70d2c89726a49f4006c0d69ebf66a96668786f02489b939b"
 ---
 **Kathrin Schmidt** (born 12 March 1958 in [Gotha](https://en.wikipedia.org/wiki/Gotha), [Bezirk Erfurt](https://en.wikipedia.org/wiki/Bezirk_Erfurt)) is a German writer, known for both her poetry and prose.[^1] Her greatest literary success to date is the autobiographically tinged novel *Du stirbst nicht*, which won the [German Book Prize](https://en.wikipedia.org/wiki/German_Book_Prize) in 2009.[^1][^2]
 

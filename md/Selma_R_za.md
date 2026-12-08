@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Selma_Rıza"]
 compared_with: "Semih_Kaplanoğlu"
 links_removed: 0
+source_revid: 1372582533
+source_timestamp: "2026-09-01T09:46:37Z"
+source_hash: "cc2c601bf695214236df4bbc62cb1ec4fcb9d5b1704d905059aeeccf56ce23f5"
 ---
 **Selma Rıza** (5 February 1872 – 5 October 1931) was a [Turkish](https://en.wikipedia.org/wiki/Turkish_people) novelist, humanitarian and journalist, regarded as the first female Turkish journalist. She was general secretary of the [Ottoman Red Crescent](https://en.wikipedia.org/wiki/Turkish_Red_Crescent) Society from 1908 to 1913. She campaigned for the opening of schools for Muslim girls in Istanbul and wrote on women's place in society from 1899 onwards.
 

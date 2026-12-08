@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Leida_Kibuvits"]
 compared_with: "Aado_Slutsk"
 links_removed: 0
+source_revid: 1330624106
+source_timestamp: "2026-01-01T15:29:29Z"
+source_hash: "1e0ee67e266969c1f82faa4114ee89d4c5d806058af7261c9a082e2f8dbfbadf"
 ---
 **Leida Kibuvits** ([née](https://en.wikipedia.org/wiki/Birth_name) Kupits; 18 October 1907, [Kurepalu](https://en.wikipedia.org/wiki/Kurepalu), [Tartu County](https://en.wikipedia.org/wiki/Tartu_County) – 5 December 1976, [Tallinn](https://en.wikipedia.org/wiki/Tallinn)) was an [Estonian](https://en.wikipedia.org/wiki/Estonia) writer. She was a professional writer from 1933 to 1944, a member of the [Estonian Writers' Union](https://en.wikipedia.org/wiki/Estonian_Writers%27_Union) from 1938, and the author of the novel *[Soomustüdruk](https://en.wikipedia.org/wiki/Soomust%C3%BCdruk)* (1932).[^1]
 

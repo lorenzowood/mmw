@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Gabriela_Pazmiño"]
 compared_with: "Augusto_Barrera"
 links_removed: 0
+source_revid: 1367490384
+source_timestamp: "2026-08-03T11:13:19Z"
+source_hash: "2108432c89f92365856454842c31a974234805500bb02c4c7c512b4eae9324a2"
 ---
 **María Gabriela Pazmiño Pino** (born 30 July 1975) is an Ecuadorian television presenter, [cheerleader](https://en.wikipedia.org/wiki/Cheerleader), dancer and politician. She was elected to the [National Congress of Ecuador](https://en.wikipedia.org/wiki/National_Congress_%28Ecuador%29) in 2007 and as an assembly member for [Guayas Province](https://en.wikipedia.org/wiki/Guayas_Province) in 2009, and presented the programmes *A todo dar*, *Fama o Drama* and *La guerra de los sexos*.[^1][^2]
 

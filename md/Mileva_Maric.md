@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Mileva_Marić"]
 compared_with: null
 links_removed: 0
+source_revid: 1387791903
+source_timestamp: "2026-11-25T13:27:38Z"
+source_hash: "dc41416dcb3415bea31fe959f5f505cd2330e93c723ed68d131f01511fcc773d"
 ---
 **Mileva Marić** ([Serbian Cyrillic](https://en.wikipedia.org/wiki/Serbian_Cyrillic_alphabet): Милева Марић, pronounced \[milěːva mǎːritɕ\]; 19 December 1875 – 4 August 1948), sometimes called **Mileva Marić-Einstein** (Милева Марић-Ајнштајн, *Mileva Marić-Ajnštajn*), was a Serbian student of mathematics and physics at [Zurich Polytechnic](https://en.wikipedia.org/wiki/Zurich_Polytechnic), where she was the only woman among her fellow students in the physics and mathematics teaching section in her year. She was married to the physicist [Albert Einstein](https://en.wikipedia.org/wiki/Albert_Einstein) from 1903 to 1919. Marić and Einstein were study colleagues and later a couple. Whether she contributed to his early work, in particular the *[annus mirabilis papers](https://en.wikipedia.org/wiki/Annus_mirabilis_papers)*, has been debated.
 

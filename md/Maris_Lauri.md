@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Maris_Lauri"]
 compared_with: "Mihhail_Lotman"
 links_removed: 0
+source_revid: 1378271185
+source_timestamp: "2026-10-03T19:34:06Z"
+source_hash: "a25fd55fd51485f8ad5927f7620f29ffda96ba03846ab0bba4d8c65181befdb1"
 ---
 **Maris Lauri** (born 1 January 1966) is an [Estonian](https://en.wikipedia.org/wiki/Estonia) [politician](https://en.wikipedia.org/wiki/Politician) and a member of the [Reform Party](https://en.wikipedia.org/wiki/Estonian_Reform_Party). She served as [Minister of Finance](https://en.wikipedia.org/wiki/Minister_of_Finance_%28Estonia%29) in [Taavi Rõivas](https://en.wikipedia.org/wiki/Taavi_R%C3%B5ivas)'s [first cabinet](https://en.wikipedia.org/wiki/Taavi_R%C3%B5ivas%27_first_cabinet) from November 2014 to April 2015,[^1] and later as [Minister of Education and Research](https://en.wikipedia.org/wiki/Minister_of_Education_and_Research_%28Estonia%29) in 2016. She is also a former [Minister of Justice](https://en.wikipedia.org/wiki/Minister_of_Justice_%28Estonia%29).
 

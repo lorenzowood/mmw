@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Samira_bint_Mohamed_Al-Moosa"]
 compared_with: "Qais_Mohammed_Al_Yousef"
 links_removed: 0
+source_revid: 1377881719
+source_timestamp: "2026-10-01T18:44:25Z"
+source_hash: "3703845ef77eb830d5d83ac5e61995acdfb8348ac16b59329a18af006d89ec44"
 ---
 Samira bint Mohammed bin Moosa Al Moosa is a diplomat who became [Oman](https://en.wikipedia.org/wiki/Oman)'s ambassador and permanent delegate to [UNESCO](https://en.wikipedia.org/wiki/UNESCO) on 29 September 2011.[^1][^2][^3]
 

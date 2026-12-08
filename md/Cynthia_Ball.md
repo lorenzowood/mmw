@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Cynthia_Ball"]
 compared_with: "Aaron_Fussell"
 links_removed: 0
+source_revid: 1365537406
+source_timestamp: "2026-07-23T01:54:14Z"
+source_hash: "e9716061e020eeb966f62505bac60ceba18016a3ad82917536809165cf6f2f8e"
 ---
 **Cynthia J. Ball** is an American politician and member of the [North Carolina House of Representatives](https://en.wikipedia.org/wiki/North_Carolina_House_of_Representatives). A Democrat, she was first elected in 2016 and re-elected in 2018, 2020, 2022 and 2024. She represents the 49th district, which covers part of [Wake County](https://en.wikipedia.org/wiki/Wake_County,_North_Carolina).[^1]
 

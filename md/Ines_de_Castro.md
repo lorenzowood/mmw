@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Inês_de_Castro"]
 compared_with: "Isaac_Abarbanel"
 links_removed: 0
+source_revid: 1381019267
+source_timestamp: "2026-10-19T13:53:33Z"
+source_hash: "7f9093bc82ddfc55ba9f701d4e07132ce2aacff9fd33031343dd27de55a5dd7b"
 ---
 **Inês de Castro** (Portuguese pronunciation: \[iˈneʒ ðɨ ˈkaʃtɾu\]; in [Castilian](https://en.wikipedia.org/wiki/Spanish_language): **Inés**; c.1320/1325 – 7 January 1355) was a [Galician](https://en.wikipedia.org/wiki/Galician_people) noblewoman and courtier at the Portuguese court. Her relationship with Pedro, then Prince of Portugal and later King [Pedro I of Portugal](https://en.wikipedia.org/wiki/Pedro_I_of_Portugal), was forbidden by his father, [Afonso IV of Portugal](https://en.wikipedia.org/wiki/Afonso_IV_of_Portugal). Her murder on Afonso's orders, Pedro's bloody revenge on her killers, his posthumous recognition of her as his wife, and the legend of the coronation of her exhumed corpse have made her a frequent subject of art, music, drama and poetry through the ages.
 

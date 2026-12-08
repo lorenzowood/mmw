@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Irma_Avegno"]
 compared_with: "Carlos_Páez_Rodríguez"
 links_removed: 0
+source_revid: 1362788142
+source_timestamp: "2026-07-06T05:12:31Z"
+source_hash: "72763ab9645a649c0fb591df912d44583f6adb14377204658bd6bd1878992680"
 ---
 **Irma Avegno** (20 December 1881 – June 1913) was a Uruguayan [moneylender](https://en.wikipedia.org/wiki/Moneylender) and financier in [Montevideo](https://en.wikipedia.org/wiki/Montevideo) high society.[^1] She died in Argentina in 1913 as a fugitive from Uruguayan justice, after her unpaid debts caused a scandal that shook the government of [José Batlle y Ordóñez](https://en.wikipedia.org/wiki/Jos%C3%A9_Batlle_y_Ord%C3%B3%C3%B1ez).[^1]
 

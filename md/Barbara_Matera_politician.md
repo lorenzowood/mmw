@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Barbara_Matera_(politician)"]
 compared_with: "Alberto_Ronchey"
 links_removed: 0
+source_revid: 1344301460
+source_timestamp: "2026-03-19T16:07:58Z"
+source_hash: "53fd2161a1a80e249478dfa1390d46f128463cedb7ac5737ded62b646473057d"
 ---
 **Barbara Matera** (born 9 December 1981) is an Italian television [announcer](https://en.wikipedia.org/wiki/Announcer), [actress](https://en.wikipedia.org/wiki/Actress) and [Member of the European Parliament](https://en.wikipedia.org/wiki/Member_of_the_European_Parliament) for the centre-right [People of Freedom](https://en.wikipedia.org/wiki/The_People_of_Freedom) party. She won the Women's Rights and Gender Equality Award in 2017.[^3]
 

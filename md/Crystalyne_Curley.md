@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Crystalyne_Curley"]
 compared_with: "Aaron_Goodrich"
 links_removed: 0
+source_revid: 1385719467
+source_timestamp: "2026-11-14T22:42:57Z"
+source_hash: "e672f7e6d6a8362c2b6c253e26a933e0a10ecf48e005b7b2596002a6c7ca0be1"
 ---
 **Crystalyne Curley** (born December 26, 1985)[^1][^2] is an American politician who is the [president-elect of the Navajo Nation](https://en.wikipedia.org/wiki/President_of_the_Navajo_Nation). She has served as the 11th [speaker of the Navajo Nation Council](https://en.wikipedia.org/wiki/Speaker_of_the_Navajo_Nation_Council) since 2023. She will be the first woman to hold the presidency and was the first to hold the speakership. Curley was [Miss Navajo](https://en.wikipedia.org/wiki/Miss_Navajo) from 2011 to 2012.
 

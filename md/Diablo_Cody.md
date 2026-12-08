@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Diablo_Cody"]
 compared_with: "Ben_Hecht"
 links_removed: 0
+source_revid: 1388467098
+source_timestamp: "2026-11-28T08:30:33Z"
+source_hash: "30bdad5000225ec4a34074eb19308bf29af7bce6d440f90cb3fbd42fd734efff"
 ---
 **Brook Maurio** (previously **Busey-Hunt**; *[née](https://en.wikipedia.org/wiki/N%C3%A9e)* **Busey**; born June 14, 1978), known professionally by the [pen name](https://en.wikipedia.org/wiki/Pen_name) **Diablo Cody**, is an American writer and producer. She gained recognition for her candid [blog](https://en.wikipedia.org/wiki/Blog) and subsequent memoir, *Candy Girl: A Year in the Life of an Unlikely Stripper* (2005). Cody received critical acclaim for her screenwriting debut film, *[Juno](https://en.wikipedia.org/wiki/Juno_%28film%29)* (2007), winning both the [Academy Award](https://en.wikipedia.org/wiki/Academy_Award_for_Best_Original_Screenplay) and the [BAFTA Award](https://en.wikipedia.org/wiki/BAFTA_Award_for_Best_Original_Screenplay) for Best Original Screenplay.
 

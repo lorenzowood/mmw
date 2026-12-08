@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Elena_Hrenova"]
 compared_with: "Gheorghe_Tabunșcic"
 links_removed: 0
+source_revid: 1370175827
+source_timestamp: "2026-08-19T15:05:32Z"
+source_hash: "de265d2750253871e6f9a4e7ff0aed88e76bb2e26d5b5592d39a73882d58d1f5"
 ---
 **Elena Hrenova** ([Russian](https://en.wikipedia.org/wiki/Russian_language): Елена Хренова; 14 January 1950 – 22 November 2020) was a Russian-[Moldovan](https://en.wikipedia.org/wiki/Moldova) politician. From 2014 to 2019 she was a Member of the [Moldovan Parliament](https://en.wikipedia.org/wiki/Moldovan_Parliament) for the [Party of Socialists of the Republic of Moldova](https://en.wikipedia.org/wiki/Party_of_Socialists_of_the_Republic_of_Moldova) (PSRM), and she sat on the Parliamentary Committee on Social Protection, Health, and the Family. Between 2011 and 2015 she was a councillor on the Chișinău Municipal Council.
 

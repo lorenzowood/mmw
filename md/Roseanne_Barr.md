@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Roseanne_Barr"]
 compared_with: "Robert_Gates"
 links_removed: 0
+source_revid: 1390132294
+source_timestamp: "2026-12-07T18:39:51Z"
+source_hash: "ef43688da28058b86c7060f80f03f7e29df6cec7f96c541f5e58c55741a6ca87"
 ---
 **Roseanne Cherrie Barr** (born November 3, 1952), also known [mononymously](https://en.wikipedia.org/wiki/Mononym) as **Roseanne**, is an American actress, comedian, writer, and producer. She began her career in [stand-up comedy](https://en.wikipedia.org/wiki/Stand-up_comedy). She went on to achieve widespread recognition as the eponymous lead character of the [ABC](https://en.wikipedia.org/wiki/American_Broadcasting_Company) sitcom *[Roseanne](https://en.wikipedia.org/wiki/Roseanne)* (1988–1997; 2018), for which she received an [Emmy](https://en.wikipedia.org/wiki/Primetime_Emmy_Award_for_Outstanding_Lead_Actress_in_a_Comedy_Series) and a [Golden Globe](https://en.wikipedia.org/wiki/Golden_Globe_Award_for_Best_Actress_%E2%80%93_Television_Series_Musical_or_Comedy).
 

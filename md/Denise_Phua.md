@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Denise_Phua"]
 compared_with: "Balaji_Sadasivan"
 links_removed: 0
+source_revid: 1386341133
+source_timestamp: "2026-11-18T01:07:50Z"
+source_hash: "97dfb1b4b875b91b5a6884d1b5f7511c51dc0bc8421859ed596ab40c601ad040"
 ---
 **Denise Phua Lay Peng**[^1][^2] (born 9 December 1959)[^3] is a Singaporean politician who has served as Mayor of [Central Singapore District](https://en.wikipedia.org/wiki/Central_Singapore_CDC) since 2014. A member of the governing [People's Action Party](https://en.wikipedia.org/wiki/People%27s_Action_Party) (PAP), she has been the [Member of Parliament](https://en.wikipedia.org/wiki/14th_Parliament_of_Singapore) (MP) for the [Kampong Glam](https://en.wikipedia.org/wiki/Kampong_Glam) division of [Jalan Besar GRC](https://en.wikipedia.org/wiki/Jalan_Besar_Group_Representation_Constituency) since 2015.
 

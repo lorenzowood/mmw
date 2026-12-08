@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Han_Seong-sook"]
 compared_with: "Chung_Won-shik"
 links_removed: 0
+source_revid: 1389048176
+source_timestamp: "2026-12-01T14:11:41Z"
+source_hash: "ccbbd8e2adb404160815250c4192ae227c9cb2382e116424708e6c44bc35b89b"
 ---
 **Han Seong-sook** ([Korean](https://en.wikipedia.org/wiki/Korean_language): 한성숙; born 20 June 1967) is a South Korean business executive and politician[^1] who has served as the [Prime Minister of South Korea](https://en.wikipedia.org/wiki/Prime_minister_of_South_Korea) since 2026.[^2] She was chief executive officer (CEO) of [Naver Corporation](https://en.wikipedia.org/wiki/Naver_Corporation) from 2017 to 2021 and [Minister of SMEs and Startups](https://en.wikipedia.org/wiki/Ministry_of_SMEs_and_Startups) from 2025 to 2026. She is the first business executive to become prime minister,[^18] and the second woman to hold the office, after [Han Myeong-sook](https://en.wikipedia.org/wiki/Han_Myeong-sook) in 2006.[^17]
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Sabine_Poleyn"]
 compared_with: "Alain_Maron"
 links_removed: 0
+source_revid: 1141528410
+source_timestamp: "2023-02-25T14:33:30Z"
+source_hash: "ed9078d9bff41c2d6d38bb213ac12ee203b4f66cc5453b5a3406c733eedba624"
 ---
 **Sabine Poleyn** (born 27 November 1973) is a [Flemish](https://en.wikipedia.org/wiki/Flanders) politician for the [Christian Democratic and Flemish](https://en.wikipedia.org/wiki/Christen-Democratisch_en_Vlaams) party. She was a member of the Flemish Parliament for West Flanders from 2004 to 2014, and in the Parliament she sat on the committees for Education, Foreign Countries and Youth and was the party's spokesperson for Youth and Development.[^1]
 

@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Victorious_Zawedde"]
 compared_with: "Charles_Bakkabulindi"
 links_removed: 0
+source_revid: 1370645713
+source_timestamp: "2026-08-22T07:14:55Z"
+source_hash: "e6fad763e1a6e3dddb6ac686fd829cb59d67df543bc54b5d3eb0570b695383c4"
 ---
 **Victorious Zawedde** is a [Ugandan](https://en.wikipedia.org/wiki/Uganda) politician and member of the Parliament. She represents [Nakasongola district](https://en.wikipedia.org/wiki/Nakasongola_District), in the Central region of Uganda, as its Woman Representative, having been elected as an [independent candidate](https://en.wikipedia.org/wiki/Independent_politician) in the [2021 Uganda general elections](https://en.wikipedia.org/wiki/2021_Ugandan_general_election).[^1][^2][^3][^4]
 

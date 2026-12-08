@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Gitta_Jønsson"]
 compared_with: "Aage_Schavland"
 links_removed: 0
+source_revid: 1306460905
+source_timestamp: "2025-08-17T21:51:14Z"
+source_hash: "09841790d5af855f5513a24ff86eef751484a3699b75c94e4d10ed3ae00fc0e6"
 ---
 Gitta Jønsson (5 October 1869 – 6 March 1950) was a Norwegian [Labour Party](https://en.wikipedia.org/wiki/Labour_Party_%28Norway%29) politician and proponent of women's rights. She founded Tromsø Arbeiderkvinneforening in 1911, sat on the [city council](https://en.wikipedia.org/wiki/Municipal_council) of [Tromsø Municipality](https://en.wikipedia.org/wiki/Troms%C3%B8_Municipality) from 1913 to 1925, and served on the board of the Norwegian Labour Party from 1923 to 1945.[^1][^2]
 

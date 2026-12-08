@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Julia_Morley"]
 compared_with: "Andy_Holmes"
 links_removed: 0
+source_revid: 1373427075
+source_timestamp: "2026-09-05T22:53:34Z"
+source_hash: "190d87871a43e13a18771ef9ba82002910d9b47f5f522f0d837216269c1dfc88"
 ---
 **Julia Evelyn Morley** [CBE](https://en.wikipedia.org/wiki/Commander_of_the_Order_of_the_British_Empire) (née Pritchard; born 25 October 1939) is an English businessperson, charity worker and former model. She is chair and chief executive of the Miss World Organization, which organizes the [Miss World](https://en.wikipedia.org/wiki/Miss_World) and [Mister World](https://en.wikipedia.org/wiki/Mister_World) pageants.[^1] She became chair of Miss World in 2000 and introduced the charitable programme "Beauty With A Purpose" in 1972.[^3][^4]
 

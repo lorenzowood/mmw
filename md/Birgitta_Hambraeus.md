@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Birgitta_Hambraeus"]
 compared_with: "Adam_Marttinen"
 links_removed: 0
+source_revid: 1324183774
+source_timestamp: "2025-11-26T02:09:29Z"
+source_hash: "dec45890eacd9a66c90c2d5c1760a38b007834068636921b8edc52a9d9dae9b9"
 ---
 **Sigrid Birgitta Hambraeus** (born 11 April 1930 in [Västerås](https://en.wikipedia.org/wiki/V%C3%A4ster%C3%A5s), Sweden) is a former Swedish politician. A member of the [Centre Party](https://en.wikipedia.org/wiki/Centre_Party_%28Sweden%29), she served as a Member of the European Parliament for the party from 1971 to 1998, and for around 28 years sat in Riksdagen, the Swedish parliament. She campaigned against nuclear power and against Sweden's membership of the European Union.[^1]
 

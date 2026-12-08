@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Judith_Heumann"]
 compared_with: "Chuck_D"
 links_removed: 0
+source_revid: 1386953318
+source_timestamp: "2026-11-21T17:51:23Z"
+source_hash: "9531237a6e1361ddbe6f6a0c9ee197a97445a709fcb743996e0b95f82f6a2f64"
 ---
 **Judith Ellen Heumann** (/ˈhjuːmən/;[^2] December 18, 1947 – March 4, 2023) was an American [disability rights](https://en.wikipedia.org/wiki/Disability_rights_movement) activist, known as the "Mother of the Disability Rights Movement".[^3] She was recognized internationally as a leader in the disability community and was a lifelong civil rights advocate for people with disabilities.[^4] Her work with governments and non-governmental organizations (NGOs), nonprofits, and various other disability interest groups significantly contributed to the development of human rights legislation and policies benefiting children and adults with disabilities. Through her work in the [World Bank](https://en.wikipedia.org/wiki/World_Bank) and the [State Department](https://en.wikipedia.org/wiki/United_States_Department_of_State), Heumann led the mainstreaming of disability rights into international development. Her contributions extended the international reach of the [independent living](https://en.wikipedia.org/wiki/Independent_living) movement.[^5]
 

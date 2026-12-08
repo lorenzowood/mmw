@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Bisoye_Coker_Odusote"]
 compared_with: "Abasi_Ogwime_Braimah"
 links_removed: 0
+source_revid: 1345516952
+source_timestamp: "2026-03-26T13:42:56Z"
+source_hash: "8ca9baabb0de88398b8f7b0bbeebf68f8cdbeaa52639f585ffde6deeef33815f"
 ---
 **Bisoye Coker-Odusote** (born 1984) is a Nigerian engineer who is Chief Executive Officer and Director General of the [National Identity Management Commission](https://en.wikipedia.org/wiki/National_Identity_Management_Commission) (NIMC) of Nigeria. She was previously General Manager of the [Lagos State Infrastructure Maintenance and Regulatory Agency](https://en.wikipedia.org/wiki/Lagos_State_Infrastructure_Maintenance_and_Regulatory_Agency) (LASIMRA).[^1][^2]
 

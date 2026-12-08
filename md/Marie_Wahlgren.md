@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Marie_Wahlgren"]
 compared_with: "Adam_Marttinen"
 links_removed: 0
+source_revid: 1352852093
+source_timestamp: "2026-05-06T16:31:32Z"
+source_hash: "470e5d5fbd1537080c7442d8b84445364175054cfcc0b350e0850c482daab0a0"
 ---
 **Marie Wahlgren** (born 1962) is a [Swedish](https://en.wikipedia.org/wiki/Sweden) academic and [Liberal People's Party](https://en.wikipedia.org/wiki/Liberal_People%27s_Party_%28Sweden%29) [politician](https://en.wikipedia.org/wiki/Politician). She was a [member](https://en.wikipedia.org/wiki/List_of_members_of_the_Swedish_Riksdag) of the [Riksdag](https://en.wikipedia.org/wiki/Parliament_of_Sweden) from 2002 until 2006.
 

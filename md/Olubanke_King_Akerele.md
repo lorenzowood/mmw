@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Olubanke_King_Akerele"]
 compared_with: "Monie_Captan"
 links_removed: 0
+source_revid: 1354884058
+source_timestamp: "2026-05-18T19:37:09Z"
+source_hash: "a4411abea276c8e32a257a978d9aa61e5356c08133e4bd014c2bf8c8848cd84b"
 ---
 **Olubanke King Akerele** (born 11 May 1946) is a [Liberian](https://en.wikipedia.org/wiki/Liberia) politician and diplomat who served as Minister of Foreign Affairs in the cabinet of [Ellen Johnson Sirleaf](https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf) from October 2007 until she resigned on 3 November 2010. She previously served as Minister of Commerce and Industry and worked for over 20 years at the [United Nations](https://en.wikipedia.org/wiki/United_Nations).
 

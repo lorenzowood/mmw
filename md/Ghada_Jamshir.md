@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Ghada_Jamshir"]
 compared_with: "Ali_Khalifa_Al-Kuwari"
 links_removed: 0
+source_revid: 1382551950
+source_timestamp: "2026-10-29T06:00:57Z"
+source_hash: "f4274fc6fcd818c50a5ee8574000309b0fa5ce54e13c4002f0e2919288dce8ef"
 ---
 **Ghada Jamshir** ([Arabic](https://en.wikipedia.org/wiki/Arabic_language): غادة جمشير) is a [Bahraini](https://en.wikipedia.org/wiki/Bahrain) human rights activist who campaigns for the reform of [Sharia](https://en.wikipedia.org/wiki/Sharia) courts in Bahrain and the [Arab States of the Persian Gulf](https://en.wikipedia.org/wiki/Arab_States_of_the_Persian_Gulf). She heads the Women's Petition Committee, which lobbies for a law that would shift jurisdiction over family and women's affairs from Islamic Sharia courts to civil courts. In 2006, *[Time](https://en.wikipedia.org/wiki/Time_%28magazine%29)* magazine identified her as one of four heroes of freedom in the [Arab world](https://en.wikipedia.org/wiki/Arab_world),[^6] and *[Forbes](https://en.wikipedia.org/wiki/Forbes)* magazine selected her as one of the ten most powerful and effective women in the Arab world.[^7]
 

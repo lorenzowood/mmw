@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Susan_T._Sommer"]
 compared_with: "Aaron_Glantz"
 links_removed: 0
+source_revid: 1371396424
+source_timestamp: "2026-08-26T05:37:02Z"
+source_hash: "b1a1d3df01477b7e1442577be054bca148ac208e422909f9fd62ae5eb8d0b875"
 ---
 **Susan Thiemann Sommer** (7 January 1935 – 4 March 2008) was an American music librarian, teacher, editor and music critic. She worked at the [New York Public Library](https://en.wikipedia.org/wiki/New_York_Public_Library) for 40 years, and wrote for the magazine *High Fidelity*.
 

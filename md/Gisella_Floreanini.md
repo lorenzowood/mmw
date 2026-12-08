@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Gisella_Floreanini"]
 compared_with: "Achille_Sannia"
 links_removed: 0
+source_revid: 1350479111
+source_timestamp: "2026-04-22T04:32:33Z"
+source_hash: "3f1f157ba2c56c32abb7cfbe13c96fe625df0d93a00ac758f0afc43b01c02039"
 ---
 Gisella Floreanini (3 April 1906 – 30 May 1993) was an Italian teacher, anti-fascist activist and Communist politician. She served in the [Italian Parliament](https://en.wikipedia.org/wiki/Italian_Parliament) from 1948 to 1958. During the Second World War she joined the partisans in Val d'Ossola and held a cabinet post in the [Partisan Republic of Ossola](https://en.wikipedia.org/wiki/Ossola_Partisan_Republic) in 1944.[^1]
 

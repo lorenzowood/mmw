@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Marufatu_Abiola_Bawuah"]
 compared_with: "Fortunate_Atubiga"
 links_removed: 0
+source_revid: 1347159971
+source_timestamp: "2026-04-05T01:52:25Z"
+source_hash: "af00028ba3ba177a330ad8d48dc8cdd6078d05e0405b717706e92604a9173f1d"
 ---
 **Marufatu Abiola Bawuah** (born 25 September 1968) is a Ghanaian financial executive and businessperson. In 2014, she became managing director and chief executive officer of [United Bank for Africa](https://en.wikipedia.org/wiki/United_Bank_for_Africa), the first woman to hold that position. Her awards include the 2016 Chartered Institute of Marketing Ghana Marketing Woman of the Year and the Finance Personality of the Year Award at the Ghana Accountancy and Finance Awards.[^1][^2][^3][^4][^5]
 

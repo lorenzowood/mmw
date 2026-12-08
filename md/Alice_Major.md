@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Alice_Major"]
 compared_with: "Adam_Gollner"
 links_removed: 0
+source_revid: 1384743147
+source_timestamp: "2026-11-09T22:31:41Z"
+source_hash: "205368989f6042bc9d85508bdfb2621cea714ff938b70cd6273f26c28004de8e"
 ---
 **Alice Major** is a [Canadian](https://en.wikipedia.org/wiki/Canadians) poet, writer and essayist who served as the first [poet laureate](https://en.wikipedia.org/wiki/Poet_laureate) of [Edmonton](https://en.wikipedia.org/wiki/Edmonton), [Alberta](https://en.wikipedia.org/wiki/Alberta).[^1] She has published 12 collections of poetry and two collections of essays on poetry and science. Her work has received multiple awards, most recently an honorary doctorate from the University of Alberta.[^2]
 

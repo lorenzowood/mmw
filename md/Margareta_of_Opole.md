@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Margareta_of_Opole"]
 compared_with: "A._Anwhar_Raajhaa"
 links_removed: 0
+source_revid: 1380802591
+source_timestamp: "2026-10-18T00:33:15Z"
+source_hash: "eba0f0986cd45950f3592f0cda7130e7dece8edbf62655dd71cded812861c77e"
 ---
 **Margareta of Opole** ([Polish](https://en.wikipedia.org/wiki/Polish_language): *Małgorzata*; c. 1412/14 – 15 January 1454) was a [Polish](https://en.wikipedia.org/wiki/Polish_people) princess of the [Opole](https://en.wikipedia.org/wiki/Opole) branch of the [House of Piast](https://en.wikipedia.org/wiki/House_of_Piast). From 1441 until her death she held the Duchy of [Oława](https://en.wikipedia.org/wiki/O%C5%82awa) as her [dower](https://en.wikipedia.org/wiki/Dower). Through her marriage she was Duchess of Oława-[Lubin](https://en.wikipedia.org/wiki/Lubin)-[Chojnów](https://en.wikipedia.org/wiki/Chojn%C3%B3w).
 

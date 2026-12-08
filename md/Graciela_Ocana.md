@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Graciela_Ocaña"]
 compared_with: "Adolfo_Saldías"
 links_removed: 0
+source_revid: 1378384237
+source_timestamp: "2026-10-04T06:21:03Z"
+source_hash: "cc9bb6d978586536d7d7a08c47aed9d75e3a530bba03d4d2336972784ace5f2a"
 ---
 **Graciela Ocaña** (born 16 September 1960) is an Argentine politician and political scientist. She was [Minister of Health](https://en.wikipedia.org/wiki/Ministry_of_Health_%28Argentina%29) in the government of [Cristina Fernández de Kirchner](https://en.wikipedia.org/wiki/Cristina_Fern%C3%A1ndez_de_Kirchner) from 2007 to 2009, served four terms as a [national deputy](https://en.wikipedia.org/wiki/Argentine_Chamber_of_Deputies), and founded the anti-corruption party Public Trust.
 

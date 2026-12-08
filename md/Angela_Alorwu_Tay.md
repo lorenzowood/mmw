@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Angela_Alorwu-Tay"]
 compared_with: "Aaron_Mike_Oquaye"
 links_removed: 0
+source_revid: 1373138501
+source_timestamp: "2026-09-04T06:25:38Z"
+source_hash: "bfbca1560751480f7bdf75b3f9903e265bf7747f5108359aaf36e7934b03d399"
 ---
 **Angela Oforiwa Alorwu-Tay** is a [Ghanaian](https://en.wikipedia.org/wiki/Ghana) politician and member of the [Seventh Parliament of the Fourth Republic of Ghana](https://en.wikipedia.org/wiki/MPs_elected_in_the_Ghanaian_parliamentary_election,_2016). She represents the [Afadjato South](https://en.wikipedia.org/wiki/Afadjato_South) Constituency in the [Volta Region](https://en.wikipedia.org/wiki/Volta_Region) for the [National Democratic Congress (Ghana)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Ghana%29).[^2][^3] She was one of the five women elected out of nine who contested in the Volta Region in the 2016 general elections.[^4]
 

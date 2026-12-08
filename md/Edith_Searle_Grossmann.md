@@ -7,6 +7,9 @@ status: "unreviewed-ai-draft"
 sources: ["https://en.wikipedia.org/wiki/Edith_Searle_Grossmann"]
 compared_with: "Cameron_Brewer"
 links_removed: 0
+source_revid: 1371753878
+source_timestamp: "2026-08-28T07:04:25Z"
+source_hash: "85c98bdd77ecf53ab279f6fab9e8ca1a0d9b7fa0c30a83a9a07cf86266200e12"
 ---
 **Edith Howitt Searle Grossmann** (née Searle, 8 September 1863 – 27 February 1931) was a New Zealand teacher, novelist, journalist and feminist. She taught at Wellington Girls' College, wrote four novels and a biography, contributed essays and criticism to British and New Zealand publications, and campaigned for women's suffrage.
 
