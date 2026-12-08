@@ -25,6 +25,7 @@
 "Denise_Phua": "Denise_Phua",
 "Diablo_Cody": "Diablo_Cody",
 "Diana_Nabatanzi": "Diana_Nabatanzi",
+"Donna_Strickland": "Donna_Strickland",
 "Edith_Searle_Grossmann": "Edith_Searle_Grossmann",
 "Ekaterina_Varnava": "Ekaterina_Varnava",
 "Elena_Corregido": "Elena_Corregido",
@@ -156,6 +157,7 @@
 "denise phua": "Denise_Phua",
 "diablo cody": "Diablo_Cody",
 "diana nabatanzi": "Diana_Nabatanzi",
+"donna strickland": "Donna_Strickland",
 "dorothea steiner": "Dorothea_Steiner",
 "dorthe andersen": "Dorthe_Andersen",
 "edith searle grossmann": "Edith_Searle_Grossmann",
@@ -570,6 +572,11 @@
 "name": "Diana Nabatanzi",
 "kind": "rewrite",
 "qid": "Q76778764"
+},
+"Donna_Strickland": {
+"name": "Donna Strickland",
+"kind": "rewrite",
+"qid": "Q56855591"
 },
 "Dorothea_Steiner": {
 "name": "Dorothea Steiner",
