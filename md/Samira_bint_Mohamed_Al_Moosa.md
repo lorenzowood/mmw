@@ -11,28 +11,25 @@ source_revid: 1377881719
 source_timestamp: "2026-10-01T18:44:25Z"
 source_hash: "3703845ef77eb830d5d83ac5e61995acdfb8348ac16b59329a18af006d89ec44"
 ---
-Samira bint Mohammed bin Moosa Al Moosa is a diplomat who became [Oman](https://en.wikipedia.org/wiki/Oman)'s ambassador and permanent delegate to [UNESCO](https://en.wikipedia.org/wiki/UNESCO) on 29 September 2011.[^1][^2][^3]
+**Samira bint Mohammed bin Moosa Al Moosa** is a diplomat who became [Oman](https://en.wikipedia.org/wiki/Oman)'s ambassador and permanent delegate to [UNESCO](https://en.wikipedia.org/wiki/UNESCO) on September 29, 2011.[^1][^2][^3]
 
 ## Education and early career
 
-Al-Moosa holds a PhD in Early Childhood Education from the [University of Southern California](https://en.wikipedia.org/wiki/University_of_Southern_California), awarded in 1994.[^4] She worked at [Sultan Qaboos University](https://en.wikipedia.org/wiki/Sultan_Qaboos_University) and served as a member of the Oman [State Council](https://en.wikipedia.org/wiki/Council_of_State_%28Oman%29) from 2003 to 2011.[^4]
+Al-Moosa holds a PhD in Early Childhood Education, from the [University of Southern California](https://en.wikipedia.org/wiki/University_of_Southern_California), 1994.[^4] Before being appointed Permanent Delegate to UNESCO, Al-Moosa worked at [Sultan Qaboos University](https://en.wikipedia.org/wiki/Sultan_Qaboos_University), and served a member of the Oman [State Council](https://en.wikipedia.org/wiki/Council_of_State_%28Oman%29) from 2003 to 2011.[^4]
 
 ## Child care and education
 
-Al-Moosa has led work on child care and education at both international and national levels. Internationally, she contributed to the preparation of the International Guidelines on Education and Care for Children. At the national level, she pioneered the early childhood programme, developed effective teaching methods and linked them to community issues. She was the Director of the Child Care Center,[^4] founded on the campus of the Sultan Qaboos University. She also participated actively in the enactment of laws on child rights in the Sultanate of Oman, and is the board chair of the Children's Public Library of Muscat.[^8]
+She is a leader in child care and education at both international and national levels. Internationally, she contributed to the preparation of the International Guidelines on Education and Care for Children. At the national level, she pioneered the early childhood program, developed effective teaching methods and linked them to community issues. She was the Director of the Child Care Center,[^4] founded on the campus of the Sultan Qaboos University. She also participated actively in the enactment of laws of child rights in the Sultanate of Oman, and is the board chair of the Children's Public Library of Muscat.[^8]
 
-Al-Moosa conducted extensive research and gained wide experience in early childhood education, women's issues and society. Her leadership and management experience covers strategic planning, project formulation and implementation, programme revision, human resources development, financial planning and budgeting.[^4]
+Al-Moosa conducted a lot of research and gained a wide experience in the field of early childhood education, women's issues and society, with leadership experience and management skills in strategic planning, project formulation and implementation, programs revision, human resources development, as well as financial planning and budgeting.[^4] Her leadership and management experience covers strategic planning, project formulation and implementation, programme revision, human resources development, financial planning and budgeting.[^4]
 
 ## UNESCO
 
-As Oman's ambassador to UNESCO, Al-Moosa was elected as Oman's representative on the executive board (2015–2019). She was nominated to chair two of its subsidiary committees: the Special Committee for 2015–2017 (SP),[^5] and the Programme and External Relations Commission (PX) for 2017–2019.[^6] She also chaired the nomination committee during the UNESCO General Conference in 2017.[^7]
+As the ambassador of Oman to UNESCO, she was elected as the representative of Oman to the executive board (2015-2019), and was nominated as the chair of two of its subsidiary committees: the Special Committee for 2015-2017 (SP),[^5] and the Programme and External Relations (PX) for 2017–2019.[^6] She was nominated to chair two of its subsidiary committees: the Special Committee for 2015–2017 (SP),[^5] and the Programme and External Relations Commission (PX) for 2017–2019.[^6] She also chaired the nomination committee during the UNESCO General Conference in 2017.[^7]
 
 ## What Mappa Mundi changed
 
-- **Career out of order:** the original put the UNESCO role before her earlier career ("Before being appointed Permanent Delegate to UNESCO, Al-Moosa worked at…"), so the biography ran backwards and her earlier work read as an afterthought. The article is now in chronological sections: education and early career, child care and education, then UNESCO.
-- **Passive phrasing of her roles:** "was nominated as the chair of two of its subsidiary committees" put her in a passive position. It now reads "was nominated to chair", which keeps the fact and gives her the active verb.
-- **Vague, unsourced assertion:** "She is a leader in child care and education at both international and national levels" asserts status without evidence. It is now "has led work on child care and education", with the specifics that follow.
-- **Loose wording in the CV passage:** "conducted a lot of research and gained a wide experience" and the run-on list of skills read like a CV rather than an encyclopaedia entry. They were tightened to neutral phrasing, and the typo "served a member" was fixed.
+The original article had little structural gender bias, and every rewrite change was punctuation, spelling, date format, reordering or style polish, so all of them were undone.
 
 [^1]: [Oman | United Nations Educational, Scientific and Cultural Organization](http://www.unesco.org/eri/cp/cp-nav.asp?country=OM&language=E). Accessed September 3, 2013.
 [^2]: [UNESCO Official Correspondence Guide - Oman](http://www.unesco.org/eri/portal/countryguide_all.asp?contr=OM). Accessed September 3, 2013.

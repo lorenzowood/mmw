@@ -11,31 +11,30 @@ source_revid: 1373138501
 source_timestamp: "2026-09-04T06:25:38Z"
 source_hash: "bfbca1560751480f7bdf75b3f9903e265bf7747f5108359aaf36e7934b03d399"
 ---
-**Angela Oforiwa Alorwu-Tay** is a [Ghanaian](https://en.wikipedia.org/wiki/Ghana) politician and member of the [Seventh Parliament of the Fourth Republic of Ghana](https://en.wikipedia.org/wiki/MPs_elected_in_the_Ghanaian_parliamentary_election,_2016). She represents the [Afadjato South](https://en.wikipedia.org/wiki/Afadjato_South) Constituency in the [Volta Region](https://en.wikipedia.org/wiki/Volta_Region) for the [National Democratic Congress (Ghana)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Ghana%29).[^2][^3] She was one of the five women elected out of nine who contested in the Volta Region in the 2016 general elections.[^4]
+**Angela Oforiwa Alorwu-Tay** is a [Ghanaian](https://en.wikipedia.org/wiki/Ghana) politician and member of the [Seventh Parliament of the Fourth Republic of Ghana](https://en.wikipedia.org/wiki/MPs_elected_in_the_Ghanaian_parliamentary_election,_2016) representing the [Afadjato South](https://en.wikipedia.org/wiki/Afadjato_South) Constituency in the [Volta Region](https://en.wikipedia.org/wiki/Volta_Region) on the ticket of the [National Democratic Congress (Ghana)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Ghana%29).[^2][^3] **Angela Oforiwa Alorwu-Tay** is a [Ghanaian](https://en.wikipedia.org/wiki/Ghana) politician and member of the [Seventh Parliament of the Fourth Republic of Ghana](https://en.wikipedia.org/wiki/MPs_elected_in_the_Ghanaian_parliamentary_election,_2016) representing the [Afadjato South](https://en.wikipedia.org/wiki/Afadjato_South) Constituency in the [Volta Region](https://en.wikipedia.org/wiki/Volta_Region) on the ticket of the [National Democratic Congress (Ghana)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Ghana%29).[^2][^3] She was one of the five women elected out of nine that contested during the 2016 general elections in the Volta Region.[^4]
 
 ## Education
 
-Alorwu-Tay has an honours BA from the [University of Ghana](https://en.wikipedia.org/wiki/University_of_Ghana), a diploma from the West Africa Computer Science Institute and a GCE O-level from Nkonya Secondary School. She also has an MA in Democracy, Governance, Law & Development from the [University of Cape Coast](https://en.wikipedia.org/wiki/University_of_Cape_Coast).[^5]
+She has a (Hons) BA from [University of Ghana](https://en.wikipedia.org/wiki/University_of_Ghana), a diploma from West Africa Computer Science Institute and has a GCE O'level from Nkonya Secondary School. She also has an MA degree in Democracy, Governance, Law & Development from the [University of Cape Coast](https://en.wikipedia.org/wiki/University_of_Cape_Coast).[^5]
 
 ## Employment
 
-Alorwu-Tay was a secretary at Unique Insurance Co. from 1999 to 2003 and a manager at Tahnaf Service from 2004 to 2012. She then served as a District Chief Executive from 2012 to 2016.[^11]
+She served as a secretary Unique Insurance CO. between the period of 1999 to 2003 and as a manager at Tahnaf Service from 2004 to 2012. She then served as a District Chief Executive from 2012 to 2016.[^11]
 
 ## Politics
 
-In 2015, Alorwu-Tay contested and won the NDC parliamentary seat for the Afadjato South Constituency in the Volta Region. She polled 5,138 votes, ahead of Reuben Kornu with 1,419, Kafui Takyi with 1,366, Eben Kay Hodo with 820, Victus Agbesi with 577 and Susie Adoboe with 559.[^9] She advocates action on gender parity in Ghana and has called on the current government to honour its campaign promise of 30% women in its cabinet.[^10]
+**Angela Oforiwa Alorwu-Tay** is a [Ghanaian](https://en.wikipedia.org/wiki/Ghana) politician and member of the [Seventh Parliament of the Fourth Republic of Ghana](https://en.wikipedia.org/wiki/MPs_elected_in_the_Ghanaian_parliamentary_election,_2016) representing the [Afadjato South](https://en.wikipedia.org/wiki/Afadjato_South) Constituency in the [Volta Region](https://en.wikipedia.org/wiki/Volta_Region) on the ticket of the [National Democratic Congress (Ghana)](https://en.wikipedia.org/wiki/National_Democratic_Congress_%28Ghana%29).[^2][^3] In 2015, she contested and won the NDC parliamentary seat for the Afadjato South Constituency in the Volta Region and polled 5,138 votes to beat Reuben Kornu with 1,419 votes, Kafui Takyi −1,366 votes, Eben Kay Hodo – 820 votes, Victus Agbesi with 577 votes and Susie Adoboe with 559 votes.[^9] She also advocates for the gender parity issue Ghana is facing and holds the current government of Ghana to redeem his campaign promise of 30% women in his cabinet.[^10]
 
 ## Personal life
 
-Alorwu-Tay was born on 16 April 1971. She is a Christian.[^6][^7] She is widowed and has two children.[^8]
+Alorwu-Tay was born on 16 April 1971. She is a Christian.[^6][^7] She is widowed with two children.[^8]
 
 ## What Mappa Mundi changed
 
 - **Personal details placed before her career.** The original put "Religion" and "Personal life" (birth date, "widowed with two children") before "Politics" and "Employment". This puts family status ahead of professional achievement, which biographies of male politicians rarely do. Employment now comes first, then politics, with religion and family in a final "Personal life" section.
-- **First-name usage.** The original says "Angela is a Christian" and "Angela Alorwu Tay was born on…", while the rest of the article uses "She". Using a first name is a familiarity not normally applied to men in the same role. These now use the surname, "Alorwu-Tay".
-- **Gendered honorifics for candidates.** The original lists "Mr Reuben Kornu", "Miss Kafui Takyi" and "Miss Susie Adoboe". Marital-status titles are inconsistently applied and add nothing to an election result. They were removed and the results are listed by name only.
-- **Passive or vague phrasing of her career.** The original says "She added on as a District Chief Executive" and "She served as a secretary Unique Insurance CO.". "Added on" understates a senior public office and reads as an afterthought. These were reworded as plainly stated roles with dates, "She then served as a District Chief Executive from 2012 to 2016".
-- **Advocacy framed awkwardly.** The original has "holds the current government of Ghana to redeem his campaign promise of 30% women in his cabinet". It is grammatically unclear and presents her advocacy as a side note about "the gender parity issue Ghana is facing". It now states what she does and what she has called for, with the pronoun tied to the government rather than an unnamed man.
+- **First-name usage.** The original says "Angela is a Christian" and "Angela Alorwu Tay was born on…", while the rest of the article uses "She". Using a first name is a familiarity not normally applied to men in the same role. The first now reads "She is a Christian" and the second uses the surname, "Alorwu-Tay was born on…".
+- **Gendered honorifics for candidates.** The original lists "Mr Reuben Kornu", "Miss Kafui Takyi" and "Miss Susie Adoboe". Marital-status titles are inconsistently applied and add nothing to an election result. They were removed and the candidates are listed by name only.
+- **Passive phrasing of her career.** The original says "She added on as a District Chief Executive". "Added on" understates a senior public office and reads as an afterthought. It now reads "She then served as a District Chief Executive from 2012 to 2016".
 
 [^2]: ["Ghana MPs – List of MPs"](http://www.ghanamps.com/mps/). *GhanaMps*. Retrieved 15 February 2019.
 [^3]: ["Five women from V/R to go to Parliament"](https://www.graphic.com.gh/news/politics/five-women-from-v-r-to-go-to-parliament.html). *[Daily Graphic](https://en.wikipedia.org/wiki/Daily_Graphic_%28Ghana%29)*. Accra, Ghana. 16 December 2016. Retrieved 2 March 2019.

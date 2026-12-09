@@ -11,7 +11,7 @@ source_revid: 1350679266
 source_timestamp: "2026-04-23T09:25:51Z"
 source_hash: "f860f253958e58ca902133eb34b3de4ae08b6c0aec40a09ad808bc3017879720"
 ---
-**Rashmi Jayprakash Arya** is an Indian politician from [Uttar Pradesh](https://en.wikipedia.org/wiki/Uttar_Pradesh). She was elected a [Member of Legislative Assembly](https://en.wikipedia.org/wiki/Uttar_Pradesh_Legislative_Assembly) for the [Mauranipur](https://en.wikipedia.org/wiki/Mauranipur_%28Assembly_constituency%29) Assembly Constituency in [2022](https://en.wikipedia.org/wiki/2022_Uttar_Pradesh_Legislative_Assembly_election).
+**Rashmi Jayprakash Arya** is an Indian politician from [Uttar Pradesh](https://en.wikipedia.org/wiki/Uttar_Pradesh). She won as a [Member of Legislative Assembly](https://en.wikipedia.org/wiki/Uttar_Pradesh_Legislative_Assembly) for [Mauranipur](https://en.wikipedia.org/wiki/Mauranipur_%28Assembly_constituency%29) Assembly Constituency in [2022](https://en.wikipedia.org/wiki/2022_Uttar_Pradesh_Legislative_Assembly_election).
 
 ## Early life
 
@@ -19,17 +19,15 @@ Arya belongs to the [Koli](https://en.wikipedia.org/wiki/Koli_people) caste of [
 
 ## Career
 
-In 2012, Arya was a member of the [Samajwadi party](https://en.wikipedia.org/wiki/Samajwadi_party) and won the [2012 Uttar Pradesh Legislative Assembly election](https://en.wikipedia.org/wiki/Results_of_the_2012_Uttar_Pradesh_Legislative_Assembly_election) by defeating the [Bahujan Samaj Party](https://en.wikipedia.org/wiki/Bahujan_Samaj_Party) candidate.[^6]
+Previously in 2012, she was a member of [Samajwadi party](https://en.wikipedia.org/wiki/Samajwadi_party) and won [2012 Uttar Pradesh Legislative Assembly election](https://en.wikipedia.org/wiki/Results_of_the_2012_Uttar_Pradesh_Legislative_Assembly_election) by defeating the [Bahujan Samaj Party](https://en.wikipedia.org/wiki/Bahujan_Samaj_Party) candidate.[^6]
 
-She won the [2022 Uttar Pradesh legislative assembly election](https://en.wikipedia.org/wiki/2022_Uttar_Pradesh_Legislative_Assembly_election) as a representative of [Apna Dal (S)](https://en.wikipedia.org/wiki/Apna_Dal_%28Sonelal%29),[^3] which is an alliance partner of the [Bharatiya Janata Party](https://en.wikipedia.org/wiki/Bharatiya_Janata_Party). She defeated the [Samajwadi party](https://en.wikipedia.org/wiki/Samajwadi_party) candidate Tilakchandra Ahirwar by a margin of 58,595 votes.[^5] She later joined the BJP.[^4]
+Arya won the [2022 Uttar Pradesh legislative assembly election](https://en.wikipedia.org/wiki/2022_Uttar_Pradesh_Legislative_Assembly_election) as a representative of [Apna Dal (S)](https://en.wikipedia.org/wiki/Apna_Dal_%28Sonelal%29),[^3] which is an alliance partner of the [Bharatiya Janata Party](https://en.wikipedia.org/wiki/Bharatiya_Janata_Party). She defeated the [Samajwadi party](https://en.wikipedia.org/wiki/Samajwadi_party) candidate Tilakchandra Ahirwar by a margin of 58,595 votes.[^5] Later, she joined BJP.[^4]
 
 ## What Mappa Mundi changed
 
-The original has very little gendered bias. It has no spouse, family or appearance material, and it uses her surname after the lead. The changes are minimal and mostly about clarity and chronology.
+- **Fragmented credit for her 2022 win in "Career":** the original reads "She defeated the Samajwadi party candidate. Later, she joined BJP.[^4] Tilakchandra Ahirwar by a margin of 58,595 votes.[^5]". The opponent's name and the margin were cut off from the sentence they belong to, so her victory is left as a subjectless fragment and is not credited to her. I rejoined it as "She defeated the Samajwadi party candidate Tilakchandra Ahirwar by a margin of 58,595 votes.[^5]".
 
-- **Broken sentence in "Career":** the original reads "She defeated the Samajwadi party candidate. Later, she joined BJP.[^4] Tilakchandra Ahirwar by a margin of 58,595 votes.[^5]". The opponent's name and the margin were separated from the sentence they belong to, so her 2022 win is credited incoherently and the citations sit against the wrong claims. I rejoined it as "defeated the Samajwadi party candidate Tilakchandra Ahirwar by a margin of 58,595 votes.[^5]" and moved the BJP move, with [^4], to its own sentence after it.
-- **Career order:** the original ran from 2022 back to "Previously in 2012", which buried her first election win in a trailing clause. I put the 2012 victory first, then 2022 and the later party change, so her career reads as an active, chronological record.
-- **Lead:** "She won as a Member of Legislative Assembly … in 2022" made her single 2022 result the only content. I reworded it as "was elected a Member of Legislative Assembly" so it reads as a standard office-holder lead. I added no facts and left the 2012 win to the body.
+The original has very little gendered bias. There is no spouse, family or appearance material, and it uses her surname. Nearly all the rewrite's changes were style or flow polish and were reverted.
 
 [^1]: ["मुलायम की राह पर उनके समाजवादी चेले | seven members in politics of same family Mauranipur"](https://www.patrika.com/jhansi-news/seven-members-in-politics-of-same-family-mauranipur-13529/). *Patrika News* (in Hindi). 17 February 2016. Retrieved 19 August 2022.
 [^2]: [https://www.indialeader.com/ViewLeader/35661/Saroj-Kureel](https://www.indialeader.com/ViewLeader/35661/Saroj-Kureel)

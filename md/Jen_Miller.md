@@ -11,36 +11,36 @@ source_revid: 1357405765
 source_timestamp: "2026-06-02T12:47:02Z"
 source_hash: "b03b77fd6d4eface4ca3e5402e0dbd5454c0c861c7348748bcb32901e79fe5c5"
 ---
-**Jennifer Miller** (also known as **Saint Reverend Jen** and **Reverend Jen**; born 24 July 1972 in [Silver Spring](https://en.wikipedia.org/wiki/Silver_Spring,_Maryland), [Maryland](https://en.wikipedia.org/wiki/Maryland)) is an American [performer](https://en.wikipedia.org/wiki/Performer), actress, author, [painter](https://en.wikipedia.org/wiki/Painting), [director](https://en.wikipedia.org/wiki/Film_director) and poet based in [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn), New York City.[^1][^2][^3] In 2002 the *Village Voice* named her "Best D.I.Y. Go-Girl" in the category of "Over 21".[^4]
+**Jennifer Miller** (also known as **Saint Reverend Jen** and **Reverend Jen**; born July 24, 1972, in [Silver Spring](https://en.wikipedia.org/wiki/Silver_Spring,_Maryland), [Maryland](https://en.wikipedia.org/wiki/Maryland)) is an American [performer](https://en.wikipedia.org/wiki/Performer), actress, author, [painter](https://en.wikipedia.org/wiki/Painting), [director](https://en.wikipedia.org/wiki/Film_director), and poet residing in [Brooklyn](https://en.wikipedia.org/wiki/Brooklyn), New York City.[^1][^2][^3] In 2002, Miller was named the *Village Voice's* "Best D.I.Y. Go-Girl" in the category of "Over 21".[^4]
 
 ## Early life
 
-Miller was born on 24 July 1972 and raised in Silver Spring, Maryland. Her father worked as a defence attorney and later as a judge, making art in his spare time, and her mother is an immigrant from Scotland. She attended [Albert Einstein High School](https://en.wikipedia.org/wiki/Albert_Einstein_High_School) and [Springbrook High School](https://en.wikipedia.org/wiki/Springbrook_High_School).[^5]
+Miller was born on July 24, 1972, and was raised in Silver Spring, Maryland. Her father worked as a defense attorney and later as a judge, working as an artist in his spare time, and her mother is an immigrant from Scotland. She attended [Albert Einstein High School](https://en.wikipedia.org/wiki/Albert_Einstein_High_School) and [Springbrook High School](https://en.wikipedia.org/wiki/Springbrook_High_School).[^5]
 
 ## Career
 
-After graduating from the [School of Visual Arts](https://en.wikipedia.org/wiki/School_of_Visual_Arts) in 1994, Miller began performing at Faceboy's Open Mic Night at Collective:Unconscious, then located on Avenue B in Manhattan's East Village. When Faceboy's show moved to [Surf Reality](https://en.wikipedia.org/wiki/Surf_Reality), he suggested that Miller host an open mic at Collective:Unconscious, which was reopening on Ludlow Street. Together, Faceboy and Miller created the weekly Wednesday-night "Anti-Slam", which she hosted.[^6] Unlike poetry slams, where poets are judged on a scale of one to ten, every performer at the Anti-Slam received a ten and was called an Art Star. Miller hosted the show at the Ludlow Street location until Collective lost its lease in 2005. She then continued to host it at the Collective Tribeca location and at several other venues, including [Cake Shop](https://en.wikipedia.org/wiki/Cake_Shop_NYC), Mo Pitkins and [Bowery Poetry Club](https://en.wikipedia.org/wiki/Bowery_Poetry_Club).
+After graduating from the [School of Visual Arts](https://en.wikipedia.org/wiki/School_of_Visual_Arts) in 1994, Miller began performing at Faceboy's Open Mic Night at Collective:Unconscious, then located on Avenue B in Manhattan's East Village. When Faceboy's show moved to [Surf Reality](https://en.wikipedia.org/wiki/Surf_Reality), he suggested Miller host an open mic at Collective:Unconscious, which was reopening on Ludlow Street. Together, Faceboy and Miller created the weekly Wednesday night "Anti-Slam", which Miller hosted.[^6] Unlike poetry slams where poets are judged on a scale of one to ten, every performer at the Anti-Slam got a ten, referring to every performer as an Art Star. Miller hosted the show at the Ludlow Street location until Collective lost its lease in 2005. After that, she continued to host it at the Collective Tribeca location followed by several other locations including [Cake Shop](https://en.wikipedia.org/wiki/Cake_Shop_NYC), Mo Pitkins and [Bowery Poetry Club](https://en.wikipedia.org/wiki/Bowery_Poetry_Club).
 
-Throughout the 1990s, Miller collaborated with other performers. She was a cast member of Toolz of the New School, a cable-access comedy show on which she often appeared as Doo-Doo, the fifth Teletubby.[^7] She also performed in Surf Reality's "Grindhouse" shows and at [Luna Lounge](https://en.wikipedia.org/wiki/Luna_Lounge)'s "Eating It" comedy show. During this period she also began making handmade books, including *Sex Symbol for the Insane*, which she sold at [Printed Matter](https://en.wikipedia.org/wiki/Printed_Matter,_Inc.).[^8]
+Throughout the nineties, Miller collaborated with other performers. She was a cast member of Toolz of the New School, a cable access comedy show where she often appeared as Doo-Doo, the fifth teletubby.[^7] She also performed in Surf Reality's "Grindhouse" shows and at [Luna Lounge](https://en.wikipedia.org/wiki/Luna_Lounge)'s "Eating It" comedy show. At this time, she also began making handmade books, including *Sex Symbol for the Insane*, which she sold at [Printed Matter](https://en.wikipedia.org/wiki/Printed_Matter,_Inc.).[^8]
 
-Miller has written several books, including *Elf Girl* (Simon & Schuster, 2011), *Live Nude Elf* (Soft Skull Press, 2009) and *Reverend Jen's Really Cool Neighborhood*. For several years she played Electra Elf in *The Adventures of Electra Elf and Fluffer*, a [low-budget](https://en.wikipedia.org/wiki/Low_budget) [public-access television](https://en.wikipedia.org/wiki/Public-access_television) show that she wrote and produced with [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd).\[8\]
+Miller has written multiple books such as *Elf Girl (Simon & Schuster, 2011), Live Nude Elf* *(Soft Skull Press, 2009)* and *Reverend Jen's Really Cool Neighborhood.* For several years, she played Electra Elf in *The Adventures of Electra Elf and Fluffer*, a [low budget](https://en.wikipedia.org/wiki/Low_budget) [Public-access television](https://en.wikipedia.org/wiki/Public-access_television) show she wrote and produced along with [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd).\[8\]
 
-She founded several projects, including the magazine *Art Star Scene* and [ASS Studios](https://en.wikipedia.org/wiki/ASS_Studios),\[9\] which she co-founded with Courtney Sell. ASS Studios produced several films, including the feature-length *[Satan Hold My Hand](https://en.wikipedia.org/wiki/Satan_Hold_My_Hand)*, which Miller wrote and starred in.
+She founded several projects, such as the magazine *Art Star Scene* and [ASS Studios](https://en.wikipedia.org/wiki/ASS_Studios),\[9\] which she co-founded with Courtney Sell. ASS Studios produced several movies including the feature-length, *[Satan Hold My Hand](https://en.wikipedia.org/wiki/Satan_Hold_My_Hand)*, which Miller wrote and starred in.
 
-In 2000, Miller founded Reverend Jen's Lower East Side Troll Museum, a museum dedicated to the [Troll doll](https://en.wikipedia.org/wiki/Troll_doll), which she ran from her apartment until she was evicted in 2016.\[10\] Following the eviction, she experienced a series of hardships, including a brief period of homelessness, the death of her boyfriend from brain cancer, and the death of her dog.[^9]
+In 2000, Miller founded Reverend Jen's Lower East Side Troll Museum, a museum dedicated to the [Troll doll](https://en.wikipedia.org/wiki/Troll_doll), which she ran from her apartment until she was evicted in 2016.\[10\] Following her eviction, she experienced a series of hardships, including a brief period of homelessness, the death of her boyfriend from brain cancer, and the death of her dog.[^9]
 
-Miller lives in Sheepshead Bay, Brooklyn, where she paints full-time and continues to exhibit her work. Her most recent solo show, *Divine Discontent*, which opened at Dollhaus II in 2021, featured over 30 paintings.
+Miller lives in Sheepshead Bay, Brooklyn where she paints full-time and continues to exhibit her work. Her most recent solo show, *Divine Discontent*, which opened at Dollhaus II in 2021, featured over 30 paintings.
 
 ## Filmography
 
 - *[Satan Hold My Hand](https://en.wikipedia.org/wiki/Satan_Hold_My_Hand)* (2013)
-- *Blood Possession* (short, 2013)
+- *Blood Possession* (short 2013)
 - *The Trachtenburg Family Slideshow Players: Off & On Broadway* (2006)
 - *Electra Elf: The Beginning Parts One & Two* (2005) – directed by [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd)
 - *I Was a Quality of Life Violation* (2004) – directed by [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd)
 - *Lord of the Cockrings* (2002) – directed by [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd)
 - *Thus Spake Zarathustra* (2001) – directed by [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd)
-- *Elf Panties: The Movie* (2001) – directed by [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd), edited by Andreas Troeger
+- *Elf Panties: The Movie* (2001) – – directed by [Nick Zedd](https://en.wikipedia.org/wiki/Nick_Zedd) edited by Andreas Troeger
 - *[Terror Firmer](https://en.wikipedia.org/wiki/Terror_Firmer)* (1999)
 
 ## Bibliography
@@ -53,7 +53,7 @@ Miller lives in Sheepshead Bay, Brooklyn, where she paints full-time and continu
 - *Sex Symbol for the Insane*
 - *Cliff Notes for Sex Symbol for the Insane*
 - *Diary of an Art Star*
-- *Magical Elf Panties: A Coloring Book*
+- *Magical Elf Panties : A Coloring Book*
 - *Elf Panties: Audio-Visual Fun!*
 - *Reverend Jen's Really Cool Neighborhood/Les Misrahi*
 - *Treasuries of the Troll Museum*
@@ -74,11 +74,10 @@ Miller lives in Sheepshead Bay, Brooklyn, where she paints full-time and continu
 
 ## What Mappa Mundi changed
 
-- **First-name usage:** the original repeatedly switched from surnames to forenames: "Together, Faceboy and Jen created…", "Jen hosted the show…", "Jen played Electra Elf", "which Jen wrote and starred in". Biographies refer to men by surname, and mixing the two styles is inconsistent. All references now use "Miller" or "she".
-- **Passive and diffuse credit for her work:** "Faceboy and Jen created the weekly Wednesday night 'Anti-Slam', which Miller hosted" and "She has also acted as the founder for several projects" understate her role. The wording is now more direct ("She founded several projects…", "which she hosted"), and the Anti-Slam sentence credits her as co-creator in the same terms as Faceboy.
-- **Parents ordered ahead of the subject's own story:** the original gave her mother's origin first and described her father's career as a side note. The text now follows a conventional order of father's occupation and mother's origin, and tightens the wording. This is a minor change, because family information in an early-life section is normal.
-- **Personal hardships mixed into the career narrative:** "she experienced a series of hardships, including a brief period of homelessness, the death of her boyfriend… and the death of her dog" sits in the career section and gives a boyfriend's death equal weight with professional events. The facts are kept but tied to the 2016 eviction and the museum's closure. Editors may wish to consider moving them to a separate "Personal life" section.
-- **Minor style fixes:** the lead's secondary award sentence was merged into the first paragraph, "Best D.I.Y. Go-Girl" is now attributed to the publication as an active statement, and inconsistent formatting, spelling and dates were corrected for British English. The original has little structural bias, so changes are otherwise minimal.
+- **First-name usage:** the original repeatedly switched from surnames to forenames: "Together, Faceboy and Jen created…", "Jen hosted the show…", "Jen played Electra Elf", "which Jen wrote and starred in". Biographies refer to men by surname, and mixing the two styles is inconsistent. These references now use "Miller" or "she".
+- **Diffuse credit for her work:** "She has also acted as the founder for several projects" understates her role. It now reads "She founded several projects…", which credits her directly and actively.
+
+The original had little structural gender bias; the only substantive fixes are the first-name usage and one diffuse founder phrase.
 
 [^1]: Vadukul, Alex (2019-01-18). ["Big Hair and Bad Luck: The Hard Times of the Troll Museum"](https://www.nytimes.com/2019/01/18/nyregion/big-hair-and-bad-luck-the-hard-times-of-the-troll-museum.html). *The New York Times*. [ISSN](https://en.wikipedia.org/wiki/ISSN_%28identifier%29) [0362-4331](https://search.worldcat.org/issn/0362-4331). Retrieved 2019-03-02.
 [^2]: Zimmer, Amy. ["Reverend Jen: Art Star for the Masses"](https://journalism.nyu.edu/publishing/archives/portfolio/zimmer/reverend_jen.html). Portfolio (NYU). Retrieved November 8, 2013.

@@ -19,18 +19,17 @@ Corregido was educated at the República de Honduras National School and graduat
 
 ## Local government and national administration
 
-In 1995, Corregido joined the municipal government of [Presidencia Roque Sáenz Peña](https://en.wikipedia.org/wiki/Presidencia_Roque_S%C3%A1enz_Pe%C3%B1a), Chaco, where she headed the Women's Unit until 1996. In July 1999 she led the Chaco section of the pensions team of the national Social Development Ministry, for which she was later a consultant.
+In 1995, Corregido joined the municipal government of [Presidencia Roque Sáenz Peña](https://en.wikipedia.org/wiki/Presidencia_Roque_S%C3%A1enz_Pe%C3%B1a), Chaco, heading the Women's Unit, there until 1996. In July 1999 she led the Chaco section of the pensions team of the national Social Development Ministry, for which she was later a consultant.
 
 ## Party politics and Senate
 
-Corregido served on the national council of the Justicialist Party from 2001 to 2003. In 2005 she was a candidate for provincial deputy, but resigned before the election to work with other sectors making up the Front for Victory. She was elected to the Senate in 2007 on the list of Frente Chaco Merece Más.
+Corregido served on the national council of the Justicialist Party 2001-03 and in 2005 was a candidate for provincial deputy, although she resigned before the election to work with other sectors making up the Front for Victory. Corregido served on the national council of the Justicialist Party 2001-03 and in 2005 was a candidate for provincial deputy, but she resigned before the election to work with other sectors making up the Front for Victory. She was elected to the Senate in 2007 on the list of Frente Chaco Merece Más.
 
 ## What Mappa Mundi changed
 
-- **Little structural bias found.** The original is a short, career-focused biography. It contains no spouse, family, appearance or "first woman" framing, and it refers to her by surname after the first mention, so I left the substance unchanged.
-- **Unstructured text:** The original ran as an unbroken run of paragraphs, with her Senate career (the reason she is notable) mentioned only in the lead and again at the end. I added section headings so that her local government work, national administration role and party and Senate career are easy to find. No facts were added or removed.
-- **"although she resigned before the election":** The wording framed her 2005 candidacy withdrawal as a contradiction. I changed it to "but resigned before the election to work with other sectors", which presents it as a neutral sequence of events. Editors may wish to check this against the sources.
-- **"heading the Women's Unit, there until 1996":** This was awkward and ambiguous phrasing, so I rewrote it as "where she headed the Women's Unit until 1996", making her role active and clear.
+- **Withdrawal framed as a contradiction.** "although she resigned before the election" presented her decision to step down from the 2005 candidacy as at odds with standing. I changed "although" to "but", so it reads as a neutral sequence of events and she is shown choosing to work with other sectors of the Front for Victory. Editors may wish to check this against the sources.
+
+The original is a short, career-focused biography with little structural gender bias: no spouse, family or appearance material, and she is called by surname throughout.
 
 [^1]: Yumpu.com. ["Senadora Elena Mercedes Corregido - Honorable Senado de la ..."](https://www.yumpu.com/es/document/read/42588616/senadora-elena-mercedes-corregido-honorable-senado-de-la-) *yumpu.com* (in Spanish). Retrieved 2021-11-15.
 [^2]: ["Archived copy"](https://web.archive.org/web/20211115042156/https://www.senado.gob.ar/upload/9113.pdf) (PDF). Archived from [the original](https://www.senado.gob.ar/upload/9113.pdf) (PDF) on 2021-11-15. Retrieved 2021-11-15.{{cite web}}: CS1 maint: archived copy as title (link)

@@ -11,11 +11,11 @@ source_revid: 1382006963
 source_timestamp: "2026-10-26T00:50:57Z"
 source_hash: "02f58c1a0d20fa0ca6a548d42e37acc07483e69ae3e312e6d6b9d69521ff50ae"
 ---
-**Ekaterina Vladimirovna Varnava** (born 9 December 1984) is a Russian theatre, film, television and voice actress, television presenter, comedian and choreographer. She is best known as a performer and choreographer on the comedy television show ***[Comedy Woman](https://en.wikipedia.org/wiki/Comedy_Woman)*** (2008–2020).
+**Ekaterina Vladimirovna Varnava** (born 9 December 1984, Moscow, USSR) is a Russian theatre, film, television and voice actress, television presenter, comedian and choreographer. She is best known as a performer and choreographer on the comedy television show ***[Comedy Woman](https://en.wikipedia.org/wiki/Comedy_Woman)*** (2008–2020).
 
 ## Early life and education
 
-Varnava was born on 9 December 1984 in Moscow.[^1] Her father, Vladimir Petrovich Varnava, was a military officer, and her mother, Galina Stepanovna Varnava, was a physician. She has two older brothers, Igor and Alexey.
+Ekaterina Varnava was born on 9 December 1984 in Moscow.[^1] Her father, Vladimir Petrovich Varnava, was a military officer; her mother, Galina Stepanovna Varnava, was a physician. She has two older brothers, Igor and Alexey.
 
 Soon after her birth the family moved to East Germany, where her father was stationed as part of the Group of Soviet Forces in Germany. She lived in Wünsdorf until the age of seven.
 
@@ -31,23 +31,23 @@ Beginning with the 2005 Premier League festival she joined the "Small Nations Te
 
 After participating in the 2006 Sochi festival the "Small Nations Team" was invited to the KVN Higher League, though it was eliminated in the first round. In 2006 Varnava also became champion of the Volga League with "Svoi Sekrety".
 
-After 2007 the "Small Nations Team" effectively disbanded and Varnava performed exclusively with "Svoi Sekrety". The team was invited to the 2007 Higher League season and later moved to the Premier League. Varnava and Maria Kravchenko were central performers of the team. Her final KVN performance took place in 2008 as part of the Moscow national team.[^3]
+After 2007 the "Small Nations Team" effectively disbanded and Varnava performed exclusively with "Svoi Sekrety." The team was invited to the 2007 Higher League season and later moved to the Premier League. Varnava and Maria Kravchenko were central performers of the team. Her final KVN performance took place in 2008 as part of the Moscow national team.[^3]
 
-She also appeared several times on the KVN spin-off programme *Vne Igry* ("Out of the Game") and co-hosted episode No. 15 with Aleksandr Maslyakov Jr. and Maria Kravchenko.[^4]
+She also appeared several times on the KVN spin-off program *Vne Igry* ("Out of the Game") and co-hosted episode No. 15 with Aleksandr Maslyakov Jr. and Maria Kravchenko.[^4]
 
 ### Television
 
-From its debut episode in 2008, Varnava performed on the television show *[Comedy Woman](https://en.wikipedia.org/wiki/Comedy_Woman)*, where she was billed as the show's "[sex symbol](https://en.wikipedia.org/wiki/Sex_symbol)",[^5] and also worked as its choreographer.
+From its debut episode in 2008, Varnava performed on the television show *[Comedy Woman](https://en.wikipedia.org/wiki/Comedy_Woman)*, where she was billed as the show's “[sex symbol](https://en.wikipedia.org/wiki/Sex_symbol),”[^5] and also worked as the show's choreographer.
 
-She co-hosted the morning programme *NTV Utrom* on NTV (August–September 2012) and was among the hosts of the music competition *Battle of Choirs* on Russia-1.
+She co-hosted the morning program *NTV Utrom* on NTV (August–September 2012) and was among the hosts of the music competition *Battle of Choirs* on Russia-1.
 
-From 2014 to 2017 she hosted the Ukrainian programme *Who's on Top?* on [Novyi Kanal](https://en.wikipedia.org/wiki/Novyi_Kanal), replacing Olha Freimut, until she was banned from entering Ukraine for visiting Crimea.[^6] In 2019 the Ministry of Culture of Ukraine added her to a list of individuals considered a threat to national security.[^7]
+From 2014 to 2017 she hosted the Ukrainian program *Who’s on Top?* on [Novyi Kanal](https://en.wikipedia.org/wiki/Novyi_Kanal), replacing Olha Freimut, until she was banned from entering Ukraine due to visiting Crimea.[^6] In 2019 the Ministry of Culture of Ukraine added her to a list of individuals considered a threat to national security.[^7]
 
-She hosted the First Channel project *Dance!* (2015), appeared in the music video for "Lada Sedan" by Rekord Orkestr, and participated in many other entertainment programmes. In 2018 she became co-host of *Songs. Reality* on TNT, and in 2020 co-hosted *Boys & Girls* on Friday! with Aleksandr Gudkov. Since 2020 she has co-hosted the TNT show *Sekret* with Dmitry Khrustalyov.[^8]
+She hosted the First Channel project *Dance!* (2015), appeared in the music video for “Lada Sedan” by Rekord Orkestr, and participated in many other entertainment programs. In 2018 she became co-host of *Songs. Reality* on TNT, and in 2020 co-hosted *Boys & Girls* on Friday! with Aleksandr Gudkov. Since 2020 she has co-hosted the TNT show *Sekret* with Dmitry Khrustalyov.[^8]
 
 ### Theatre
 
-From 2020 to 2022 she starred in the cabaret show *Absolutely Naked* at Crave Theatre.[^11] According to journalist Alyona Zhigalova, Varnava was dismissed from the Crave theatre because of her stance on the [Russian invasion of Ukraine](https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine).[^9]
+From 2020 to 2022 she starred in the cabaret show *Absolutely Naked* at Crave Theatre.[^11] According to journalist Alyona Zhigalova, Varnava was dismissed from the Crave theatre due to her stance on the [Russian invasion of Ukraine](https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine).[^9]
 
 In 2024 she premiered the cabaret show *DRAMA QUEEN* in Cyprus, serving as lead actress, producer and director.[^12]
 
@@ -110,7 +110,7 @@ In 2020 she began a relationship with actor and director [Aleksandr Molochnikov]
 
 - **Career buried under family background:** The original opened "Biography" with "Her father, Vladimir Petrovich Varnava, was a military officer; her mother, Galina Stepanovna Varnava, was a physician", and left her professional work after childhood and schooling. The section is now "Early life and education", with the stage, television and film career grouped under a separate "Career" heading, so that the work is clearly distinguished from the family background.
 - **Personal life mixed into career material:** Her theatre section was interrupted by an unrelated line about her pay ("Her performance fee for corporate events in 2025…"), and the dismissal was told before the role it related to. I reordered the section chronologically (role, then dismissal, then later production, then fee), and moved the "Public stance" section above "Personal life" so the relationships come last.
-- **Passive billing as a "sex symbol":** "performed on the television show *Comedy Woman* as the show's 'sex symbol'" presented an appearance-based label as her role, alongside her choreography work. I reworded it to show that this was how she was billed, keeping the citation, and put the choreography on equal footing as work she did.
+- **Passive billing as a "sex symbol":** "performed on the television show *Comedy Woman* as the show's 'sex symbol'" presented an appearance-based label as her role, alongside her choreography work. I changed it to "where she was billed as the show's 'sex symbol'", which shows that this was how the show marketed her, and kept the citation.
 - **Vague credit for her work:** "participant and choreographer" in the lead understated what she did on a long-running show. I changed it to "performer and choreographer" so that it describes her work actively.
 - **Relationship list as a defining thread:** The "Personal life" section is only a list of partners, and the lead and career sections already name some of them (such as Khrustalyov) as co-hosts. I kept the facts but placed them last. Editors may wish to check whether the dating history of 2012–2019 is needed at all, given the sources.
 

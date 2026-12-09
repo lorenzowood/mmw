@@ -11,33 +11,31 @@ source_revid: 1389351831
 source_timestamp: "2026-12-03T05:49:36Z"
 source_hash: "36f4aefb4d16997ae7c0190392740d4184e4e8b3ad5de0114e9c68be4186068a"
 ---
-**Gloria Anne Borger** (born September 22, 1952)[^1] is an American political pundit, journalist and columnist. She was a senior political analyst for [CNN](https://en.wikipedia.org/wiki/CNN) from 2007 to 2024, appearing on a variety of its programmes, including *[The Situation Room](https://en.wikipedia.org/wiki/The_Situation_Room_with_Wolf_Blitzer)*.[^2]
+**Gloria Anne Borger** (born September 22, 1952)[^1] is an American political pundit, journalist, and columnist. As a senior political analyst for [CNN](https://en.wikipedia.org/wiki/CNN) from 2007 to 2024, she appeared on a variety of their shows, including *[The Situation Room](https://en.wikipedia.org/wiki/The_Situation_Room_with_Wolf_Blitzer)*.[^2]
 
-Borger was previously national political correspondent for [CBS News](https://en.wikipedia.org/wiki/CBS_News), where she appeared on *[Face the Nation](https://en.wikipedia.org/wiki/Face_the_Nation)* and *[60 Minutes II](https://en.wikipedia.org/wiki/60_Minutes_II)*. From 2002 to 2004 she co-anchored [CNBC](https://en.wikipedia.org/wiki/CNBC)'s *Capital Report*.[^2] Before that, she was a [contributing editor](https://en.wikipedia.org/wiki/Contributing_editor) and columnist for *[U.S. News & World Report](https://en.wikipedia.org/wiki/U.S._News_%26_World_Report)* magazine. In 1979, she covered the [Three Mile Island accident](https://en.wikipedia.org/wiki/Three_Mile_Island_accident) for *[Newsweek](https://en.wikipedia.org/wiki/Newsweek)*.
+Borger was previously the national political correspondent for [CBS News](https://en.wikipedia.org/wiki/CBS_News), where she appeared on *[Face the Nation](https://en.wikipedia.org/wiki/Face_the_Nation)* and *[60 Minutes II](https://en.wikipedia.org/wiki/60_Minutes_II)*. From 2002 to 2004, Borger co-anchored [CNBC](https://en.wikipedia.org/wiki/CNBC)'s *Capital Report*.[^2] Prior to that, she was a [contributing editor](https://en.wikipedia.org/wiki/Contributing_editor) and columnist for *[U.S. News & World Report](https://en.wikipedia.org/wiki/U.S._News_%26_World_Report)* magazine. In 1979, Borger covered the [Three Mile Island accident](https://en.wikipedia.org/wiki/Three_Mile_Island_accident) for *[Newsweek](https://en.wikipedia.org/wiki/Newsweek)*.
 
 ## Awards and honors
 
-In 2008, Borger was part of [CNN](https://en.wikipedia.org/wiki/CNN)'s [Peabody Award](https://en.wikipedia.org/wiki/Peabody_Awards)-winning coverage of the [2008 presidential primary](https://en.wikipedia.org/wiki/2008_United_States_presidential_election) campaigns and debates.[^5]
+In 2008, she was part of [CNN](https://en.wikipedia.org/wiki/CNN)'s [Peabody Award](https://en.wikipedia.org/wiki/Peabody_Awards)-winning coverage of the [2008 presidential primary](https://en.wikipedia.org/wiki/2008_United_States_presidential_election) campaigns and debates.[^5]
 
-In 2011, she received an [Emmy](https://en.wikipedia.org/wiki/Emmy_Awards) nomination for "The Odd Couple", a profile of the attorneys [David Boies](https://en.wikipedia.org/wiki/David_Boies) and [Theodore Olson](https://en.wikipedia.org/wiki/Theodore_Olson).[^6]
+In 2011, Borger received an [Emmy](https://en.wikipedia.org/wiki/Emmy_Awards) nomination for "The Odd Couple", which profiled attorneys [David Boies](https://en.wikipedia.org/wiki/David_Boies) and [Theodore Olson](https://en.wikipedia.org/wiki/Theodore_Olson).[^6]
 
-In 2013, she was part of the team awarded a [Primetime Emmy Award](https://en.wikipedia.org/wiki/Primetime_Emmy_Awards) for "Outstanding Live Coverage" for [CNN](https://en.wikipedia.org/wiki/CNN)'s [2012 election](https://en.wikipedia.org/wiki/2012_United_States_presidential_election) night coverage.[^7]
+In 2013, she was part of the team awarded a [Primetime Emmy Award](https://en.wikipedia.org/wiki/Primetime_Emmy_Awards) for "Outstanding Live Coverage" for [CNN](https://en.wikipedia.org/wiki/CNN)'s [2012 election](https://en.wikipedia.org/wiki/2012_United_States_presidential_election) night coverage[^7]
 
-In 2014, she received a National Headliners Award for the programme *Marriage Warriors: Showdown at the Supreme Court*, broadcast on [CNN](https://en.wikipedia.org/wiki/CNN) on March 13, 2013.[^8]
+In 2014, Borger received a National Headliners Award for program *Marriage Warriors: Showdown at the Supreme Court*, broadcast on [CNN](https://en.wikipedia.org/wiki/CNN) on March 13, 2013.[^8]
 
 ## Early life and education
 
-Borger was born on September 22, 1952, in [New Rochelle, New York](https://en.wikipedia.org/wiki/New_Rochelle,_New_York), where she grew up. She graduated from [New Rochelle High School](https://en.wikipedia.org/wiki/New_Rochelle_High_School) in 1970 and from [Colgate University](https://en.wikipedia.org/wiki/Colgate_University) in [Hamilton, New York](https://en.wikipedia.org/wiki/Hamilton,_New_York) in 1974. She was born into a [Jewish](https://en.wikipedia.org/wiki/Jews) family, and her father owned an electrical distribution company named Borger's.[^3][^4]
+Borger was born on September 22, 1952, in [New Rochelle, New York](https://en.wikipedia.org/wiki/New_Rochelle,_New_York) and grew up there. She graduated from [New Rochelle High School](https://en.wikipedia.org/wiki/New_Rochelle_High_School) in 1970 and from [Colgate University](https://en.wikipedia.org/wiki/Colgate_University) in [Hamilton, New York](https://en.wikipedia.org/wiki/Hamilton,_New_York) in 1974. She was born into a [Jewish](https://en.wikipedia.org/wiki/Jews) family, and her father owned an electrical distribution company named Borger's.[^3][^4]
 
 ## Personal life
 
-Borger lives in [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.), with her husband, Lance Morgan, a public relations executive. They have two sons.[^9] One son, Evan, is married to Mary Anne Huntsman, daughter of the politician [Jon Huntsman Jr.](https://en.wikipedia.org/wiki/Jon_Huntsman_Jr.)[^10]
+Borger lives in [Washington, D.C.](https://en.wikipedia.org/wiki/Washington,_D.C.), with her husband, Lance Morgan, a public relations executive. She has two sons.[^9] Her son Evan is married to Mary Anne Huntsman, daughter of politician [Jon Huntsman Jr.](https://en.wikipedia.org/wiki/Jon_Huntsman_Jr.)[^10]
 
 ## What Mappa Mundi changed
 
-- **Career split from its achievements:** The original placed "Early life and education" before "Awards and honors", but the awards were left as a list of passive, team-based credits ("she was part of..."). Sentences now open with Borger as the subject ("Borger was part of...", "she received..."), keeping each achievement personal and active, and the career material now precedes the biographical background.
-- **Career narrated through programmes rather than her role:** "she appeared on a variety of their shows" and "Borger was co-anchor of" were reworded to "She was a senior political analyst... appearing on..." and "she co-anchored", so the lead states what she did rather than where she appeared.
-- **Children and in-laws given prominence:** "She has two sons.[^9] Her son Evan is married to Mary Anne Huntsman, daughter of politician..." gave a son's marriage and her daughter-in-law's father space in her biography. It is retained, since it is sourced, but compressed into the closing Personal life section, with the family sentence tied to the couple ("They have two sons") rather than to her alone. Editors may consider whether the in-law detail is relevant at all.
+- **Passive role-noun for her work.** "Borger was co-anchor of [CNBC](https://en.wikipedia.org/wiki/CNBC)'s *Capital Report*" described her through a role noun rather than her action. It now reads "Borger co-anchored", giving her an active verb as would be used of a man in the same job.
 
 [^1]: [Gloria Borger](http://www.nndb.com/people/113/000123741/) in [NNDB](https://en.wikipedia.org/wiki/NNDB).
 [^2]: ["Gloria Borger"](http://www.cnn.com/CNN/anchors_reporters/borger.gloria.html). *Cable News Network*. Turner Broadcasting System, Inc. Retrieved 8 May 2012.

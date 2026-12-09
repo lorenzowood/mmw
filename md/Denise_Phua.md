@@ -11,17 +11,17 @@ source_revid: 1386341133
 source_timestamp: "2026-11-18T01:07:50Z"
 source_hash: "97dfb1b4b875b91b5a6884d1b5f7511c51dc0bc8421859ed596ab40c601ad040"
 ---
-**Denise Phua Lay Peng**[^1][^2] (born 9 December 1959)[^3] is a Singaporean politician who has served as Mayor of [Central Singapore District](https://en.wikipedia.org/wiki/Central_Singapore_CDC) since 2014. A member of the governing [People's Action Party](https://en.wikipedia.org/wiki/People%27s_Action_Party) (PAP), she has been the [Member of Parliament](https://en.wikipedia.org/wiki/14th_Parliament_of_Singapore) (MP) for the [Kampong Glam](https://en.wikipedia.org/wiki/Kampong_Glam) division of [Jalan Besar GRC](https://en.wikipedia.org/wiki/Jalan_Besar_Group_Representation_Constituency) since 2015.
+**Denise Phua Lay Peng**[^1][^2] (born 9 December 1959)[^3] is a Singaporean politician who has been serving as Mayor of [Central Singapore District](https://en.wikipedia.org/wiki/Central_Singapore_CDC) since 2014. A member of the governing [People's Action Party](https://en.wikipedia.org/wiki/People%27s_Action_Party) (PAP), she has been the [Member of Parliament](https://en.wikipedia.org/wiki/14th_Parliament_of_Singapore) (MP) representing the [Kampong Glam](https://en.wikipedia.org/wiki/Kampong_Glam) division of [Jalan Besar GRC](https://en.wikipedia.org/wiki/Jalan_Besar_Group_Representation_Constituency) since 2015.
 
-After working in the private sector for two decades, she became a full-time special needs volunteer before entering politics. She became president of the [Autism Resource Centre](https://en.wikipedia.org/wiki/Autism_Resource_Centre_%28Singapore%29) and co-founded [Pathlight School](https://en.wikipedia.org/wiki/Pathlight_School).
+In 2005, Phua left the corporate world to be a full-time special needs volunteer.[^4][^5] She became the president of the [Autism Resource Centre](https://en.wikipedia.org/wiki/Autism_Resource_Centre_%28Singapore%29) and co-founded [Pathlight School](https://en.wikipedia.org/wiki/Pathlight_School).
 
-As an MP, Phua has focused on developing programmes for disabled people and special needs communities in Singapore. She is a member of both the [Government Parliamentary Committees](https://en.wikipedia.org/wiki/Parliament_of_Singapore) (GPC) for Education and Social and Family Development.
+As an MP, she has focused on developing programmes for disabled people and special needs communities in Singapore. She is a member of both the [Government Parliamentary Committees](https://en.wikipedia.org/wiki/Parliament_of_Singapore) (GPC) for Education and Social and Family Development.
 
 ## Early life and career
 
 Phua attended Balestier Girls' Primary School,[^4] [Raffles Girls' School](https://en.wikipedia.org/wiki/Raffles_Girls%27_School) and [Hwa Chong Junior College](https://en.wikipedia.org/wiki/Hwa_Chong_Junior_College)[^2] before graduating from the [National University of Singapore](https://en.wikipedia.org/wiki/National_University_of_Singapore) (NUS) with a [Bachelor of Arts](https://en.wikipedia.org/wiki/Bachelor_of_Arts) degree in English. She went on to complete a [Master of Business Administration](https://en.wikipedia.org/wiki/Master_of_Business_Administration) degree at [Golden Gate University](https://en.wikipedia.org/wiki/Golden_Gate_University).[^2][^5]
 
-In a career spanning two decades, Phua held management positions at [Hewlett-Packard](https://en.wikipedia.org/wiki/Hewlett-Packard) and the Wuthelam Group. She then founded a regional leadership training firm, the Centre of Effective Leadership.[^2]
+In a career spanning two decades, she held management positions at [Hewlett-Packard](https://en.wikipedia.org/wiki/Hewlett-Packard) and the Wuthelam Group. She then founded a regional leadership training firm, the Centre of Effective Leadership.[^2]
 
 ## Volunteer work
 
@@ -29,9 +29,9 @@ In 2005, Phua left the corporate world to be a full-time special needs volunteer
 
 Phua is also the co-founder[^13] and former acting principal[^10] of [Pathlight School](https://en.wikipedia.org/wiki/Pathlight_School), the first [special school](https://en.wikipedia.org/wiki/Special_school) for autistic children in Singapore.[^10] The school offers mainstream curriculum and life skills education to its students.[^9][^14] A believer in helping autistic people realise their potential and integrate into society,[^9][^15] Phua helped develop many of the school's programmes.[^16] These include employability skills training through a student-run café,[^17] specialised [vocational training](https://en.wikipedia.org/wiki/Vocational_training),[^15] and satellite classes where Pathlight students mix with mainstream students.[^16] In four years, enrolment increased tenfold[^18] and the school attracted media attention for its impact on students.[^14][^15]
 
-Phua also founded WeCAN, a charity which helps caregivers of autistic people and offers early intervention programmes for autistic preschoolers.[^5][^9]
+She subsequently founded WeCAN, a charity which helps caregivers of autistic people and offers early intervention programmes for autistic preschoolers.[^5][^9]
 
-Phua continues to supervise two charities – [Autism Resource Centre (Singapore)](https://en.wikipedia.org/wiki/Autism_Resource_Centre_%28Singapore%29) and Autism Association (Singapore) – and two special schools – [Pathlight School](https://en.wikipedia.org/wiki/Pathlight_School) and Eden School.[^12]
+Continuing her volunteer efforts, Phua continues to supervise two charities – [Autism Resource Centre (Singapore)](https://en.wikipedia.org/wiki/Autism_Resource_Centre_%28Singapore%29) and Autism Association (Singapore), and two special schools – [Pathlight School](https://en.wikipedia.org/wiki/Pathlight_School) and Eden School.[^12]
 
 ## Political career
 
@@ -50,10 +50,8 @@ Phua was appointed Mayor of Central Singapore District in 2014 for a three-year 
 
 ## What Mappa Mundi changed
 
-- **Motherhood framing the volunteer career:** The original opened the "Volunteer work" section with "Phua's son was diagnosed with autism at the age of three… As Phua consulted professionals and did research on how to help him, she thought about how she could help other autistic children." This places family and a child's diagnosis ahead of her professional and charitable achievements, and casts her work as a response to motherhood. I removed this passage from the opening of the section, leaving the section to open with her own decision to leave the corporate world. This did cost the fact about her son's diagnosis and her research, which I had to leave out to avoid reordering it into a career-led account. Editors may wish to restore it, sourced and placed later (for example, after the Pathlight material), as a short, neutral sentence.
-- **Passive credit and weak lead wording:** "Prior to entering politics, she is a full-time special needs volunteer" was ungrammatical and vague about her agency. I rewrote it as an active, chronological sentence ("After working in the private sector for two decades, she became a full-time special needs volunteer before entering politics"). Likewise "has been serving as" and "representing" were simplified to plain active verbs.
+- **Motherhood framing the volunteer career:** The original opened the "Volunteer work" section with "Phua's son was diagnosed with autism at the age of three… As Phua consulted professionals and did research on how to help him, she thought about how she could help other autistic children." This places family and a child's diagnosis ahead of her professional and charitable achievements, and casts her work as a response to motherhood. I removed this passage from the opening of the section, so the section now opens with her own decision to leave the corporate world. This cost the fact about her son's diagnosis and her research. Editors may wish to restore it, sourced and placed later (for example, after the Pathlight material), as a short, neutral sentence.
 - **Possessive framing of residents:** "to meet the needs of her residents" casts a public office-holder's constituents as personal property in a way not typical of men's biographies. It now reads "the needs of residents".
-- **Ordering of WeCAN:** The original placed the founding of WeCAN as a consequence of her son's diagnosis. Without that causal framing, it is now a standalone fact about her founding of a charity, placed after her Pathlight work.
 
 [^1]: [Chinese](https://en.wikipedia.org/wiki/Simplified_Chinese_characters): 潘丽萍; [Pe̍h-ōe-jī](https://en.wikipedia.org/wiki/Pe̍h-ōe-jī): *Phoaⁿ Lē-phêng*; [pinyin](https://en.wikipedia.org/wiki/Pinyin): *Pān Lìpíng*
 [^2]: "[Denise Phua Lay Peng](http://www.pap.org.sg/images_06candidates/pdf_dennisphua.pdf)", Candidate Profiles, People's Action Party, Retrieved on 28 October 2008. [Archived](https://web.archive.org/web/20061210024206/http://www.pap.org.sg/images_06candidates/pdf_dennisphua.pdf) 10 December 2006 at the [Wayback Machine](https://en.wikipedia.org/wiki/Wayback_Machine)

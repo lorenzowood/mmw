@@ -11,47 +11,46 @@ source_revid: 1389048176
 source_timestamp: "2026-12-01T14:11:41Z"
 source_hash: "ccbbd8e2adb404160815250c4192ae227c9cb2382e116424708e6c44bc35b89b"
 ---
-**Han Seong-sook** ([Korean](https://en.wikipedia.org/wiki/Korean_language): 한성숙; born 20 June 1967) is a South Korean business executive and politician[^1] who has served as the [Prime Minister of South Korea](https://en.wikipedia.org/wiki/Prime_minister_of_South_Korea) since 2026.[^2] She was chief executive officer (CEO) of [Naver Corporation](https://en.wikipedia.org/wiki/Naver_Corporation) from 2017 to 2021 and [Minister of SMEs and Startups](https://en.wikipedia.org/wiki/Ministry_of_SMEs_and_Startups) from 2025 to 2026. She is the first business executive to become prime minister,[^18] and the second woman to hold the office, after [Han Myeong-sook](https://en.wikipedia.org/wiki/Han_Myeong-sook) in 2006.[^17]
+**Han Seong-sook** ([Korean](https://en.wikipedia.org/wiki/Korean_language): 한성숙; born 20 June 1967) is a South Korean business executive and politician[^1] who has served as the [Prime minister of South Korea](https://en.wikipedia.org/wiki/Prime_minister_of_South_Korea) since 2026.[^2] She was previously the [chief executive officer](https://en.wikipedia.org/wiki/Chief_executive_officer) (CEO) of [Naver Corporation](https://en.wikipedia.org/wiki/Naver_Corporation) from 2017 to 2021 and served as the [Minister of SMEs and startups](https://en.wikipedia.org/wiki/Ministry_of_SMEs_and_Startups) from 2025 to 2026. She is the first business executive to become prime minister,[^18] and the second woman to hold the office, after [Han Myeong-sook](https://en.wikipedia.org/wiki/Han_Myeong-sook) in 2006.[^17]
 
 ## Early life and education
 
-Han was born on 20 June 1967 in [Gyeonggi Province](https://en.wikipedia.org/wiki/Gyeonggi_Province). She received a [Bachelor's degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) in English Literature from [Sookmyung Women's University](https://en.wikipedia.org/wiki/Sookmyung_Women%27s_University) in 1989.[^3]
+Han Seong-sook was born on 20 June 1967 in [Gyeonggi Province](https://en.wikipedia.org/wiki/Gyeonggi_Province). She received a [Bachelor's degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) in English Literature from [Sookmyung Women's University](https://en.wikipedia.org/wiki/Sookmyung_Women%27s_University) in 1989.[^3]
 
-## Career
+### Early career
 
 ### Early career
 
 In 1989, Han began working as a reporter at [Mincom](https://en.wikipedia.org/wiki/Mincom_%28company%29). She later reported for PC Line. In 1995, she led public relations for Nanum Technology.[^4][^1][^3]
 
-### Empas and Naver
+### Naver
 
-In 1997, Han was a founding member of [Empas](https://en.wikipedia.org/wiki/Empas),[^4] one of South Korea's most popular [search engines](https://en.wikipedia.org/wiki/Search_engine) in the early 2000s, and led its search business.[^5] After Empas was sold to [SK Communications](https://en.wikipedia.org/wiki/SK_Communications) in 2007,[^6] she took executive roles at [Naver](https://en.wikipedia.org/wiki/Naver), then operating as [NHN Corporation](https://en.wikipedia.org/wiki/NHN_Corporation).[^3]
+In 1997, Han was a founding member of [Empas](https://en.wikipedia.org/wiki/Empas),[^4] one of South Korea's most popular [search engines](https://en.wikipedia.org/wiki/Search_engine) in the early 2000s, and led its search business.[^5] After Empas was sold to [SK Communications](https://en.wikipedia.org/wiki/SK_Communications) in 2007,[^6] Han began to serve in executive roles at [Naver](https://en.wikipedia.org/wiki/Naver) under its original incarnation as [NHN Corporation](https://en.wikipedia.org/wiki/NHN_Corporation).[^3]
 
-In 2017, Han, then a vice president,[^7] became CEO of Naver Corporation after Kim Sang-hun stepped down. As CEO, she led the development of [Naver Pay](https://en.wikipedia.org/wiki/Naver_Pay) and [V Live](https://en.wikipedia.org/wiki/V_Live) and Naver's acquisition of [Wattpad](https://en.wikipedia.org/wiki/Wattpad).[^8][^9]
+In 2017, Han, a vice president at the time,[^7] became CEO of Naver Corporation after Kim Sang-hun stepped down from the role. As CEO, she led the development of [Naver Pay](https://en.wikipedia.org/wiki/Naver_Pay) and [V Live](https://en.wikipedia.org/wiki/V_Live) and Naver's acquisition of [Wattpad](https://en.wikipedia.org/wiki/Wattpad).[^8][^9]
 
-In 2021, Han stepped down as CEO after a Naver employee committed suicide, citing [workplace bullying](https://en.wikipedia.org/wiki/Workplace_bullying) as the motive,[^5][^10] and was replaced by Choi Soo-yeon.[^11] She later led Naver's expansion in [Europe](https://en.wikipedia.org/wiki/Europe).[^12]
+In 2021, Han stepped down as CEO after a Naver employee committed suicide, citing [workplace bullying](https://en.wikipedia.org/wiki/Workplace_bullying) as the motive,[^5][^10] and was replaced by Choi Soo-yeon.[^11] Han later led Naver's expansion in [Europe](https://en.wikipedia.org/wiki/Europe).[^12]
 
 ### Prime minister
 
-On 7 June 2026, President [Lee Jae Myung](https://en.wikipedia.org/wiki/Lee_Jae_Myung) nominated Han to succeed [Kim Min-seok](https://en.wikipedia.org/wiki/Kim_Min-seok_%28politician%29) as prime minister.[^13] Preparation for her confirmation hearing began on 8 June.[^14] The two-day hearing was held on 25 and 26 June.[^15]
+On 7 June 2026, President [Lee Jae Myung](https://en.wikipedia.org/wiki/Lee_Jae_Myung) nominated Han to succeed [Kim Min-seok](https://en.wikipedia.org/wiki/Kim_Min-seok_%28politician%29) as [Prime Minister](https://en.wikipedia.org/wiki/Prime_Minister_of_South_Korea).[^13] Preparation for her confirmation hearing began on 8 June.[^14] The two-day confirmation hearing was held on 25 and 26 June.[^15]
 
-On 30 June 2026, the [National Assembly](https://en.wikipedia.org/wiki/National_Assembly_%28South_Korea%29) confirmed Han as prime minister, with 166 votes in favour and one invalid vote. The [People Power Party](https://en.wikipedia.org/wiki/People_Power_Party) boycotted the vote.[^16] Her term began on 1 July 2026, following President Lee's approval of the Assembly's appointment.[^19]
+On 30 June 2026, Han was confirmed as prime minister by the [National Assembly](https://en.wikipedia.org/wiki/National_Assembly_%28South_Korea%29), with 166 votes in favor and one invalid vote. The [People Power Party](https://en.wikipedia.org/wiki/People_Power_Party) boycotted the vote.[^16] Her term as prime minister began on 1 July 2026, following the approval of National Assembly's appointment by President Lee.[^19]
 
-Since taking office, Han has made AI transformation a central government priority, expanding AI-based government systems and increasing the use of public data for AI development. She has also pushed for greater investment in AI and advanced industries, while seeking to remove regulations that could hinder technological innovation.[^20][^21]
+Since taking office on 1 July 2026, Han has focused her tenure on making AI transformation a central government priority, expanding AI-based government systems and increasing the use of public data for AI development. She has also pushed for greater investment in AI and advanced industries, while seeking to remove regulations that could hinder technological innovation.[^20][^21]
 
-Han has additionally prioritised economic stability and inflation control, directing the government to closely monitor prices of essential goods and respond to pressures from high oil prices, a weaker won and rising consumer costs.[^22]
+Han has additionally prioritized economic stability and inflation control, directing the government to closely monitor prices of essential goods and respond to pressures from high oil prices, a weaker won and rising consumer costs.[^22]
 
 ## Recognition
 
-From 2017 to 2021, *[Fortune](https://en.wikipedia.org/wiki/Fortune_%28magazine%29)* included Han on its "Most Powerful Women International" list.[^23][^24][^5] In 2018, *[Forbes](https://en.wikipedia.org/wiki/Forbes)* listed her in "The Emergent 25 Asia's Latest Star Businesswomen".[^25]
+From 2017 to 2021, *[Fortune](https://en.wikipedia.org/wiki/Fortune_%28magazine%29)* included Han on its "Most Powerful Women International" list.[^23][^24][^5] In 2018, Han was listed on *[Forbes](https://en.wikipedia.org/wiki/Forbes)*' "The Emergent 25 Asia's Latest Star Businesswomen" list.[^25]
 
 ## What Mappa Mundi changed
 
 - **Gender-marked descriptor in the lead:** the original called her "a South Korean businesswoman and politician". Men in the same roles are "businessmen" far less often than "business executives", so the gendered term was replaced with "business executive".
-- **"First woman" claim misattached:** the original said "She is the first woman to hold the position since [Han Myeong-sook]… in 2006, 20 years prior", which is confusing, since it is the second woman, not a "first". The lead now says "the second woman to hold the office, after Han Myeong-sook", and her more distinctive distinction, first business executive to become prime minister, comes first.
-- **Gender marking of her CEO role:** "As the company's first female CEO, Han lead the development of…" put her sex ahead of her actions and carried a typo ("lead"). It now reads "As CEO, she led the development of…", which credits her actively and personally. The "first female CEO" claim was dropped, as the lead already covers the gendered milestone and the original gave no separate citation for it.
+- **"First woman" claim misattached:** the original said "She is the first woman to hold the position since Han Myeong-sook… in 2006, 20 years prior", which is confusing, since she is the second woman, not a "first". The lead now says "the second woman to hold the office, after Han Myeong-sook", and her more distinctive distinction, first business executive to become prime minister, comes first.
+- **Gender marking of her CEO role:** "As the company's first female CEO, Han lead the development of…" put her sex ahead of her actions. It now reads "As CEO, she led the development of…", which credits her actively and personally. The "first female CEO" claim was dropped, as the lead already covers the gendered milestone.
 - **Duplicated gender milestone in the appointment section:** "She became the second female prime minister in South Korean history…" repeated the lead. It was removed from the body, since the lead now carries it with its citation.
-- **Structure and wording:** the original placed "Early career", "Naver" and "Appointment" under "Early life and education". They now sit under a separate "Career" heading, and the "Tenure" subsection was merged into "Prime minister". "Focused her tenure on" was changed to "has made", which is more direct.
 
 [^1]: 이규연 (27 September 2021). ["\[Who Is ?\] 한성숙 네이버 대표이사"](https://www.businesspost.co.kr/BP?command=article_view&num=251690). *비즈니스포스트* (in Korean). Retrieved 22 April 2025.
 [^2]: ["South Korea parliament confirms former Naver CEO Han Seong-sook as prime minister"](https://www.reuters.com/world/asia-pacific/south-korea-parliament-confirms-former-naver-ceo-han-seong-sook-prime-minister-2026-06-30/). Reuters. Retrieved 1 July 2026.

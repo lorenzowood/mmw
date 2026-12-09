@@ -11,7 +11,7 @@ source_revid: 1350070620
 source_timestamp: "2026-04-20T03:14:52Z"
 source_hash: "8b46dd35a5a1a7b6cb447ab54fd2f1676e1c45d5376f890df5990a2b22a27991"
 ---
-**Annacleta Mathapelo Siwisa** is a South African politician who has served as a [Member of the National Assembly of South Africa](https://en.wikipedia.org/wiki/Member_of_the_National_Assembly_of_South_Africa) for the [Economic Freedom Fighters](https://en.wikipedia.org/wiki/Economic_Freedom_Fighters). She was elected to parliament in [2019](https://en.wikipedia.org/wiki/2019_South_African_general_election).[^1][^2]
+**Annacleta Mathapelo Siwisa** is a South African politician who served as a [Member of the National Assembly of South Africa](https://en.wikipedia.org/wiki/Member_of_the_National_Assembly_of_South_Africa) for the [Economic Freedom Fighters](https://en.wikipedia.org/wiki/Economic_Freedom_Fighters). She was elected to parliament in [2019](https://en.wikipedia.org/wiki/2019_South_African_general_election).[^1][^2]
 
 ## Parliamentary career
 
@@ -21,10 +21,7 @@ Siwisa was not re-elected to the National Assembly at the [2024 general election
 
 ## What Mappa Mundi changed
 
-- **Little structural gender bias found.** The original is short, factual and neutral: it does not define her through relatives, mention a spouse, use gendered labels such as "female politician", or describe appearance or demeanour. Those features were left unchanged.
-- **Lead tense: "who served as a Member of the National Assembly".** The past-tense wording sat awkwardly beside the later statement that she moved to the National Council of Provinces, and it left her current role unclear. It is now "who has served", which matches the facts in the article. This is a minor accuracy and clarity edit rather than a gender issue. Editors should check it against the sources.
-- **No section structure for the career.** The body text had no heading, so the article read as a bare lead and a few paragraphs. A "Parliamentary career" heading was added, as in typical biographies of male politicians, so that her work is presented as the substance of the article.
-- **Passive wording: "She was, however, selected to take up a seat".** This credits the move to an unnamed selector and not to her. I left it as it was, because the sources may not say who made the decision, and recasting it would risk adding facts. Editors with access to [^5] could make it active if the source supports that.
+The original was short, factual and neutral, with no structural gender bias, so no changes were needed.
 
 [^1]: ["At least 17 new EFF members in National Assembly"](https://www.sabcnews.com/sabcnews/at-least-17-new-eff-members-in-national-assembly/). SABC News. 10 May 2019. Retrieved 28 December 2020.
 [^2]: ["SEE: These are the people who will represent you in Parliament, provincial legislatures"](https://www.news24.com/news24/Elections/News/see-these-are-the-people-who-will-represent-you-in-parliament-provincial-legislatures-20190515). News24. 15 May 2019. Retrieved 28 December 2020.

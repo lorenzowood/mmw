@@ -19,7 +19,7 @@ Omar was born on 16 June 1998 in [Machghara](https://en.wikipedia.org/wiki/Machg
 
 ## Career
 
-Omar began her journalism career working for the satellite news channel Al Mayadeen. She focused on national and regional politics, including the [2022 Lebanese general election](https://en.wikipedia.org/wiki/2022_Lebanese_general_election) and the [2023 Turkish presidential](https://en.wikipedia.org/wiki/2023_Turkish_presidential_election) and [parliamentary elections](https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election). She produced the news programme *Fekra* (lit. 'Idea'), which aired on Al Mayadeen.[^2]
+Omar began her journalism career working for the satellite news channel Al Mayadeen. She focused on national and regional politics, including the [2022 Lebanese general election](https://en.wikipedia.org/wiki/2022_Lebanese_general_election) and the [2023 Turkish presidential](https://en.wikipedia.org/wiki/2023_Turkish_presidential_election) and [parliamentary elections](https://en.wikipedia.org/wiki/2023_Turkish_parliamentary_election). Omar produced the news programme *Fekra* (lit. 'Idea'), which aired on Al Mayadeen.[^2]
 
 ## Death
 
@@ -29,9 +29,7 @@ Omar was killed on 21 November 2023 alongside videographer Rabih al-Maamari duri
 
 ## What Mappa Mundi changed
 
-- The original article shows little structural gender bias: it has no relationship-defined lead, no spouse or family material, no gendered descriptors, and no appearance language, and it refers to the subject as "Omar" throughout. Changes were therefore kept minimal.
-- "Omar produced the news programme *Fekra*": this repeated the surname as the subject of a sentence immediately after another "Omar" sentence. It was changed to "She produced…" for smoother prose, with no change of meaning. This is a style adjustment, not a correction of bias.
-- No other wording was altered, so the facts, links and citations are unchanged. Editors may still wish to check the lead's inconsistency with the body (the lead says the strike was "while reporting on the [Gaza war]", whereas the Death section says the [Israel–Hezbollah conflict]); this is an accuracy question, not a gender-bias one.
+The original article shows little structural gender bias: it has no relationship-defined lead, no spouse or family material, no gendered descriptors and no appearance language, and it refers to the subject as "Omar" throughout, so no changes were needed.
 
 [^1]: ["7 معلومات عن المراسلة فرح عمر بعد استشهادها في لبنان.. قصفوها أثناء عملها"](https://sa24.co/article/770198138/7-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D8%A9-%D9%81%D8%B1%D8%AD-%D8%B9%D9%85%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF%D9%87%D8%A7-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%82%D8%B5%D9%81%D9%88%D9%87%D8%A7-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1.html). *sa24.co* (in Arabic). 21 November 2023. [Archived](https://web.archive.org/web/20251116115835/https://sa24.co/article/770198138/7-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D8%A9-%D9%81%D8%B1%D8%AD-%D8%B9%D9%85%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF%D9%87%D8%A7-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%82%D8%B5%D9%81%D9%88%D9%87%D8%A7-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1.html) from the original on 16 November 2025. Retrieved 16 November 2025.
 [^2]: Maarouf, Mary (21 November 2023). ["من هي فرح عمر مراسلة الميادين؟.. إليك معلومات كاملة"](https://web.archive.org/web/20231121203757/https://etisalatna.com/%D9%81%D8%B1%D8%AD-%D8%B9%D9%85%D8%B1/). *Etisalna* (in Arabic). Archived from [the original](https://etisalatna.com/%D9%81%D8%B1%D8%AD-%D8%B9%D9%85%D8%B1/) on 21 November 2023. Retrieved 16 November 2025.

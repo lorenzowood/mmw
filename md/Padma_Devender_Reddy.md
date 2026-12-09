@@ -11,7 +11,7 @@ source_revid: 1376677831
 source_timestamp: "2026-09-25T16:34:34Z"
 source_hash: "215a46de9169379aff0589da0702d65755149a7b18f36a763296cfe7b9c1567f"
 ---
-**Padma Devender Reddy** (born 6 January 1969) is an Indian politician and advocate. She was the [1st Deputy Speaker of the Telangana Legislative Assembly](https://en.wikipedia.org/wiki/List_of_speakers_of_the_Telangana_Legislative_Assembly) from 12 June 2014 to 16 January 2019 and Member of the Telangana Legislative Assembly for [Medak constituency](https://en.wikipedia.org/wiki/Medak_%28Assembly_constituency%29) from 2 June 2014 to 3 December 2023.[^2] She belongs to the [Bharat Rashtra Samithi](https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi) and is a former MLA for Ramayampet assembly constituency.[^3][^4] She appears regularly in television political debates and is known for her oratory.
+**Padma Devender Reddy** (born 6 January 1969) is an Indian politician and advocate. She was the [1st Deputy Speaker of Telangana Legislative Assembly](https://en.wikipedia.org/wiki/List_of_speakers_of_the_Telangana_Legislative_Assembly) from 12 June 2014 to 16 January 2019 and Member of the Telangana Legislative Assembly from [Medak constituency](https://en.wikipedia.org/wiki/Medak_%28Assembly_constituency%29) from 2 June 2014 to 3 December 2023.[^2] She is a former MLA from Ramayampet assembly constituency.[^3][^4] She regularly appears on political debates on Television and is known for good oratory skills.
 
 ## Early life
 
@@ -19,27 +19,25 @@ Reddy was born in KammarkhanPeta, [Karimnagar](https://en.wikipedia.org/wiki/Kar
 
 ## Career
 
-Reddy practised as an advocate in the Ranga Reddy district court and the Andhra Pradesh High Court before entering active politics. She took an active part in the [Telangana movement](https://en.wikipedia.org/wiki/Telangana_movement) and entered politics after the TRS was formed in 2001.
+She was a practising advocate in the Ranga Reddy district court and Andhra Pradesh High Court before entering active politics. She actively participated in the [Telangana movement](https://en.wikipedia.org/wiki/Telangana_movement) and entered politics after the TRS was formed in 2001.
 
 ### Political career
 
-Reddy joined the TRS at its inception in April 2001. She was elected ZPTC Member from Ramayampet to Medak Zilla Parishad in the 2001 local body elections and served as floor leader of the TRS party. After the formation of the TRS, she won with a margin of 12,000 votes.
+Reddy joined at the inception in April 2001. She was elected as ZPTC Member from Ramayampet to Medak Zilla Parishad in 2001 local body elections and served as floor leader of the TRS party. After the formation of TRS party, she won with a large margin of 12,000 votes.
 
-She was MLA for the same constituency from 2004 to 2009. She lost the 2009 general election.
+She was an MLA from 2004–09 from the same constituency. She lost the election in 2009 general elections.
 
-She was suspended from the TRS in 2009 and contested as a rebel. She rejoined the TRS in 2010.[^5] In the 2014 general election she won the Medak assembly constituency again, defeating the actress [Vijayashanti](https://en.wikipedia.org/wiki/Vijayashanti).
+She was suspended from the TRS party in 2009 and contested as a rebel. She joined TRS again in 2010.[^5] She won again as MLA in 2014 General elections from Medak assembly constituency defeating actress, [Vijayashanti](https://en.wikipedia.org/wiki/Vijayashanti).
 
 ### Deputy Speaker
 
-On 12 June 2014, Reddy was elected unanimously as Deputy Speaker of the Telangana State Legislative Assembly, becoming the first Deputy Speaker in the newly created state of [Telangana](https://en.wikipedia.org/wiki/Telangana).[^6][^7]
+On 12 June 2014, Reddy was elected unanimously as Deputy Speaker of the Telangana State Legislative Assembly, becoming the First Deputy Speaker in the newly created state of [Telangana](https://en.wikipedia.org/wiki/Telangana). [^6][^7]
 
 ## What Mappa Mundi changed
 
-- **Gendered, unevidenced praise:** The original said she "is known for good oratory skills" and "regularly appears on political debates on Television". This is promotional, uncited phrasing. It was tightened to neutral wording ("is known for her oratory"), and the point on television appearances was kept as a plain statement.
 - **First-name usage:** The original repeatedly used "Padma Devender Reddy" in full in the body text, where biographies of male politicians would use the surname after the first mention. The body now uses "Reddy".
-- **Missing occupation in the lead:** The lead described her only as "an Indian politician", although she was a practising advocate before politics. The lead now also names her profession, as for male politicians with legal careers.
-- **Defining a woman by her opponent's glamour:** The original wrote that she won "defeating actress, [Vijayashanti]". The wording is now a plain "the actress Vijayashanti", and the sentence is reframed so that Reddy's own victory is the subject.
-- **Passive or vague agency:** "She did her schooling … and did her BA and LLB" and "She was an MLA" understated her actions. Both were reworded into direct, active statements ("attended … and gained", "practised as an advocate").
+- **Missing occupation in the lead:** The lead described her only as "an Indian politician", although she was a practising advocate before politics. The lead now also names her profession, so it opens with her work.
+- **Passive or vague agency in education:** "She did her schooling … and did her BA and LLB" understated her actions. It now reads "attended … and gained", a direct, active statement.
 
 [^2]: ["First Women deputy speaker in Telangana Legislative Assembly"](http://www.telangananewspaper.com/m-padma-devender-reddy-profile/). TelanganaNewsPaper. 6 January 2017.
 [^3]: ["TRS cracks whip, three suspended"](http://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/TRS-cracks-whip-three-suspended/article16609038.ece). 4 April 2009. [Archived](https://web.archive.org/web/20231029193547/https://www.thehindu.com/todays-paper/tp-national/tp-andhrapradesh/TRS-cracks-whip-three-suspended/article16609038.ece) from the original on 29 October 2023 – via www.thehindu.com.

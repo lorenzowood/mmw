@@ -11,20 +11,17 @@ source_revid: 1372661440
 source_timestamp: "2026-09-01T17:56:42Z"
 source_hash: "f769ed6e2039a17e17215a544ff7cd3795f146d498984a1b18e0e3856efcad42"
 ---
-**Margarita Tsomou** (born 2 July 1977 in [Thessaloniki](https://en.wikipedia.org/wiki/Thessaloniki)) is a Greek-German [dramaturgist](https://en.wikipedia.org/wiki/Dramaturgist), curator, performance artist, dancer and activist. She is an editor of the pop feminist *Missy Magazine*, professor of contemporary theatre praxis at [Osnabrück University of Applied Sciences](https://en.wikipedia.org/wiki/Osnabr%C3%BCck_University_of_Applied_Sciences)[^1] and curator for theory and discourse at the theatre and performance centre [Hebbel am Ufer](https://en.wikipedia.org/wiki/Hebbel_am_Ufer) in [Berlin](https://en.wikipedia.org/wiki/Berlin).[^2]
+**Margarita Tsomou** (born 2 July 1977 in [Thessaloniki](https://en.wikipedia.org/wiki/Thessaloniki)) is a Greek-German [dramaturgist](https://en.wikipedia.org/wiki/Dramaturgist), curator, performance artist, dancer and activist. She is an editor of pop feminist *Missy Magazine*, professor for contemporary theatre praxis at [Osnabrück University of Applied Sciences](https://en.wikipedia.org/wiki/Osnabr%C3%BCck_University_of_Applied_Sciences)[^1] and curator for theory and discourse at theatre and performance center [Hebbel am Ufer](https://en.wikipedia.org/wiki/Hebbel_am_Ufer) in [Berlin](https://en.wikipedia.org/wiki/Berlin).[^2]
 
 ## Career
 
-Tsomou graduated from [HafenCity University Hamburg](https://en.wikipedia.org/wiki/HafenCity_University_Hamburg).[^3][^4] Her work included helping to organise the worldwide movement [2011 Occupy Athens](https://en.wikipedia.org/wiki/Anti-austerity_movement_in_Greece).[^5] In October 2018, she organised the stage programme of the Indivisible demonstration in Berlin. She is part of the artistic-activist group Schwabinggrad Ballet.[^6][^7]
+Tsomou graduated from the [HafenCity University Hamburg](https://en.wikipedia.org/wiki/HafenCity_University_Hamburg).[^3][^4] As part of her work, she helped organize the worldwide movement [2011 Occupy Athens](https://en.wikipedia.org/wiki/Anti-austerity_movement_in_Greece).[^5] In October 2018, she organized the stage program of demonstration Indivisible in Berlin. She is part of the artistic-activist group Schwabinggrad Ballet .[^6][^7]
 
-Tsomou works mainly on queer feminism and sexuality, political art and performance theory.[^8] Her work has appeared in *[Die Zeit](https://en.wikipedia.org/wiki/Die_Zeit)*, *taz*, *[Spex](https://en.wikipedia.org/wiki/Spex_%28magazine%29)*, *[Frankfurter Rundschau](https://en.wikipedia.org/wiki/Frankfurter_Rundschau)*, *WDR* and *SWR*.[^6][^9]
+Tsomou works mainly on queer feminism and sexuality, political art and performance theory.[^8] Her work has appeared in *[Die Zeit](https://en.wikipedia.org/wiki/Die_Zeit), taz, [Spex](https://en.wikipedia.org/wiki/Spex_%28magazine%29), [Frankfurter Rundschau](https://en.wikipedia.org/wiki/Frankfurter_Rundschau), WDR* and *SWR* .[^6][^9]
 
 ## What Mappa Mundi changed
 
-- **Little structural bias found.** The original has no spouse, family or appearance language, and she is already referred to by surname, so the text was left largely intact. The edits below are minimal.
-- **Vague, passive framing of her role:** "As part of her work, she helped organize the worldwide movement 2011 Occupy Athens". "Helped organize" and the unspecified "work" understate her involvement and leave it unclear what the role was. It has been recast as "Her work included helping to organise…", which is more direct. The source supports no more detail, so none was added.
-- **Fragmented structure that separated her career from her output:** the original "Life" section split related career facts across three short paragraphs, with her organising role, group membership and thematic focus loosely arranged. The heading is now "Career", the education, activism and stage-programme facts are combined into one paragraph, and the focus and publications follow.
-- **Formatting and style slips:** the publication list ran several outlets together in one italic span ("*Die Zeit, taz, Spex, Frankfurter Rundschau, WDR* and *SWR* ."), and there were stray spaces before full stops ("Schwabinggrad Ballet ."). Each outlet is now italicised separately and the spacing is corrected. "Professor for" was changed to "professor of", and "theatre and performance center" to British "centre".
+The original had little structural gender bias, with no spouse, family or appearance language and surname usage already in place, so all the rewrite's changes were undone.
 
 [^1]: ["Personensuche | Hochschule Osnabrück"](https://www.hs-osnabrueck.de/de/personensuche/az-item/tsomou-myropi-margarita/).
 [^2]: ["HAU Hebbel am Ufer Berlin - Team"](https://www.hebbel-am-ufer.de/ueber-uns/team/).

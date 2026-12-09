@@ -11,68 +11,66 @@ source_revid: 1389353233
 source_timestamp: "2026-12-03T06:00:28Z"
 source_hash: "205fe713b2cd6608961ae194706cfd1881172435bc2430a846bb920ffab74c80"
 ---
-**Judith Adem Owigar** (born 1985) is a Kenyan technology entrepreneur and activist, known for promoting [gender diversity](https://en.wikipedia.org/wiki/Gender_diversity) in the African technology sector. She is co-founder and president of AkiraChix, an organisation that aims to empower women through technology, and founder of JuaKali Workforce, a platform that connects young people to short-term jobs in Kenya's informal sector.[^1][^2][^3][^4][^5][^6] She also works as a consultant for UN-Habitat.
+**Judith Adem Owigar** (born 1985) is a Kenyan tech entrepreneur and activist, known for promoting [gender diversity](https://en.wikipedia.org/wiki/Gender_diversity) in the African technology sector. She is also the co-founder and president of AkiraChix, an organization aimed at empowering women through technology and founder of JuaKali Workforce, a platform that connects youth to short term jobs in Kenya's informal sector.[^1][^2][^3][^4][^5][^6] In addition, Owigar works with UN-Habitat as a consultant on major issues.
 
-## Education
+### Educational background
 
-Owigar was born and raised in Kenya. She developed an interest in technology and engineering at a young age and pursued computer science at university.[^7] She earned a [Bachelor of Science](https://en.wikipedia.org/wiki/Bachelor_of_Science) degree in computer science from the [University of Nairobi](https://en.wikipedia.org/wiki/University_of_Nairobi) in 2008, and a [Master of Science](https://en.wikipedia.org/wiki/Master_of_Science) in Applied Computing, also from the University of Nairobi, in 2016.[^8][^9]
+Owigar was born and raised in Kenya. She developed an interest in technology and engineering at a young age and pursued computer science at the university level.[^7] She earned a [Bachelor of Science](https://en.wikipedia.org/wiki/Bachelor_of_Science) degree in computer science from the [University of Nairobi](https://en.wikipedia.org/wiki/University_of_Nairobi) in 2008, and a [Master of Science](https://en.wikipedia.org/wiki/Master_of_Science) in Applied Computing, also from the University of Nairobi, in 2016.[^8][^9]
 
 ## Career
 
-Owigar began her career as a tech support specialist at Turnkey Africa. In 2008 she moved to Ibid Labs as a developer. From 2009 to 2012 she worked at the Japanmn Center for Conflict Prevention, where she played a key role in developing databases and web applications used for the project Somalia and the Great Lakes region.[^10] By 2012 she had founded Juakali, a platform designed to link skilled workers in Kenya's informal sector with employment opportunities in construction and other industries.[^11][^12][^13][^14][^15][^16] In 2016 she served as an ICT advisor for the Urban Basic Services Branch of the [United Nations Human Settlements Programme](https://en.wikipedia.org/wiki/United_Nations_Human_Settlements_Programme) (UN-Habitat). She has held board positions with several organisations, including the Swedish Program for ICT in Developing Regions (SPIDER), Lumen Labs and the Africa WeTech Leadership Council. She currently works as Smart and Electric Mobility Consultant for UN-Habitat, where she tackles issues regarding climate change, rapid urbanisation and the integration of technology into sustainable development.[^17][^18][^19][^20][^21]
+Owigar began her career as a tech support specialist at Turnkey Africa. In 2008, she transitioned to Ibid Labs as a developer. From 2009 to 2012 she worked at the Japanmn Center for Conflict Prevention, where she played a key role in developing databases and web applications used for the project Somalia and the Great Lakes region.[^10] By 2012, she founded Juakali, a platform designed to link skilled workers in Kenya's informal sector with employment opportunities in construction and other industries.[^11][^12][^13][^14][^15][^16] In 2016, she served as an ICT advisor for the Urban Basic Services Branch of the [United Nations Human Settlements Programme](https://en.wikipedia.org/wiki/United_Nations_Human_Settlements_Programme) (UN-Habitat). She has held board positions with several organizations, including the Swedish Program for ICT in Developing Regions (SPIDER), Lumen Labs, and the Africa WeTech Leadership Council. She currently works as Smart and Electric Mobility Consultant for UN-Habitat where she tackles issues regarding climate change, rapid urbanization, and the integration of technology into sustainable development.[^17][^18][^19][^20][^21]
 
 ### AkiraChix
 
-In 2010 Owigar co-founded AkiraChix, a non-profit organisation aimed at increasing women's representation in technology, with Angela Lungati, Linda Kamau and Marie Githinji.[^22][^3] As operations director, she led the organisation's first research on Kenyan girls' and women's attitudes towards technology and designed its mentorship programme, which paired mentors with participants in its training programmes.[^23][^24] Her decision to start AkiraChix was influenced by global figures such as the former Yahoo chief executive [Marissa Mayer](https://en.wikipedia.org/wiki/Marissa_Mayer) and, later, by local pioneers such as Juliana Rotich.[^25]
+In 2010, Owigar co-founded AkiraChix--a non-profit organisation aimed at increasing women's representation in technology, with Angela Lungati, Linda Kamau, and Marie Githinji.[^22][^3] As the operations director, she led the organization's first research on Kenyan girls' & Women's attitudes towards technology and designed AkiraChix's mentorship program, which paired mentors with participants in the organization's training programs.[^23][^24] Her decision to start AkiraChix was influenced by global figures like former Yahoo CEO [Marissa Mayer](https://en.wikipedia.org/wiki/Marissa_Mayer), and soon local pioneers like Juliana Rotich.[^25]
 
 ### codeHive
 
-CodeHive is a one-year residential programme created by AkiraChix for motivated young women aged 18 to 24 from under-resourced communities. It includes full financial assistance and an internship opportunity, and prepares participants for technology-based employment and leadership roles. Applicants must meet a number of requirements to be accepted.[^26][^27]
+CodeHive is a one-year residential program created by AkiraChix for young, motivated women between the ages of 18 and 24 years who come from under-resourced communities. This program includes full financial assistance, an opportunity at an internship, along with preparing recipients for technology-based employment and leadership roles. There are many requirements applicants must meet to be accepted into the program.[^26][^27]
 
-### Funding and partnerships
+### Funding and Partnerships
 
-Owigar secured over $800,000 in grant funding and developed partnerships between AkiraChix and funding organisations such as [InfoDev](https://en.wikipedia.org/wiki/InfoDev), GitLab Foundation, the US Embassy in Kenya, [Safaricom](https://en.wikipedia.org/wiki/Safaricom) and the [Swedish International Development Cooperation Agency](https://en.wikipedia.org/wiki/Swedish_International_Development_Cooperation_Agency) (SIDA).[^28][^29][^30][^31][^32]
+Owigar secured over $800,000 in grant funding and developed partnerships between AkiraChix and funding organizations such as [InfoDev](https://en.wikipedia.org/wiki/InfoDev), GitLab Foundation, the US Embassy in Kenya, [Safaricom](https://en.wikipedia.org/wiki/Safaricom), and the [Swedish International Development Cooperation Agency](https://en.wikipedia.org/wiki/Swedish_International_Development_Cooperation_Agency) (SIDA).[^28][^29][^30][^31][^32]
 
 #### GitLab Foundation
 
-The GitLab Foundation lists AkiraChix as a grantee of its Powering Economic Opportunity programme, with $125,000 awarded to support the codeHive programme. The funding is intended to expand on-the-job training and increase access for young women to find employment after graduation.[^33][^34]
+The GitLab Foundation lists AkiraChix as a grantee for their Powering Economic Opportunity program, with $125,000 awarded to support their codeHive program. The funding is intended for expanding on-the-job training and increasing access for young women to find employment after graduation.[^33][^34]
 
 #### InfoDev
 
-On 1 May 2011 [InfoDev](https://en.wikipedia.org/wiki/InfoDev), a global innovation programme of the World Bank, awarded a grant to AkiraChix. The total funding was $53,000, with approximately $41,000 for technical assistance. Part of the grant agreement was to promote collaboration and innovation in the mobile sphere, and to strengthen the organisation's operations and training initiatives.[^35]
+On May 1, 2011, InfoDev, a global innovation program of the World Bank, awarded a grant to AkiraChix. Their total amount of funding was summed up to $53,000, with approximately $41,000 being for technical assistance. A part of this grant agreement was to promote collaboration and innovation in the mobile sphere, along with strengthening the organization’s operations and training initiatives.[^35]
 
 #### Patrick J McGovern Foundation
 
-In 2022 the Patrick J McGovern Foundation awarded a grant to AkiraChix to support its mission of strengthening technology education and workforce development from K-12 through secondary education. The foundation awarded $150,000 to help continue and advance the organisation's technology training and mentorship for young women from Africa.[^36]
+In 2022, the Patrick J McGovern Foundation awarded a grant to AkiraChix to support its mission of strengthening technology education and increasing workforce development from K-12 through secondary education. The foundation awarded a sum of $150,000 to AkiraChix to help continue and advance their technology training and mentorship to young women from Africa.[^36]
 
 #### Steele Foundation for Hope
 
-The Steele Foundation for Hope's main mission is to provide access to resources and education for people in need worldwide through advances in technology and engineering. In 2023 the foundation invested $1 million in AkiraChix to help expand its programme to more students across Africa.[^37]
+The Steele Foundation for Hope's main mission is to provide access to resources and education for people in need worldwide through advances in technology and engineering. In 2023, the foundation delivered an investment of $1 million to AkiraChix to help expand its program to more students across Africa.[^37]
 
 ### Challenges
 
-Despite support from organisations, AkiraChix faced challenges. According to InfoDev, the major challenges were limited administrative resources compared with growing requirements, and the roles and resources the organisation needed.[^35] Owigar says that she initially felt pressure to prove herself among male innovators, but notes positive changes over time.
+Despite support from organizations, AkiraChix faced challenges. According to InfoDev, major challenges that AkiraChix faced were surrounding limited administrative resources compared to growing requirements and the necessary roles and resources AkiraChix needed.[^35] Owigar says that she initially felt pressure to prove herself among male innovators, but notes positive changes over time.
 
 ## Awards and recognition
 
-Owigar has been a keynote speaker at the [Grace Hopper Celebration of Women in Computing](https://en.wikipedia.org/wiki/Grace_Hopper_Celebration_of_Women_in_Computing) and the [Global Entrepreneurship Summit](https://en.wikipedia.org/wiki/Global_Entrepreneurship_Summit), where she shared the stage with the former US president [Barack Obama](https://en.wikipedia.org/wiki/Barack_Obama) and the former Kenyan president [Uhuru Kenyatta](https://en.wikipedia.org/wiki/Uhuru_Kenyatta).[^38] In 2014 Forbes named her one of Africa's "10 Female Tech Founders to Watch".[^39]
+Owigar has been a keynote speaker at the [Grace Hopper Celebration of Women in Computing](https://en.wikipedia.org/wiki/Grace_Hopper_Celebration_of_Women_in_Computing) and the [Global Entrepreneurship Summit](https://en.wikipedia.org/wiki/Global_Entrepreneurship_Summit), where she shared the stage with former US president [Barack Obama](https://en.wikipedia.org/wiki/Barack_Obama) and former Kenyan president, [Uhuru Kenyatta](https://en.wikipedia.org/wiki/Uhuru_Kenyatta).[^38] In 2014 Forbes named her one of Africa's '10 Female Tech Founders to Watch.[^39]
 
 Her awards and recognition include:
 
 - [CNN](https://en.wikipedia.org/wiki/CNN)'s 10 African Voices to Follow on Twitter
-- East Africa Acumen Fellow, 2015[^40]
-- Change Agent [ABIE Award](https://en.wikipedia.org/wiki/AnitaB.org)[^41][^42]
-- Focus Fellow, 2014[^43]
-- Top 40 Under 40 [Women in Kenya](https://en.wikipedia.org/wiki/Women_in_Kenya)[^44]
-- Seacom's women in tech sector[^45]
+- East Africa Acumen Fellow – 2015.[^40]
+- Change Agent [ABIE Award](https://en.wikipedia.org/wiki/AnitaB.org).[^41][^42]
+- Focus Fellow – 2014.[^43]
+- Top 40 Under 40 [Women in Kenya](https://en.wikipedia.org/wiki/Women_in_Kenya).[^44]
+- Seacom's women in tech sector.[^45]
 
 ## What Mappa Mundi changed
 
-- **First-name usage:** the original switched between "Owigar" and "Judith" ("Later Judith earned…", "Judith began her career…", "Judith alongside Angela Lungati…", "Judith secured over $800,000…", "Judith has been a keynote speaker…"). Biographies of men use the surname consistently, and first names read as informal or diminishing. All mentions now use "Owigar".
-- **Achievements framed passively or vaguely:** "Judith's inspirations for starting AkiraChix was influenced by…" put her motivations in the abstract and was ungrammatical. It now says "Her decision to start AkiraChix was influenced by…". "Judith alongside Angela Lungati, Linda Kamau, and Marie Githinji co-founded" was reworded so that she is the clear subject of the founding.
-- **Vague lead:** "Owigar works with UN-Habitat as a consultant on major issues" was vague and tacked on, with "She is also…" understating her founder roles. The lead now states her roles directly and plainly, with the UN-Habitat role stated simply as consultancy.
-- **Inflated or loose wording about her work:** "an organization aimed at empowering women through technology" and "Their total amount of funding was summed up to $53,000" were awkward and unencyclopaedic. They were tightened, and "tech entrepreneur" became "technology entrepreneur".
-- **Gender-marked recognition:** the Forbes title "10 Female Tech Founders to Watch" is a quoted award name, so it was kept. The "Challenges" section gives her experience of "pressure to prove herself among male innovators" in the first person's framing. It now attributes this clearly as something Owigar says, rather than stating it as her "acknowledging" a shortcoming.
+- **First-name usage:** the original switched between "Owigar" and "Judith" ("Judith began her career…", "Judith has held board positions…", "Judith alongside Angela Lungati…", "Judith secured over $800,000…", "Judith has been a keynote speaker…"). Biographies of men use the surname consistently, and first names read as informal or diminishing. These mentions now use "Owigar" or "she".
+- **Achievements framed passively or vaguely:** "Judith's inspirations for starting AkiraChix was influenced by…" put her motivations in the abstract and gave her no agency. It now says "Her decision to start AkiraChix was influenced by…". "Judith alongside Angela Lungati, Linda Kamau, and Marie Githinji co-founded" was reworded so that Owigar is the clear subject of the founding.
+- **Reactive framing of her experience:** "Owigar acknowledges that there was an initial pressure to prove herself among male innovators" framed her account as an admission. It now reads "Owigar says that she initially felt pressure to prove herself among male innovators", attributing it plainly as her own statement.
 
 [^1]: ["Acumen Academy"](https://www.acumenacademy.org/). *Acumen Academy*. Retrieved 2025-12-01.
 [^2]: ["Judith Owigar - The startup story of a visionary Kenyan techpreneur working to make a huge impact by nurturing the talents of women in technology"](https://www.lionessesofafrica.com/blog/2015/11/18/the-startup-story-of-judith-owigar). *Lionesses of Africa*. 2015-11-18. Retrieved 2024-09-17.

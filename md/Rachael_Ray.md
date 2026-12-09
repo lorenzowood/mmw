@@ -11,13 +11,13 @@ source_revid: 1388601643
 source_timestamp: "2026-11-29T00:14:45Z"
 source_hash: "2bdcdb075a05e820e5c4761af41d7631d8b79aa383b04d45f660cd8f77b6b09b"
 ---
-**Rachael Domenica Ray** (born August 25, 1968) is an American cook,[^4] television personality, businesswoman and author. She hosted the [syndicated](https://en.wikipedia.org/wiki/Television_syndication) daily talk and lifestyle programme *[Rachael Ray](https://en.wikipedia.org/wiki/Rachael_Ray_%28talk_show%29)*.[^5] Her other programmes include *[30 Minute Meals](https://en.wikipedia.org/wiki/30_Minute_Meals)*, *[Rachael Ray's Tasty Travels](https://en.wikipedia.org/wiki/Rachael_Ray%27s_Tasty_Travels)*, *[$40 a Day](https://en.wikipedia.org/wiki/%2440_a_Day)*, *Rachael Ray's Week in a Day*, and the reality formats *[Rachael vs. Guy: Celebrity Cook-Off](https://en.wikipedia.org/wiki/Rachael_vs._Guy:_Celebrity_Cook-Off)* and *[Rachael Ray's Kids Cook-Off](https://en.wikipedia.org/wiki/Rachael_Ray%27s_Kids_Cook-Off)*. Ray has written several cookbooks based on the *30 Minute Meals* concept and launched a magazine, *[Every Day with Rachael Ray](https://en.wikipedia.org/wiki/Every_Day_with_Rachael_Ray)*, in 2006. Her television shows have won three [Daytime Emmy Awards](https://en.wikipedia.org/wiki/Daytime_Emmy_Awards).
+**Rachael Domenica Ray** (born August 25, 1968) is an American cook,[^4] television personality, businesswoman, and author. She hosted the [syndicated](https://en.wikipedia.org/wiki/Television_syndication) daily talk and lifestyle program *[Rachael Ray](https://en.wikipedia.org/wiki/Rachael_Ray_%28talk_show%29)*.[^5] Her other programs include *[30 Minute Meals](https://en.wikipedia.org/wiki/30_Minute_Meals)*, *[Rachael Ray's Tasty Travels](https://en.wikipedia.org/wiki/Rachael_Ray%27s_Tasty_Travels)*, *[$40 a Day](https://en.wikipedia.org/wiki/%2440_a_Day)*, *Rachael Ray's Week in a Day*, and the reality format shows *[Rachael vs. Guy: Celebrity Cook-Off](https://en.wikipedia.org/wiki/Rachael_vs._Guy:_Celebrity_Cook-Off)* and *[Rachael Ray's Kids Cook-Off](https://en.wikipedia.org/wiki/Rachael_Ray%27s_Kids_Cook-Off)*. Ray has written several cookbooks based on the *30 Minute Meals* concept, and launched a magazine, *[Every Day with Rachael Ray](https://en.wikipedia.org/wiki/Every_Day_with_Rachael_Ray)*, in 2006. Ray's television shows have won three [Daytime Emmy Awards](https://en.wikipedia.org/wiki/Daytime_Emmy_Awards).
 
 ## Early life and education
 
-Ray was born in [Glens Falls, New York](https://en.wikipedia.org/wiki/Glens_Falls,_New_York), to Elsa Providenza Scuderi and James Claude Ray.[^6] Her mother's ancestry is [Sicilian](https://en.wikipedia.org/wiki/Sicily) and her father's is French, Scottish and Welsh.[^2][^7][^8][^9]
+Rachael Domenica Ray was born in [Glens Falls, New York](https://en.wikipedia.org/wiki/Glens_Falls,_New_York), the daughter of Elsa Providenza Scuderi and James Claude Ray.[^6] Her mother's ancestry is [Sicilian](https://en.wikipedia.org/wiki/Sicily) and her father is French, Scottish, and Welsh.[^2][^7][^8][^9]
 
-When Ray was eight, her family moved to [Lake George, New York](https://en.wikipedia.org/wiki/Lake_George_%28town%29,_New_York). Her mother managed restaurants in New York's [Capital District](https://en.wikipedia.org/wiki/Capital_District,_New_York), including the Lake George [Howard Johnson's](https://en.wikipedia.org/wiki/Howard_Johnson%27s) restaurant, located near the former [Gaslight Village](https://en.wikipedia.org/wiki/Gaslight_Village) amusement park, which attracted many entertainers.[^7] Ray briefly worked at Sutton's Marketplace in [Queensbury, New York](https://en.wikipedia.org/wiki/Queensbury,_New_York), and later offered to do commercials for the business. She continued to promote the establishment, especially its cider donuts and grilled raisin bread. She graduated from Lake George High School.[^10][^11][^12][^13][^14]
+When Ray was eight years old, her family moved to [Lake George, New York](https://en.wikipedia.org/wiki/Lake_George_%28town%29,_New_York). Her mother managed restaurants in New York's [Capital District](https://en.wikipedia.org/wiki/Capital_District,_New_York), including the Lake George [Howard Johnson's](https://en.wikipedia.org/wiki/Howard_Johnson%27s) restaurant, located near the former [Gaslight Village](https://en.wikipedia.org/wiki/Gaslight_Village) amusement park, which attracted many entertainers.[^7] Ray also briefly worked at Sutton's Marketplace in [Queensbury, New York](https://en.wikipedia.org/wiki/Queensbury,_New_York), and later offered to do commercials for the business. She continued to promote the establishment, especially their cider donuts and grilled raisin bread. She graduated from Lake George High School.[^10][^11][^12][^13][^14]
 
 ## Career
 
@@ -27,39 +27,39 @@ In 1995, Ray moved to New York City.[^15] She worked first at the [Macy's](https
 
 Moving back to the [Adirondacks](https://en.wikipedia.org/wiki/Adirondack_Mountains), Ray managed Mister Brown's Pub at [The Sagamore](https://en.wikipedia.org/wiki/The_Sagamore), a hotel on [Lake George](https://en.wikipedia.org/wiki/Lake_George_%28New_York%29). From there, she became a buyer at Cowan & Lobel, a gourmet market in [Albany](https://en.wikipedia.org/wiki/Albany,_New_York). Ray credits the concept of *30 Minute Meals* to her experience working at the store, where she met people who were reluctant to cook.
 
-In the early 2000s, Ray approached [Price Chopper Supermarkets](https://en.wikipedia.org/wiki/Price_Chopper_Supermarkets) with an idea to hold cooking classes for shoppers and perform food demonstrations in stores. While working for the chain, she also wrote her first cookbook, *30 Minute Meals*.[^17] After the success of her 30 Minute Meals classes, [WRGB](https://en.wikipedia.org/wiki/WRGB), the local [CBS](https://en.wikipedia.org/wiki/CBS) television affiliate, asked her to appear in a weekly segment on its newscasts. This, along with a [public radio](https://en.wikipedia.org/wiki/Public_radio) broadcast and the publication of her first book, led to a spot on *Today* and her first Food Network contract in 2001.
+In the early 2000s, Ray approached [Price Chopper Supermarkets](https://en.wikipedia.org/wiki/Price_Chopper_Supermarkets) with an idea to hold some cooking classes for shoppers and perform food demos in stores. During her time working for the chain, she also wrote her first cookbook, *30 Minute Meals*.[^17] With the success of her 30 Minute Meals classes, [WRGB](https://en.wikipedia.org/wiki/WRGB), the local [CBS](https://en.wikipedia.org/wiki/CBS)-TV affiliate, asked her to appear in a weekly segment on their newscasts. This, along with a [public radio](https://en.wikipedia.org/wiki/Public_radio) broadcast and the publication of her first book, led to a *Today* show spot and her first Food Network contract in 2001.
 
-Ray hosted *$40 a Day* for three seasons (77 episodes) from 2002 to 2005. She travelled to various destinations and attempted to eat three meals for $40 a day.[^18]
+Ray hosted the TV show *$40 a Day* for three seasons (77 episodes) from 2002 to 2005. She traveled to various destinations and attempted to eat three meals for $40 a day.[^18]
 
 ### 2004–2017
 
-Ray favours a "quick and easy" cooking style. She teaches many simple recipes that she says can be completed in 30 minutes or less, although critics claim her concept does not include preparation time.[^19] To critics of her shortcut techniques, Ray responds, "I have no formal anything. I'm completely unqualified for any job I've ever had."[^15] She has also repeatedly said, "I'm not a chef."[^2]
+Ray favors a "quick and easy" cooking style. She teaches many simple recipes that she says can be completed in 30 minutes or less, although critics claim her concept does not include preparation time.[^19] To critics of her shortcut techniques, Ray responds, "I have no formal anything. I'm completely unqualified for any job I've ever had."[^15] She has also repeatedly said, "I'm not a chef."[^2]
 
-On her television programmes, she has used [catchphrases](https://en.wikipedia.org/wiki/Catchphrase) such as "E-V-O-O" (extra-virgin [olive oil](https://en.wikipedia.org/wiki/Olive_oil)), "yum-o", "G.B." (garbage bowl), "Oh my gravy!", "delish", "entréetizer" (entrée-sized appetizer), "stoup" (cross between a soup and stew),[^20] and "choup" (thicker than a soup but thinner than a [chowder](https://en.wikipedia.org/wiki/Chowder)).[^21] In 2007, *The Oxford American College Dictionary* announced the addition of the term *EVOO*, short for extra-virgin olive oil, which Ray had helped to popularise, and credited her with coining the phrase.[^22][^23]
+On her television programs, she has used [catchphrases](https://en.wikipedia.org/wiki/Catchphrase) such as "E-V-O-O" (extra-virgin [olive oil](https://en.wikipedia.org/wiki/Olive_oil)), "yum-o", "G.B." (garbage bowl), "Oh my gravy!", "delish," "entréetizer" (entrée-sized appetizer), "stoup" (cross between a soup and stew),[^20] and "choup" (thicker than a soup but thinner than a [chowder](https://en.wikipedia.org/wiki/Chowder)).[^21] In 2007, *The Oxford American College Dictionary* announced the addition of the term *EVOO*, short for extra-virgin olive oil, which Ray had helped to popularize, and credited her with coining the phrase.[^22][^23]
 
-One of Ray's specialities is hamburgers. She devoted one of her published works to the topic, *The Book of Burger*.[^24]
+One of Ray's specialties is hamburgers. She has devoted one of her published works to the topic, releasing *The Book of Burger*.[^24]
 
 ### Television
 
 Ray hosted *[30 Minute Meals](https://en.wikipedia.org/wiki/30_Minute_Meals)* on [Food Network](https://en.wikipedia.org/wiki/Food_Network) for 11 seasons from 2001 to 2012, as well as a revival of the series starting in 2019.
 
-In 2005, she signed a deal to host a [syndicated](https://en.wikipedia.org/wiki/Broadcast_syndication) daytime talk show.[^25] The show, *[Rachael Ray](https://en.wikipedia.org/wiki/Rachael_Ray_%28talk_show%29)*, premiered on September 18, 2006, and aired until May 24, 2023. Recurrent appearances on *[The Oprah Winfrey Show](https://en.wikipedia.org/wiki/The_Oprah_Winfrey_Show)* were used to fuel the launch.[^26] The show was recorded in New York City. In coordination with the syndication announcement, Ray said, "People know me for my love of food, but I have so much more I want to share."
+In 2005, she signed a deal to host a [syndicated](https://en.wikipedia.org/wiki/Broadcast_syndication) daytime TV talk show.[^25] The show, *[Rachael Ray](https://en.wikipedia.org/wiki/Rachael_Ray_%28talk_show%29)*, premiered on September 18, 2006, and aired until May 24, 2023. Recurrent appearances on *[The Oprah Winfrey Show](https://en.wikipedia.org/wiki/The_Oprah_Winfrey_Show)* were used to fuel the launch.[^26] The show was recorded in New York City. In coordination with the syndication announcement, Ray said, "People know me for my love of food, but I have so much more I want to share."
 
 On January 12, 2008, Ray's television series *Rachael's Vacation* premiered on the Food Network.[^27] The show was a five-part food travelogue shot in various European countries.[^28]
 
-In 2008, Ray became executive producer[^29] of *Viva Daisy!*, a short-lived Latin cooking show on the Food Network, starring [Daisy Martínez](https://en.wikipedia.org/wiki/Daisy_Mart%C3%ADnez).
+In 2008, Ray became a television executive producer[^29] of *Viva Daisy!*, a short-lived Latin cooking show on the Food Network, starring [Daisy Martínez](https://en.wikipedia.org/wiki/Daisy_Mart%C3%ADnez).
 
 *Rachael Ray's Week in a Day* was a 2010 reality television cooking series hosted by Ray.[^30][^31]
 
 In January 2012, Ray and celebrity chef [Guy Fieri](https://en.wikipedia.org/wiki/Guy_Fieri) were team captains in the Food Network reality series *[Rachael vs. Guy: Celebrity Cook-Off](https://en.wikipedia.org/wiki/Rachael_vs._Guy:_Celebrity_Cook-Off)*.[^32]
 
-In 2016, Ray guest-starred in the second episode of *[Gilmore Girls: A Year in the Life](https://en.wikipedia.org/wiki/Gilmore_Girls:_A_Year_in_the_Life)*, a miniseries revival of *[Gilmore Girls](https://en.wikipedia.org/wiki/Gilmore_Girls)*, as a fictionalised version of herself.[^33]
+In 2016, Ray guest-starred in the second episode of *[Gilmore Girls: A Year in the Life](https://en.wikipedia.org/wiki/Gilmore_Girls:_A_Year_in_the_Life)*, a miniseries revival of *[Gilmore Girls](https://en.wikipedia.org/wiki/Gilmore_Girls)*, as a fictionalized version of herself.[^33]
 
-In 2019, Ray fulfilled a long-time goal of voicing a cartoon character when she voiced a character on the [Nick Jr. Channel](https://en.wikipedia.org/wiki/Nick_Jr._Channel) programme *[Butterbean's Café](https://en.wikipedia.org/wiki/Butterbean%27s_Caf%C3%A9)*.[^34]
+In 2019, Ray fulfilled a long-time goal of voicing a cartoon character when she voiced a character on the [Nick Jr. Channel](https://en.wikipedia.org/wiki/Nick_Jr._Channel) program *[Butterbean's Café](https://en.wikipedia.org/wiki/Butterbean%27s_Caf%C3%A9)*.[^34]
 
 In 2023, Ray announced that she would be ending her talk show after its 17th season, and that she would launch her new production company, Free Food Studios.[^35]
 
-In 2024, Ray and her show were featured in the final episode of *[The Curse](https://en.wikipedia.org/wiki/The_Curse_%28American_TV_series%29)*. Ray played herself, with her guests being [Vincent Pastore](https://en.wikipedia.org/wiki/Vincent_Pastore) as himself, and [Emma Stone](https://en.wikipedia.org/wiki/Emma_Stone) and [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) as their fictional characters Whitney and Asher Siegel.
+In 2024, Ray and her show were featured in the final episode of the show *[The Curse](https://en.wikipedia.org/wiki/The_Curse_%28American_TV_series%29)*. Ray played herself on the show, with her guests being [Vincent Pastore](https://en.wikipedia.org/wiki/Vincent_Pastore) as himself, and [Emma Stone](https://en.wikipedia.org/wiki/Emma_Stone) and [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) as their fictional characters Whitney and Asher Siegel.
 
 ### Magazines
 
@@ -69,15 +69,15 @@ In 2003, Ray posed for the [men's magazine](https://en.wikipedia.org/wiki/Men%27
 
 ### Product endorsements
 
-In November 2006, Ray became a spokesperson for [Nabisco](https://en.wikipedia.org/wiki/Nabisco) crackers. She appears in commercials and on boxes for many Nabisco products. Many boxes with Ray's picture have her recipes.
+In November 2006, Ray became a spokesperson for [Nabisco](https://en.wikipedia.org/wiki/Nabisco) crackers. She appears in commercials and on boxes for the many Nabisco products. Many boxes with Ray's picture have her recipes.
 
-In February 2007, [WestPoint Home](https://en.wikipedia.org/wiki/WestPoint_Home) launched sheets, blankets and coverlets designed by Ray.[^39] Within six months, WestPoint expanded Ray's bed and bath line to include the Moppine, a two-in-one dish towel/oven mitt, as Ray is often seen with a kitchen towel over her shoulder that doubles for her as an ersatz mitt.[^40]
+In February 2007, [WestPoint Home](https://en.wikipedia.org/wiki/WestPoint_Home) launched sheets, blankets, and coverlets designed by Ray.[^39] Within six months, WestPoint expanded Ray's bed and bath line to include the Moppine, a two-in-one dish towel/oven mitt, as Ray is often seen with a kitchen towel over her shoulder that doubles for her as an ersatz mitt.[^40]
 
 In March 2007, [Dunkin' Donuts](https://en.wikipedia.org/wiki/Dunkin%27_Donuts) company announced Ray as a celebrity endorser, mainly of its coffee, since she had denied being able to make coffee herself.[^41] As part of a promotional campaign, Ray describes the company's coffee as "fantabulous."[^42]
 
 In May 2007, Ray's recipes were made available on [AT&T](https://en.wikipedia.org/wiki/AT%26T) cellular phones via the Rachael Ray Recipes on the Run feature.[^43]
 
-In July 2008, Rachael Ray's Nutrish [pet food](https://en.wikipedia.org/wiki/Pet_food) brand was introduced. The dog foods are created from recipes Ray developed for her [pit bull](https://en.wikipedia.org/wiki/Pit_bull), Isaboo. All proceeds from the sale of these products go to Rachael's Rescue, a charity which Ray organised specifically to provide assistance for at-risk animals.[^44]
+In July 2008, Rachael Ray's Nutrish [pet food](https://en.wikipedia.org/wiki/Pet_food) brand was introduced. The dog foods are created from recipes Ray developed for her [pit bull](https://en.wikipedia.org/wiki/Pit_bull), Isaboo. All proceeds from the sale of these products go to Rachael's Rescue, a charity which Ray organized specifically to provide assistance for at-risk animals.[^44]
 
 In December 2016, [PulteGroup](https://en.wikipedia.org/wiki/PulteGroup) started Rachael Ray Home Collection for their [interior design](https://en.wikipedia.org/wiki/Interior_design) division.[^45] The furniture it markets is all of Ray's own design.
 
@@ -85,9 +85,9 @@ On May 29, 2008, [Dunkin’ Donuts](https://en.wikipedia.org/wiki/Dunkin%E2%80%9
 
 ### Charitable work
 
-In 2006, Ray launched the Yum-O! nonprofit organisation. Its mission is to "empower kids and their families to develop healthy relationships with food and cooking. This goal is achieved by teaching families to cook, feeding hungry kids, and funding cooking education."[^55][^56]
+In 2006, Ray launched the Yum-O! nonprofit organization. Its mission is to "empower kids and their families to develop healthy relationships with food and cooking. This goal is achieved by teaching families to cook, feeding hungry kids, and funding cooking education."[^55][^56]
 
-Following the [Russian invasion of Ukraine](https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine), Ray joined with the [Ukrainian Congress Committee of America](https://en.wikipedia.org/wiki/Ukrainian_Congress_Committee_of_America) to support the charity, the Unbroken National Rehabilitation Center in [Lviv](https://en.wikipedia.org/wiki/Lviv), [Ukraine](https://en.wikipedia.org/wiki/Ukraine), with projects and programmes related to food and children.[^57]
+Following the [Russian invasion of Ukraine](https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine), Ray joined with the [Ukrainian Congress Committee of America](https://en.wikipedia.org/wiki/Ukrainian_Congress_Committee_of_America) to support the charity, the Unbroken National Rehabilitation Center in [Lviv](https://en.wikipedia.org/wiki/Lviv), [Ukraine](https://en.wikipedia.org/wiki/Ukraine), with projects and programs related to food and children.[^57]
 
 ### Cookbooks
 
@@ -143,12 +143,12 @@ In June 2009, Ray stated that "hard work was too much for her to be a \[mother\]
 
 ## What Mappa Mundi changed
 
-- **Personal life and family placed before career:** the original opened with a section titled "Early life, family and education" and kept "Personal life" (marriage, homes, fire, remarks about motherhood) between career material and honours. Career, charity, cookbooks and honours now come first, and the section is retitled "Early life and education"; "Personal life" moves to the end.
+- **Personal life and family placed before career:** the original opened with a section titled "Early life, family and education" and kept "Personal life" (marriage, homes, fire, remarks about motherhood) between career material and honours. The section is retitled "Early life and education" and "Personal life" moves to the end, so her career, charity, cookbooks and honours come first.
 - **Unrelated career material mixed into "Personal life":** the Dunkin' Donuts keffiyeh ad removal ("On May 29, 2008, Dunkin' Donuts removed an online ad…") sat among the marriage and homes paragraphs, so a business event was filed under private life. It now sits in "Product endorsements", beside the other Dunkin' Donuts item.
-- **Honours split from the career record:** "Charitable work", "Cookbooks", "Emmy Awards and nominations" and "Other honors" were nested after endorsements but separated from the career by personal life. With personal life moved last, the professional record is now continuous.
-- **Credit framed through others or passively:** "Other programs to her credit include…" and "Recurrent appearances on *The Oprah Winfrey Show* were used to fuel the launch" put the achievement in the background. The lead now says "Her other programmes include…". The Oprah sentence is left as it was, because the source does not say who used the appearances.
-- **Hedged, conditional tone about her work:** "She would travel to various destinations…", "She would continue to promote…" and "Ray has devoted one of her published works…" were reworded to plain past tense ("She travelled…", "She continued…", "She devoted…") so her work is stated as fact.
-- **Appearance-based items in the honours and career record:** the FHM "Sexiest Women" rankings and the FHM photoshoot are retained because they are sourced facts, but they are a pattern worth reviewing. Editors should consider whether they carry the weight they are given beside the Time and Forbes entries.
+- **Honours split from the career record:** "Charitable work", "Cookbooks", "Emmy Awards and nominations" and "Other honors" were separated from the career by personal life. With personal life moved last, the professional record is now continuous.
+- **Credit framed through others or passively:** "Other programs to her credit include…" put the achievement in the background. It now reads "Her other programs include…". The Oprah sentence is left as it was, because the source does not say who used the appearances.
+- **Hedged, conditional tone about her work and agency:** "She would continue to promote…" and "She would travel to various destinations and attempt…" are now plain past tense ("She continued…", "She traveled… and attempted…"). "Came to Price Chopper Supermarkets" becomes "approached", and "was the host of" becomes "hosted", so she is the active agent.
+- **Gender marking and first-name use:** "spokeswoman" for Nabisco is now "spokesperson". "Hosted by Rachael Ray" in the *Week in a Day* entry now uses the surname, "hosted by Ray".
 
 [^4]: ["Rachael Ray | Biography, Books, TV Shows, & Facts"](https://www.britannica.com/biography/Rachael-Ray). *[Encyclopedia Britannica](https://en.wikipedia.org/wiki/Encyclopedia_Britannica)*. [Archived](https://web.archive.org/web/20201026070615/https://www.britannica.com/biography/Rachael-Ray) from the original on October 26, 2020. Retrieved October 13, 2021.
 [^5]: ["Rachael Ray"](https://www.forbes.com/special-report/2012/highest-earning-chefs/rachel-ray.html). *[Forbes](https://en.wikipedia.org/wiki/Forbes)*. [Archived](https://web.archive.org/web/20170823025631/https://www.forbes.com/special-report/2012/highest-earning-chefs/rachel-ray.html) from the original on August 23, 2017. Retrieved January 8, 2016.

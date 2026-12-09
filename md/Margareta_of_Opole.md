@@ -11,7 +11,7 @@ source_revid: 1380802591
 source_timestamp: "2026-10-18T00:33:15Z"
 source_hash: "eba0f0986cd45950f3592f0cda7130e7dece8edbf62655dd71cded812861c77e"
 ---
-**Margareta of Opole** ([Polish](https://en.wikipedia.org/wiki/Polish_language): *Małgorzata*; c. 1412/14 – 15 January 1454) was a [Polish](https://en.wikipedia.org/wiki/Polish_people) princess of the [Opole](https://en.wikipedia.org/wiki/Opole) branch of the [House of Piast](https://en.wikipedia.org/wiki/House_of_Piast). From 1441 until her death she held the Duchy of [Oława](https://en.wikipedia.org/wiki/O%C5%82awa) as her [dower](https://en.wikipedia.org/wiki/Dower). Through her marriage she was Duchess of Oława-[Lubin](https://en.wikipedia.org/wiki/Lubin)-[Chojnów](https://en.wikipedia.org/wiki/Chojn%C3%B3w).
+**Margareta of Opole** ([Polish](https://en.wikipedia.org/wiki/Polish_language): *Małgorzata*; c. 1412/14 – 15 January 1454), was a [Polish](https://en.wikipedia.org/wiki/Polish_people) princess of the [Opole](https://en.wikipedia.org/wiki/Opole) branch of the [House of Piast](https://en.wikipedia.org/wiki/House_of_Piast). From 1441 until her death she held the Duchy of [Oława](https://en.wikipedia.org/wiki/O%C5%82awa) as her [dower](https://en.wikipedia.org/wiki/Dower). By marriage she was a Duchess of [Oława](https://en.wikipedia.org/wiki/O%C5%82awa)-[Lubin](https://en.wikipedia.org/wiki/Lubin)-[Chojnów](https://en.wikipedia.org/wiki/Chojn%C3%B3w).
 
 ## Origins
 
@@ -21,17 +21,16 @@ Margareta's father was Duke [Bolko IV of Opole](https://en.wikipedia.org/wiki/Bo
 
 ### Dower and rule of Oława
 
-Around 1423, at the age of eleven, Margareta married her kinsman Duke [Louis III of Oława](https://en.wikipedia.org/wiki/Louis_III_of_O%C5%82awa). When Louis died on 18 January 1441, he left the Duchies of Lubin and Chojnów to their two sons, [John I](https://en.wikipedia.org/wiki/John_I_of_L%C3%BCben) and [Henry X](https://en.wikipedia.org/wiki/Henry_X_of_Chojn%C3%B3w), as co-rulers. He left the Duchy of Oława to Margareta as her dower.
+Around 1423, Margareta (aged eleven) married her kinsman, Duke [Louis III of Oława](https://en.wikipedia.org/wiki/Louis_III_of_O%C5%82awa). On 18 January 1441 Louis III died, leaving the Duchies of [Lubin](https://en.wikipedia.org/wiki/Lubin) and [Chojnów](https://en.wikipedia.org/wiki/Chojn%C3%B3w) to his sons as co-rulers. He left the Duchy of Oława to Margareta as her dower.
 
 ### Succession
 
-Henry X died in 1452 and was succeeded in Chojnów by his brother and co-ruler John I. Lubin had already been pledged to the Dukes of Głogów in 1446. John I died a year later, in 1453. He left a son, [Frederick I](https://en.wikipedia.org/wiki/Frederick_I_of_Legnica), from his marriage with Hedwig of Brzeg. Frederick was now the only male representative of the Brzeg-Legnica branch.
+Henry X died in 1452 and was succeeded by his brother and co-ruler John I in Chojnów (Lubin was already pledged to the Dukes of Głogów in 1446); however, John I died one year later (1453), leaving from his marriage with Hedwig of Brzeg a son, [Frederick I](https://en.wikipedia.org/wiki/Frederick_I_of_Legnica), now the only male representative of the Brzeg-Legnica branch. John I died a year later, in 1453. He left a son, [Frederick I](https://en.wikipedia.org/wiki/Frederick_I_of_Legnica), from his marriage with Hedwig of Brzeg. Frederick was now the only male representative of the Brzeg-Legnica branch.
 
-Margareta survived her son John I by only two months. Her grandson Frederick I inherited Oława, and in 1488 he reunited all the family lands.
+Margareta survived her son John I by only two months. Oława was inherited by her grandson Frederick I, who eventually reunited all the family lands in 1488.
 
 ## What Mappa Mundi changed
 
-- **Lead defined by marriage:** the original said she was "by marriage a Duchess of Oława-Lubin-Chojnów" and gave no other role. The lead now says she held Oława as her own dower for the last 13 years of her life. Her title through marriage follows that.
-- **Parentage in the lead:** "She was the daughter of Duke Bolko IV of Opole, by his wife Margareta…" put her father and mother in the opening, and the sentence defined her only as a daughter. Her parentage now sits in a short "Origins" section after the lead.
-- **Marriage and children as the story's opening:** "Margareta (aged eleven) married her kinsman… They had two sons" made her life a sequence of marriage and childbearing. The section now centres on what she held and when. Her marriage and sons are given as context for the dower and the succession.
-- **Passive framing of her holdings:** "leaving… the Duchy of Oława to his widow as her dower" and "Oława was inherited by her grandson" presented her only as a recipient and a link in the line of succession. The text now says she held Oława from 1441 until her death. It also credits her grandson's reunification of the lands to him directly ("he reunited all the family lands").
+- **Lead defined by marriage.** The original said she was "by marriage a Duchess of Oława-Lubin-Chojnów" and gave no other role. The lead now places her as a princess of the Opole branch of the House of Piast. It also says she held Oława as her own dower from 1441 until her death. Her title through marriage follows those.
+- **Parentage in the lead.** "She was the daughter of Duke Bolko IV of Opole, by his wife Margareta…" put her father and mother in the opening and defined her only as a daughter. Her parentage now sits in a short "Origins" section after the lead.
+- **Passive framing of her holdings.** "leaving… the Duchy of Oława to his widow as her dower" presented her only as a recipient. The text now says she held Oława as her dower from 1441 until her death, and the dower sits in its own section.

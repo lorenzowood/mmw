@@ -11,13 +11,13 @@ source_revid: 1372821913
 source_timestamp: "2026-09-02T12:57:11Z"
 source_hash: "294f31df0867015a46a743d4646e86260044e7b5ba6bc1b855e470094569d796"
 ---
-**Annelies Verbeke** (born 6 February 1976) is a [Belgian author](https://en.wikipedia.org/wiki/Belgian_literature) who writes in [Dutch](https://en.wikipedia.org/wiki/Flemish_literature).[^1][^2] She made her name with the [novel](https://en.wikipedia.org/wiki/Novel) *Slaap!* (Sleep!), which has been translated into several languages.
+**Annelies Verbeke** (born 6 February 1976) is a [Belgian author](https://en.wikipedia.org/wiki/Belgian_literature) who writes in [Dutch](https://en.wikipedia.org/wiki/Flemish_literature).[^1][^2] She made her name with the [novel](https://en.wikipedia.org/wiki/Novel) *Slaap!* (Sleep!) which has been translated into several languages.
 
 ## Career
 
-Verbeke studied language and literature at [Ghent University](https://en.wikipedia.org/wiki/Ghent_University) before attending a scriptwriting course in [Brussels](https://en.wikipedia.org/wiki/Brussels).[^1] Her first novel, *Slaap!* (Sleep!), published in 2003, sold 70,000 copies of the [Dutch](https://en.wikipedia.org/wiki/Dutch_language) edition and brought her immediate recognition. The book has since been published in 22 countries. The award-winning work was noted for showing how people from various backgrounds were all looking for fulfilment.[^3]
+Verbeke studied language and literature at [Ghent University](https://en.wikipedia.org/wiki/Ghent_University) before attending a scriptwriting course in [Brussels](https://en.wikipedia.org/wiki/Brussels).[^1] She made her name with the [novel](https://en.wikipedia.org/wiki/Novel) *Slaap!* (Sleep!) when 70,000 copies of the [Dutch](https://en.wikipedia.org/wiki/Dutch_language) edition were sold. The story has since been published in 22 countries. The award-winning work was highlighted for the way in which it showed how people with various backgrounds were all looking for fulfillment.[^3]
 
-*Vissen redden* (Saving Fish, 2009) was a further international success, and has been translated into several languages, including [German](https://en.wikipedia.org/wiki/German_language) and [Danish](https://en.wikipedia.org/wiki/Danish_language).[^4]
+A more recent international success has been *Vissen redden* (Saving Fish, 2009), also translated into several languages including [German](https://en.wikipedia.org/wiki/German_language) and [Danish](https://en.wikipedia.org/wiki/Danish_language).[^4]
 
 ## Selected works
 
@@ -47,10 +47,7 @@ Verbeke studied language and literature at [Ghent University](https://en.wikiped
 
 ## What Mappa Mundi changed
 
-- **"she gained instant fame with her first novel *Slaap!* (Sleep!) when 70,000 copies…"**: "gained instant fame" is a more breathless, celebrity-style framing than is usually applied to male authors, and it credits circumstance rather than the work. It was changed to a neutral statement of sales and recognition.
-- **"A more recent international success has been *Vissen redden*…"**: the sentence was passive and vague. It was recast with the book as subject and a clear statement of its translations.
-- **"## Biography" heading**: the section was almost entirely about her work, so the heading undersold her professional achievements. It was renamed "Career".
-- Overall, the original contained little structural gender bias: there is no mention of family or relationships, and no gender-marked descriptors. Changes are therefore minimal.
+The original article had little structural gender bias: it has no family or relationship material, no gender-marked descriptors and no diminishing language. The rewrite's changes were stylistic, so all were undone.
 
 [^1]: ["Annelies Verbeke"](http://www.goodreads.com/author/show/534519.Annelies_Verbeke). Goodreads. Retrieved 29 January 2015.
 [^2]: ["Annelies Verbeke"](http://www.degeus.nl/data/upload/files/verbeke-annelies---reus.pdf) (PDF). De Geus. Retrieved 29 January 2015.\[*permanent dead link*\]
